@@ -970,6 +970,23 @@ slurm-process-annotation-all:
 	               echo "$$(date +%Y-%m-%dT%T) DONE annotation $$SLURM_JOB_ID $$(hostname) exit=$$RC" >> logs/PressMint-CZ.slurm.log; \
 	               exit $$RC'
 
+##slurm-TT2teiANA-all## submit TT2teiANA (TEItextTT -> TEItextANA, no annotation services) as ONE slurm job on a cpu node, $(ANNOT_JOBS) files in parallel
+#### not annotated files are skipped with WARN; logs: logs/slurm/TT2teiANA_<jobid>.out/.err, start/end in logs/PressMint-CZ.slurm.log
+#### make slurm-TT2teiANA-all DATA=Data/ ANNOT_JOBS=8
+slurm-TT2teiANA-all:
+	@mkdir -p logs/slurm
+	sbatch $(SBATCH_EXCLUDE) --job-name=PressMint-TT2teiANA \
+	       --partition=cpu-troja,cpu-ms \
+	       --gres=none \
+	       --cpus-per-task=$(ANNOT_JOBS) \
+	       --mem=$$(( $(ANNOT_JOBS) * 2 + 4 ))G \
+	       --output=logs/slurm/TT2teiANA_%j.out \
+	       --error=logs/slurm/TT2teiANA_%j.err \
+	       --wrap='echo "$$(date +%Y-%m-%dT%T) START TT2teiANA $$SLURM_JOB_ID $$(hostname)" >> logs/PressMint-CZ.slurm.log; \
+	               make TT2teiANA SAMPLE=$(SAMPLE) DATA=$(DATA) ANNOT_JOBS=$(ANNOT_JOBS); RC=$$?; \
+	               echo "$$(date +%Y-%m-%dT%T) DONE TT2teiANA $$SLURM_JOB_ID $$(hostname) exit=$$RC" >> logs/PressMint-CZ.slurm.log; \
+	               exit $$RC'
+
 
 $(TEItextTT).fl: $(TEItextTT)
 	find $(TEItext) -type f -name "*.xml"  -printf "%P\n"| sort > $(TEItextTT).fl
