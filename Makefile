@@ -1088,19 +1088,31 @@ slurm-process-build:
 ##corpus-template## create TEI corpus template with xi:include for all TEI.ana components, this is used as input for distribution XSLT stylesheet to create final TEI documents with included headers and text
 #### include only TEI.ana components, because they are the most complete and contain all the information from TEI.text and TEI.facs
 #### the file is rewritten only when the list of components changed (so that an interrupted chunked build can be resumed)
+#### only components with the issue year (from the file name PressMint-CZ_YYYY-MM-DD-*, or the YYYY directory)
+#### in CORPUS_YEAR_FROM..CORPUS_YEAR_TO are included, the others are reported as WARN and left out
+CORPUS_YEAR_FROM ?= 1848
+CORPUS_YEAR_TO ?= 1915
 corpus-template:
 	@{ echo '<?xml version="1.0" encoding="UTF-8"?>'; \
 	  echo '<teiCorpus xmlns="http://www.tei-c.org/ns/1.0"'; \
 	  echo '     xml:id="PressMint-CZ"'; \
 	  echo '     xml:lang="cs">'; \
 	  find $(TEItextANA) -type f -name "*.xml" -printf "%P\n" | LC_ALL=C sort \
-	    | sed 's@.*@  <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="&"/>@'; \
+	    | awk -v from=$(CORPUS_YEAR_FROM) -v to=$(CORPUS_YEAR_TO) -v stats=$(CORPUS_TEMPLATE).stats ' \
+	        { y = ""; \
+	          if (match($$0, /_[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/)) y = substr($$0, RSTART+1, 4); \
+	          else if (match($$0, /^[0-9][0-9][0-9][0-9]\//)) y = substr($$0, 1, 4); \
+	          if (y != "" && y+0 >= from && y+0 <= to) { inc++; printf "  <xi:include xmlns:xi=\"http://www.w3.org/2001/XInclude\" href=\"%s\"/>\n", $$0 } \
+	          else { exc++; print "WARN: corpus-template: excluded " $$0 " (year " (y == "" ? "unknown" : y) " out of " from "-" to ")" > "/dev/stderr" } } \
+	        END { print inc+0, exc+0 > stats }'; \
 	  echo '</teiCorpus>'; } > $(CORPUS_TEMPLATE).tmp
 	@if cmp -s $(CORPUS_TEMPLATE).tmp $(CORPUS_TEMPLATE); then \
 	  rm -f $(CORPUS_TEMPLATE).tmp; echo "INFO: $(CORPUS_TEMPLATE) unchanged"; \
 	else \
-	  mv $(CORPUS_TEMPLATE).tmp $(CORPUS_TEMPLATE); echo "INFO: $(CORPUS_TEMPLATE) written ($$(grep -c '<xi:include' $(CORPUS_TEMPLATE)) components)"; \
+	  mv $(CORPUS_TEMPLATE).tmp $(CORPUS_TEMPLATE); echo "INFO: $(CORPUS_TEMPLATE) written"; \
 	fi
+	@read INC EXC < $(CORPUS_TEMPLATE).stats; rm -f $(CORPUS_TEMPLATE).stats; \
+	  echo "INFO: corpus-template: $$INC components included, $$EXC excluded (years $(CORPUS_YEAR_FROM)-$(CORPUS_YEAR_TO))"
 
 ###### chunked build: the memory of one java process grows on the whole corpus (OOM even with 24 GB heap),
 ###### so the components are processed in chunks, each by a separate java process, the root file is written
