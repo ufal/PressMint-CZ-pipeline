@@ -12,7 +12,14 @@
 
   <!-- Components are processed one at a time (xsl:iterate) and read with xsl:source-document,
        which (unlike document()) does not keep the documents in Saxon's document pool.
-       Only aggregated values (word count, tag usages) are passed to the root file. -->
+       Only aggregated values (word count, tag usages) are passed to the root file.
+
+       Chunked build (memory of one java process still grows on the whole corpus):
+       1. statsOut=FILE: process the components of the input corpus (a chunk of the corpus template),
+          write them and, instead of the root file, write the aggregated values to FILE (tei:stats)
+       2. statsDir=DIR: process no component, read DIR/*.xml (stats of all chunks, in file name order)
+          and write the root file for the input corpus template (the full one)
+       Without both parameters, everything is done in one run. -->
 
   <xsl:output method="xml" indent="yes" encoding="UTF-8" suppress-indentation="w pc"/>
 
@@ -24,6 +31,8 @@
   <xsl:param name="inTaxonomiesDir" />
   <xsl:param name="type" /> <!-- TEI or TEI.ana-->
   <xsl:param name="projectConfig" />
+  <xsl:param name="statsOut" select="''" /> <!-- chunk: write aggregated values here instead of the root file -->
+  <xsl:param name="statsDir" select="''" /> <!-- root only: aggregated values of all chunks (absolute path) -->
 
   <xsl:preserve-space elements="catDesc seg p" />
 
@@ -54,6 +63,68 @@
     </xsl:choose>
   </xsl:variable>
 
+  <!-- root only: root file from the stats of all chunks -->
+  <xsl:template match="document-node()[$statsDir != '']" priority="2">
+    <xsl:variable name="stats" as="document-node()*">
+      <xsl:for-each select="collection(concat('file://', $statsDir, '?select=*.xml'))">
+        <xsl:sort select="document-uri(.)" />
+        <xsl:sequence select="." />
+      </xsl:for-each>
+    </xsl:variable>
+    <xsl:message select="concat('INFO: Writing root of ', tei:teiCorpus/@xml:id, ' from ', count($stats), ' chunk stats in ', $statsDir)" />
+    <xsl:if test="empty($stats)">
+      <xsl:message terminate="yes" select="concat('ERROR: no chunk stats in ', $statsDir)" />
+    </xsl:if>
+    <xsl:call-template name="write-root">
+      <xsl:with-param name="corpusDoc" select="." />
+      <xsl:with-param name="wordsTotal" select="sum($stats/tei:stats/xs:integer(@words))" />
+      <xsl:with-param name="tagTotals"
+        select="fold-left($stats/tei:stats/tei:tagUsage, map{},
+                  function($m, $t) {
+                    map:put($m, string($t/@gi), ($m(string($t/@gi)), 0)[1] + xs:integer($t/@occurs))
+                  })" />
+      <xsl:with-param name="okHrefs"
+        select="map:merge(for $h in $stats/tei:stats/tei:ok/@href return map{string($h): true()},
+                          map{'duplicates': 'use-first'})" />
+      <xsl:with-param name="issues" select="$stats/tei:stats/tei:issue" />
+    </xsl:call-template>
+  </xsl:template>
+
+  <xsl:template name="write-root">
+    <xsl:param name="corpusDoc" />
+    <xsl:param name="wordsTotal" as="xs:integer" />
+    <xsl:param name="tagTotals" as="map(xs:string, xs:integer)" />
+    <xsl:param name="okHrefs" as="map(xs:string, xs:boolean)" />
+    <xsl:param name="issues" as="element(tei:issue)*" />
+    <xsl:variable name="skipped" select="count($corpusDoc/tei:teiCorpus/xi:include) - map:size($okHrefs)" />
+    <xsl:if test="$skipped > 0">
+      <xsl:message select="concat('ERROR: ', $skipped, ' component(s) skipped because of missing or broken input files')" />
+    </xsl:if>
+    <xsl:message>INFO: processing root </xsl:message>
+    <xsl:result-document href="{$outRoot}">
+      <xsl:variable name="corpus">
+        <xsl:apply-templates select="$corpusDoc" mode="insertHeader">
+          <xsl:with-param name="fileType">root</xsl:with-param>
+        </xsl:apply-templates>
+      </xsl:variable>
+      <xsl:apply-templates mode="root" select="$corpus">
+        <xsl:with-param name="wordsTotal" select="$wordsTotal" tunnel="yes" />
+        <xsl:with-param name="okHrefs" select="$okHrefs" tunnel="yes" />
+        <xsl:with-param name="newspapers" tunnel="yes">
+          <xsl:call-template name="newspaper-bibls">
+            <xsl:with-param name="issues" select="$issues" />
+          </xsl:call-template>
+        </xsl:with-param>
+        <xsl:with-param name="tagUsages" tunnel="yes">
+          <xsl:for-each select="map:keys($tagTotals)">
+            <xsl:sort select="." />
+            <tagUsage gi="{.}" occurs="{$tagTotals(.)}" />
+          </xsl:for-each>
+        </xsl:with-param>
+      </xsl:apply-templates>
+    </xsl:result-document>
+  </xsl:template>
+
   <xsl:template match="/">
     <xsl:message select="concat('INFO: Starting to process ', tei:teiCorpus/@xml:id)" />
     <xsl:variable name="corpusDoc" select="." />
@@ -64,35 +135,36 @@
       <!-- one small element per processed component: newspaper title, newspaper UUID, issue date, pubPlaces and ISSNs -->
       <xsl:param name="issues" as="element(tei:issue)*" select="()" />
 
-      <!-- Output Root file -->
+      <!-- Output Root file (or the chunk stats) -->
       <xsl:on-completion>
-        <xsl:variable name="skipped" select="count($corpusDoc/tei:teiCorpus/xi:include) - map:size($okHrefs)" />
-        <xsl:if test="$skipped > 0">
-          <xsl:message select="concat('ERROR: ', $skipped, ' component(s) skipped because of missing or broken input files')" />
-        </xsl:if>
-        <xsl:message>INFO: processing root </xsl:message>
-        <xsl:result-document href="{$outRoot}">
-          <xsl:variable name="corpus">
-            <xsl:apply-templates select="$corpusDoc" mode="insertHeader">
-              <xsl:with-param name="fileType">root</xsl:with-param>
-            </xsl:apply-templates>
-          </xsl:variable>
-          <xsl:apply-templates mode="root" select="$corpus">
-            <xsl:with-param name="wordsTotal" select="$wordsTotal" tunnel="yes" />
-            <xsl:with-param name="okHrefs" select="$okHrefs" tunnel="yes" />
-            <xsl:with-param name="newspapers" tunnel="yes">
-              <xsl:call-template name="newspaper-bibls">
-                <xsl:with-param name="issues" select="$issues" />
-              </xsl:call-template>
-            </xsl:with-param>
-            <xsl:with-param name="tagUsages" tunnel="yes">
-              <xsl:for-each select="map:keys($tagTotals)">
-                <xsl:sort select="." />
-                <tagUsage gi="{.}" occurs="{$tagTotals(.)}" />
-              </xsl:for-each>
-            </xsl:with-param>
-          </xsl:apply-templates>
-        </xsl:result-document>
+        <xsl:choose>
+          <xsl:when test="$statsOut != ''">
+            <xsl:variable name="skipped" select="count($corpusDoc/tei:teiCorpus/xi:include) - map:size($okHrefs)" />
+            <xsl:message select="concat('INFO: writing chunk stats ', $statsOut, ' (', map:size($okHrefs), ' components, ', $skipped, ' skipped)')" />
+            <xsl:result-document href="{$statsOut}">
+              <stats words="{$wordsTotal}">
+                <xsl:for-each select="map:keys($tagTotals)">
+                  <xsl:sort select="." />
+                  <tagUsage gi="{.}" occurs="{$tagTotals(.)}" />
+                </xsl:for-each>
+                <xsl:sequence select="$issues" />
+                <xsl:for-each select="map:keys($okHrefs)">
+                  <xsl:sort select="." />
+                  <ok href="{.}" />
+                </xsl:for-each>
+              </stats>
+            </xsl:result-document>
+          </xsl:when>
+          <xsl:otherwise>
+            <xsl:call-template name="write-root">
+              <xsl:with-param name="corpusDoc" select="$corpusDoc" />
+              <xsl:with-param name="wordsTotal" select="$wordsTotal" />
+              <xsl:with-param name="tagTotals" select="$tagTotals" />
+              <xsl:with-param name="okHrefs" select="$okHrefs" />
+              <xsl:with-param name="issues" select="$issues" />
+            </xsl:call-template>
+          </xsl:otherwise>
+        </xsl:choose>
       </xsl:on-completion>
 
       <!-- Process component file -->

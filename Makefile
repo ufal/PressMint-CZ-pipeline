@@ -1053,69 +1053,115 @@ TT2teiANA-single: $(FILE)
 
 process-build: corpus-template dist-tei-ana dist-tei
 
-##$SLURM_BUILD_MEM_GB## memory (GB) of the slurm-process-build job; java heap (JAVA-MEMORY) gets $(SLURM_BUILD_HEAP_PCT) % of it
-SLURM_BUILD_MEM_GB ?= 32
-##$SLURM_BUILD_HEAP_PCT## java heap of slurm-process-build in % of SLURM_BUILD_MEM_GB, the rest is for JVM overhead (GC, metaspace, threads)
+##$SLURM_BUILD_JOBS## chunks processed in parallel by slurm-process-build (BUILD_JOBS)
+SLURM_BUILD_JOBS ?= 12
+##$SLURM_BUILD_HEAP_GB## java heap (GB) of one java process (one chunk) of slurm-process-build
+SLURM_BUILD_HEAP_GB ?= 12
+##$SLURM_BUILD_HEAP_PCT## java heap in % of the memory reserved per java process, the rest is for JVM overhead (GC, metaspace, threads)
 SLURM_BUILD_HEAP_PCT ?= 75
 ##$SLURM_BUILD_PARTITION## partition(s) of the slurm-process-build job
 SLURM_BUILD_PARTITION ?= cpu-troja,cpu-ms
-##slurm-process-build## submit process-build (corpus-template, dist-tei-ana, dist-tei) as ONE slurm job on a cpu node with $(SLURM_BUILD_MEM_GB)G memory
-#### distro.xsl processes components one by one and keeps only aggregated values: the memory does not grow
-#### with the corpus size (1000 components passed with -Xmx1g), it depends on the largest component.
-#### A huge heap does not help: java collects garbage only when the heap is almost full, so it grows up to -Xmx
-#### and the job is OOM killed when -Xmx plus JVM overhead exceeds the slurm limit (keep SLURM_BUILD_HEAP_PCT <= 80)
+# computed by the recipe shell (no $(shell): make >= 4.4 exports variables to it)
+SLURM_BUILD_MEM_GB = $$(( $(SLURM_BUILD_JOBS) * $(SLURM_BUILD_HEAP_GB) * 100 / $(SLURM_BUILD_HEAP_PCT) ))
+##slurm-process-build## submit process-build (corpus-template, dist-tei-ana, dist-tei) as ONE slurm job on a cpu node:
+#### chunks of $(BUILD_CHUNK) components, $(SLURM_BUILD_JOBS) java processes in parallel with -Xmx$(SLURM_BUILD_HEAP_GB)g each,
+#### job memory = SLURM_BUILD_JOBS * SLURM_BUILD_HEAP_GB / SLURM_BUILD_HEAP_PCT %
+#### the memory of one java process grows with the number of processed components: if a chunk fails with
+#### java.lang.OutOfMemoryError, use smaller BUILD_CHUNK (and rerun: finished chunks are skipped)
 #### logs: logs/slurm/build_<jobid>.out/.err, start/end in logs/PressMint-CZ.slurm.log
-#### make slurm-process-build SLURM_BUILD_MEM_GB=64
+#### make slurm-process-build SLURM_BUILD_JOBS=8 BUILD_CHUNK=500
 slurm-process-build:
 	@mkdir -p logs/slurm
-	@test $$(( $(SLURM_BUILD_MEM_GB) * $(SLURM_BUILD_HEAP_PCT) / 100 )) -ge 1 || { echo "ERROR: java heap would be < 1 GB (SLURM_BUILD_MEM_GB * SLURM_BUILD_HEAP_PCT / 100)" >&2; exit 1; }
+	@echo "INFO: $(SLURM_BUILD_JOBS) x -Xmx$(SLURM_BUILD_HEAP_GB)g, chunks of $(BUILD_CHUNK) components, job memory $(SLURM_BUILD_MEM_GB)G"
 	sbatch $(SBATCH_EXCLUDE) --job-name=PressMint-build \
 	       --partition=$(SLURM_BUILD_PARTITION) \
 	       --gres=none \
-	       --cpus-per-task=2 \
+	       --cpus-per-task=$$(( $(SLURM_BUILD_JOBS) + 1 )) \
 	       --mem=$(SLURM_BUILD_MEM_GB)G \
 	       --output=logs/slurm/build_%j.out \
 	       --error=logs/slurm/build_%j.err \
 	       --wrap='echo "$$(date +%Y-%m-%dT%T) START build $$SLURM_JOB_ID $$(hostname)" >> logs/PressMint-CZ.slurm.log; \
-	               /usr/bin/time -v make process-build SAMPLE=$(SAMPLE) DATA=$(DATA) JAVA-MEMORY=$$(( $(SLURM_BUILD_MEM_GB) * $(SLURM_BUILD_HEAP_PCT) / 100 )); RC=$$?; \
+	               /usr/bin/time -v make process-build SAMPLE=$(SAMPLE) DATA=$(DATA) JAVA-MEMORY=$(SLURM_BUILD_HEAP_GB) BUILD_JOBS=$(SLURM_BUILD_JOBS) BUILD_CHUNK=$(BUILD_CHUNK); RC=$$?; \
 	               echo "$$(date +%Y-%m-%dT%T) DONE build $$SLURM_JOB_ID $$(hostname) exit=$$RC" >> logs/PressMint-CZ.slurm.log; \
 	               exit $$RC'
 
 ##corpus-template## create TEI corpus template with xi:include for all TEI.ana components, this is used as input for distribution XSLT stylesheet to create final TEI documents with included headers and text
 #### include only TEI.ana components, because they are the most complete and contain all the information from TEI.text and TEI.facs
+#### the file is rewritten only when the list of components changed (so that an interrupted chunked build can be resumed)
 corpus-template:
-	echo '<?xml version="1.0" encoding="UTF-8"?>' > $(CORPUS_TEMPLATE)
-	echo '<teiCorpus xmlns="http://www.tei-c.org/ns/1.0"' >> $(CORPUS_TEMPLATE)
-	echo '     xml:id="PressMint-CZ"' >> $(CORPUS_TEMPLATE)
-	echo '     xml:lang="cs">' >> $(CORPUS_TEMPLATE)
-	find $(TEItextANA) -type f -name "*.xml" -printf "%P\n"| xargs -I {} echo '  <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="'{}'"/>' >> $(CORPUS_TEMPLATE)
-	echo '</teiCorpus>' >> $(CORPUS_TEMPLATE)
+	@{ echo '<?xml version="1.0" encoding="UTF-8"?>'; \
+	  echo '<teiCorpus xmlns="http://www.tei-c.org/ns/1.0"'; \
+	  echo '     xml:id="PressMint-CZ"'; \
+	  echo '     xml:lang="cs">'; \
+	  find $(TEItextANA) -type f -name "*.xml" -printf "%P\n" | LC_ALL=C sort \
+	    | sed 's@.*@  <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="&"/>@'; \
+	  echo '</teiCorpus>'; } > $(CORPUS_TEMPLATE).tmp
+	@if cmp -s $(CORPUS_TEMPLATE).tmp $(CORPUS_TEMPLATE); then \
+	  rm -f $(CORPUS_TEMPLATE).tmp; echo "INFO: $(CORPUS_TEMPLATE) unchanged"; \
+	else \
+	  mv $(CORPUS_TEMPLATE).tmp $(CORPUS_TEMPLATE); echo "INFO: $(CORPUS_TEMPLATE) written ($$(grep -c '<xi:include' $(CORPUS_TEMPLATE)) components)"; \
+	fi
 
-##dist-tei## create final TEI documents with included headers and text
+###### chunked build: the memory of one java process grows on the whole corpus (OOM even with 24 GB heap),
+###### so the components are processed in chunks, each by a separate java process, the root file is written
+###### at the end from the stats (word count, tag usages, newspapers, processed components) of all chunks
+##$BUILD_DIR## working directory of the chunked build (chunk corpus templates and their stats)
+BUILD_DIR := $(WORK)/build
+##$BUILD_CHUNK## number of components in one chunk (one java process) of dist-tei / dist-tei-ana
+BUILD_CHUNK ?= 500
+##$BUILD_JOBS## number of chunks processed in parallel (each java process gets -Xmx$(JAVA-MEMORY)g)
+BUILD_JOBS ?= 1
+BUILD_CHUNKS_DIR = $(BUILD_DIR)/chunks
+DISTRO_ARGS_ana = outDir=$(TEIANA) inComponentDir=$(TEItextANA) inFacsDir=$(TEIfacs) inHeaderDir=$(TEIheader) \
+	inTaxonomiesDir=$(TAXONOMIES) type=TEI.ana projectConfig=$(CONFIG)
+DISTRO_ARGS_tei = outDir=$(TEI) inComponentDir=$(TEItext) inFacsDir=$(TEIfacs) inHeaderDir=$(TEIheader) anaDir=$(TEIANA) \
+	inTaxonomiesDir=$(TAXONOMIES) type=TEI projectConfig=$(CONFIG)
+
+##build-chunks## split $(CORPUS_TEMPLATE) into corpus templates of $(BUILD_CHUNK) components ($(BUILD_CHUNKS_DIR)/chunkNNNNN.xml), only when the template is newer
+build-chunks:
+	@test -f $(CORPUS_TEMPLATE) || { echo "ERROR: missing $(CORPUS_TEMPLATE), run make corpus-template" >&2; exit 1; }
+	@if [ $(BUILD_CHUNKS_DIR)/.done -nt $(CORPUS_TEMPLATE) ] && [ "$$(cat $(BUILD_CHUNKS_DIR)/.done)" = "$(BUILD_CHUNK)" ]; then \
+	  echo "INFO: chunks in $(BUILD_CHUNKS_DIR) are up to date"; \
+	else \
+	  mkdir -p $(BUILD_CHUNKS_DIR) && find $(BUILD_CHUNKS_DIR) -maxdepth 1 -name 'chunk*' -type f -delete && \
+	  grep '<xi:include' $(CORPUS_TEMPLATE) | split -l $(BUILD_CHUNK) -d -a 5 - $(BUILD_CHUNKS_DIR)/chunk && \
+	  for l in $(BUILD_CHUNKS_DIR)/chunk?????; do \
+	    { sed '/<xi:include/,$$d' $(CORPUS_TEMPLATE); cat $$l; echo '</teiCorpus>'; } > $$l.xml && rm -f $$l; \
+	  done && echo $(BUILD_CHUNK) > $(BUILD_CHUNKS_DIR)/.done && \
+	  echo "INFO: $$(ls $(BUILD_CHUNKS_DIR)/chunk*.xml | wc -l) chunks of $(BUILD_CHUNK) components in $(BUILD_CHUNKS_DIR)"; \
+	fi
+
+# one chunk (CHUNK=file, DIST_TYPE=ana|tei): skipped when its stats are newer than the chunk
+dist-chunk:
+	@STATS=$(abspath $(BUILD_DIR))/stats-$(DIST_TYPE)/$(notdir $(CHUNK)); \
+	if [ "$$STATS" -nt "$(CHUNK)" ]; then echo "INFO: skipping $(DIST_TYPE) $(notdir $(CHUNK)), already done"; exit 0; fi; \
+	echo "INFO: $(DIST_TYPE) $(notdir $(CHUNK)) started"; \
+	$(SAXON) -xsl:Scripts/distro.xsl $(DISTRO_ARGS_$(DIST_TYPE)) statsOut=$$STATS.tmp $(abspath $(CHUNK)) \
+	  && mv $$STATS.tmp $$STATS && echo "INFO: $(DIST_TYPE) $(notdir $(CHUNK)) done"
+
+# all chunks of DIST_TYPE ($(BUILD_JOBS) in parallel), then the root file from their stats
+dist-chunked: build-chunks
+	@mkdir -p $(BUILD_DIR)/stats-$(DIST_TYPE)
+	@ls $(BUILD_CHUNKS_DIR)/chunk*.xml | xargs -P $(BUILD_JOBS) -I {} \
+	  $(MAKE) --no-print-directory dist-chunk CHUNK={} DIST_TYPE=$(DIST_TYPE) \
+	  || { echo "ERROR: some $(DIST_TYPE) chunks failed (see above), rerun to process only the failed ones" >&2; exit 1; }
+	@for c in $(BUILD_CHUNKS_DIR)/chunk*.xml; do \
+	  test -f $(BUILD_DIR)/stats-$(DIST_TYPE)/$$(basename $$c) || { echo "ERROR: missing stats of $$c" >&2; exit 1; }; \
+	done
+	@# stats of chunks that no longer exist (BUILD_CHUNK changed) must not be counted
+	@for s in $(BUILD_DIR)/stats-$(DIST_TYPE)/chunk*.xml; do \
+	  test -f $(BUILD_CHUNKS_DIR)/$$(basename $$s) || rm -f $$s; \
+	done
+	$(SAXON) -xsl:Scripts/distro.xsl $(DISTRO_ARGS_$(DIST_TYPE)) statsDir=$(abspath $(BUILD_DIR))/stats-$(DIST_TYPE) $(CORPUS_TEMPLATE)
+
+##dist-tei## create final TEI documents with included headers and text (chunked, see BUILD_CHUNK, BUILD_JOBS; needs dist-tei-ana)
 dist-tei: $(TEI)
-	$(SAXON) -xsl:Scripts/distro.xsl \
-	    outDir=$< \
-	    inComponentDir=$(TEItext) \
-	    inFacsDir=$(TEIfacs) \
-	    inHeaderDir=$(TEIheader) \
-	    anaDir=$(TEIANA) \
-	    inTaxonomiesDir=$(TAXONOMIES) \
-	    type=TEI \
-	    projectConfig=$(CONFIG) \
-	    $(CORPUS_TEMPLATE)
-	
+	$(MAKE) --no-print-directory dist-chunked DIST_TYPE=tei
 
-##dist-tei-ana## create final TEI documents with included headers and text
+##dist-tei-ana## create final TEI documents with included headers and text (chunked, see BUILD_CHUNK, BUILD_JOBS)
+#### an interrupted build is resumed: chunks with stats newer than the chunk are skipped
 dist-tei-ana: $(TEIANA)
-	$(SAXON) -xsl:Scripts/distro.xsl \
-	    outDir=$< \
-	    inComponentDir=$(TEItextANA) \
-	    inFacsDir=$(TEIfacs) \
-	    inHeaderDir=$(TEIheader) \
-	    inTaxonomiesDir=$(TAXONOMIES) \
-	    type=TEI.ana \
-	    projectConfig=$(CONFIG) \
-	    $(CORPUS_TEMPLATE)
+	$(MAKE) --no-print-directory dist-chunked DIST_TYPE=ana
 
 
 ######setup and resources
