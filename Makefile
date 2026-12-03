@@ -1053,18 +1053,22 @@ TT2teiANA-single: $(FILE)
 
 process-build: corpus-template dist-tei-ana dist-tei
 
-##$SLURM_BUILD_MEM_GB## memory (GB) of the slurm-process-build job; java heap (JAVA-MEMORY) gets this minus $(SLURM_BUILD_MEM_RESERVE_GB)
-SLURM_BUILD_MEM_GB ?= 600
-SLURM_BUILD_MEM_RESERVE_GB ?= 8
-##$SLURM_BUILD_PARTITION## partition(s) of the slurm-process-build job (needs nodes with enough memory)
+##$SLURM_BUILD_MEM_GB## memory (GB) of the slurm-process-build job; java heap (JAVA-MEMORY) gets $(SLURM_BUILD_HEAP_PCT) % of it
+SLURM_BUILD_MEM_GB ?= 32
+##$SLURM_BUILD_HEAP_PCT## java heap of slurm-process-build in % of SLURM_BUILD_MEM_GB, the rest is for JVM overhead (GC, metaspace, threads)
+SLURM_BUILD_HEAP_PCT ?= 75
+##$SLURM_BUILD_PARTITION## partition(s) of the slurm-process-build job
 SLURM_BUILD_PARTITION ?= cpu-troja,cpu-ms
 ##slurm-process-build## submit process-build (corpus-template, dist-tei-ana, dist-tei) as ONE slurm job on a cpu node with $(SLURM_BUILD_MEM_GB)G memory
-#### the distro XSLT (saxon) keeps the corpus in memory, java gets -Xmx$(SLURM_BUILD_MEM_GB)-$(SLURM_BUILD_MEM_RESERVE_GB) GB
+#### distro.xsl processes components one by one and keeps only aggregated values: the memory does not grow
+#### with the corpus size (1000 components passed with -Xmx1g), it depends on the largest component.
+#### A huge heap does not help: java collects garbage only when the heap is almost full, so it grows up to -Xmx
+#### and the job is OOM killed when -Xmx plus JVM overhead exceeds the slurm limit (keep SLURM_BUILD_HEAP_PCT <= 80)
 #### logs: logs/slurm/build_<jobid>.out/.err, start/end in logs/PressMint-CZ.slurm.log
-#### make slurm-process-build SLURM_BUILD_MEM_GB=256
+#### make slurm-process-build SLURM_BUILD_MEM_GB=64
 slurm-process-build:
 	@mkdir -p logs/slurm
-	@test $(SLURM_BUILD_MEM_GB) -gt $(SLURM_BUILD_MEM_RESERVE_GB) || { echo "ERROR: SLURM_BUILD_MEM_GB must be greater than SLURM_BUILD_MEM_RESERVE_GB" >&2; exit 1; }
+	@test $$(( $(SLURM_BUILD_MEM_GB) * $(SLURM_BUILD_HEAP_PCT) / 100 )) -ge 1 || { echo "ERROR: java heap would be < 1 GB (SLURM_BUILD_MEM_GB * SLURM_BUILD_HEAP_PCT / 100)" >&2; exit 1; }
 	sbatch $(SBATCH_EXCLUDE) --job-name=PressMint-build \
 	       --partition=$(SLURM_BUILD_PARTITION) \
 	       --gres=none \
@@ -1073,7 +1077,7 @@ slurm-process-build:
 	       --output=logs/slurm/build_%j.out \
 	       --error=logs/slurm/build_%j.err \
 	       --wrap='echo "$$(date +%Y-%m-%dT%T) START build $$SLURM_JOB_ID $$(hostname)" >> logs/PressMint-CZ.slurm.log; \
-	               /usr/bin/time -v make process-build SAMPLE=$(SAMPLE) DATA=$(DATA) JAVA-MEMORY=$$(( $(SLURM_BUILD_MEM_GB) - $(SLURM_BUILD_MEM_RESERVE_GB) )); RC=$$?; \
+	               /usr/bin/time -v make process-build SAMPLE=$(SAMPLE) DATA=$(DATA) JAVA-MEMORY=$$(( $(SLURM_BUILD_MEM_GB) * $(SLURM_BUILD_HEAP_PCT) / 100 )); RC=$$?; \
 	               echo "$$(date +%Y-%m-%dT%T) DONE build $$SLURM_JOB_ID $$(hostname) exit=$$RC" >> logs/PressMint-CZ.slurm.log; \
 	               exit $$RC'
 
