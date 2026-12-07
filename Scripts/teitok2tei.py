@@ -142,6 +142,7 @@ def fix_tokenized_hyphens(root):
     Line-end hyphen (<pc force="weak">) tokenized by flexipipe as a standalone token:
         <pc force="weak"><tok ...>=</tok></pc>             -> <tok force="weak" ...>=</tok> (becomes pc)
         <pc force="weak"><s/><tok ...>=</tok></pc>         -> <s/><tok force="weak" ...>=</tok>
+        <pc force="weak"><s><tok ...>=</tok></s></pc>      -> <s><tok force="weak" ...>=</tok></s>
         <pc force="weak"><tok ...>=</tok></pc><tok rpt="1"><lb break="no"/>xx</tok>
                                                            -> <tok ...><pc force="weak">=</pc><lb break="no"/>xx</tok>
     """
@@ -156,6 +157,20 @@ def fix_tokenized_hyphens(root):
             s.tail = None
             pc.addprevious(s)
         children = [c for c in pc if isinstance(c.tag, str)]
+        # whole one-token sentence inside pc: <pc force="weak"><s><tok>=</tok></s></pc> -> <s><tok force="weak">=</tok></s>
+        if (len(children) == 1 and localname(children[0].tag) == "s" and not (pc.text or "").strip()
+                and not (children[0].tail or "").strip()):
+            s = children[0]
+            s_children = [c for c in s if isinstance(c.tag, str)]
+            if (len(s_children) == 1 and localname(s_children[0].tag) == "tok"
+                    and not (s.text or "").strip() and not (s_children[0].tail or "").strip()):
+                print(f"  [PATCH] Converting tokenized hyphen pc with sentence {s.get('id')} into token {s_children[0].get('id')}", flush=True)
+                for k, v in pc.attrib.items():
+                    s_children[0].set(k, v)
+                s.tail = pc.tail
+                pc.addprevious(s)
+                pc.getparent().remove(pc)
+                continue
         if len(children) != 1 or localname(children[0].tag) != "tok" or (pc.text or "").strip() or (children[0].tail or "").strip():
             print(f"WARN: unexpected content of hyphen pc {xml_to_string_no_attr(pc)}", flush=True)
             continue

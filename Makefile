@@ -1043,11 +1043,14 @@ TT2teiANA-single-task: $(TEItextTT)/$(RELPATH)
 	make -e TT2teiANA-single FILE=$(TEItextTT)/$(RELPATH) OUTPUT=$(TEItextANA)/$(RELPATH)
 
 TT2teiANA-single: $(FILE)
-	grep -q '</tok>' $(FILE) \
-	&& python Scripts/teitok2tei.py \
+	@# conversion failure must not be reported as "not annotated"
+	if grep -q '</tok>' $(FILE); then \
+	  python Scripts/teitok2tei.py \
 			--input $(FILE) \
-			--output $(OUTPUT) \
-	|| echo "WARN: skipping $(FILE) because it is not annotated with TEItextTT or has no content"
+			--output $(OUTPUT); \
+	else \
+	  echo "WARN: skipping $(FILE) because it is not annotated with TEItextTT or has no content"; \
+	fi
 
 ###### Build TEI documents and corpus
 
