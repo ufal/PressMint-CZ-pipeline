@@ -406,6 +406,19 @@
   <xsl:template mode="compCleanup" match="tei:name[not(@type) and @ana] | tei:date[@ana] | tei:email[@ana] | tei:num[@ana] | tei:ref[@ana] | tei:time[@ana] | tei:unit[@ana] ">
     <xsl:apply-templates mode="compCleanup"/>
   </xsl:template>
+  <!-- empty body (e.g. issue with advertisements only, all in back) is not valid: mark missing content with gap
+       (body requires div or p, gap alone is not enough) -->
+  <xsl:template mode="compCleanup" match="tei:body[not(tei:*)]">
+    <xsl:message select="concat('WARN ', ancestor::tei:TEI/@xml:id, ': empty body, adding gap')" />
+    <xsl:copy>
+      <xsl:apply-templates mode="compCleanup" select="@*" />
+      <div>
+        <gap reason="editorial">
+          <desc xml:lang="en">No main text content in this issue.</desc>
+        </gap>
+      </div>
+    </xsl:copy>
+  </xsl:template>
   <xsl:template mode="compCleanup" match="*">
     <xsl:copy>
       <xsl:apply-templates mode="compCleanup" select="@*" />
