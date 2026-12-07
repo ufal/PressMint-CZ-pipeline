@@ -114,6 +114,75 @@ def remove_tokens_in_not_annotated(root):
         unwrap(el)
 
 
+def reattach_stray_dtoks(root):
+    """
+    Multiword token crossing a paragraph/sentence boundary: flexipipe writes its <dtok>s
+    outside of the <tok> (e.g. after </p>). Move them back into the nearest preceding
+    multiword token whose ord range covers them.
+    """
+    for dtok in root.xpath("//*[local-name()='dtok'][not(parent::*[local-name()='tok'])]"):
+        ord_ = dtok.get("ord", "")
+        target = None
+        cands = dtok.xpath("preceding::*[local-name()='tok'][contains(@ord, '-')][1]")
+        if cands and ord_.isdigit():
+            lo, _, hi = cands[0].get("ord").partition("-")
+            if lo.isdigit() and hi.isdigit() and int(lo) <= int(ord_) <= int(hi):
+                target = cands[0]
+        if target is None:
+            print(f"WARN: removing stray dtok {etree.tostring(dtok, encoding='unicode', with_tail=False)}", flush=True)
+            detach_keep_tail(dtok)
+            continue
+        print(f"  [PATCH] Moving stray dtok ord={ord_} into token {target.get('id')}", flush=True)
+        detach_keep_tail(dtok)
+        target.append(dtok)
+
+
+def fix_tokenized_hyphens(root):
+    """
+    Line-end hyphen (<pc force="weak">) tokenized by flexipipe as a standalone token:
+        <pc force="weak"><tok ...>=</tok></pc>             -> <tok force="weak" ...>=</tok> (becomes pc)
+        <pc force="weak"><s/><tok ...>=</tok></pc>         -> <s/><tok force="weak" ...>=</tok>
+        <pc force="weak"><tok ...>=</tok></pc><tok rpt="1"><lb break="no"/>xx</tok>
+                                                           -> <tok ...><pc force="weak">=</pc><lb break="no"/>xx</tok>
+    """
+    for pc in root.xpath("//*[local-name()='pc'][*[local-name()='tok' or local-name()='s']]"
+                         "[not(ancestor::*[local-name()='tok'])]"):
+        # sentence milestones inside pc go in front of it
+        for s in pc.xpath("./*[local-name()='s'][not(*)]"):
+            if (s.text or "").strip():
+                continue
+            print(f"  [PATCH] Moving sentence milestone {s.get('id')} out of hyphen pc", flush=True)
+            detach_keep_tail(s)
+            s.tail = None
+            pc.addprevious(s)
+        children = [c for c in pc if isinstance(c.tag, str)]
+        if len(children) != 1 or localname(children[0].tag) != "tok" or (pc.text or "").strip() or (children[0].tail or "").strip():
+            print(f"WARN: unexpected content of hyphen pc {xml_to_string_no_attr(pc)}", flush=True)
+            continue
+        tok = children[0]
+        nxt = pc.getnext()
+        if nxt is not None and isinstance(nxt.tag, str) and localname(nxt.tag) == "tok" and nxt.get("rpt") and not (pc.tail or "").strip():
+            # token split by pc boundary -> one token containing the hyphen
+            print(f"  [PATCH] Merging hyphen-split token {tok.get('id')}", flush=True)
+            for k, v in tok.attrib.items():
+                nxt.set(k, v)
+            del nxt.attrib["rpt"]
+            nxt.set("hyphmerged", "1")
+            pc.text = tok.text
+            pc.remove(tok)
+            pc.tail = nxt.text
+            nxt.text = None
+            pc.getparent().remove(pc)
+            nxt.insert(0, pc)
+            continue
+        print(f"  [PATCH] Converting tokenized hyphen pc into token {tok.get('id')}", flush=True)
+        for k, v in pc.attrib.items():
+            tok.set(k, v)
+        tok.tail = pc.tail
+        pc.addprevious(tok)
+        pc.getparent().remove(pc)
+
+
 def wrap_orphan_tokens(root):
     """
     Sentences crossing <p> boundary are encoded by TEITOK/flexipipe as an empty <s/>
@@ -206,6 +275,8 @@ def transform_text(tree):
     tree._setroot(root)
 
     remove_tokens_in_not_annotated(root)
+    reattach_stray_dtoks(root)
+    fix_tokenized_hyphens(root)
     s_links = wrap_orphan_tokens(root)
 
     # convert id -> xml:id
@@ -269,7 +340,8 @@ def transform_text(tree):
       # if (pc or lb or ...) is first or last in the token, then put outside the token
             # 1. Move to the left (First child check)
       while True:
-        elem = s.xpath("(.//*[local-name()='tok']/*[local-name()!='dtok'][not(preceding-sibling::node())])[1]")
+        # hyphen at the beginning of token merged from hyphen-split parts (fix_tokenized_hyphens) stays inside
+        elem = s.xpath("(.//*[local-name()='tok'][not(@hyphmerged)]/*[local-name()!='dtok'][not(preceding-sibling::node())])[1]")
         if not elem:
           break
         target = elem[0]
@@ -365,7 +437,8 @@ def process_token(tok, s_id, token_idx):
     upos = tok.get("upos", "")
     form = tok.get("form", "") or (tok.text or "")
     old_tag = localname(tok.tag)
-    new_tag = "pc" if upos in PUNCT_UPOS else "w"
+    # tokenized line-end hyphen (<pc force="weak">) stays pc
+    new_tag = "pc" if upos in PUNCT_UPOS or tok.get("force") else "w"
     tok.tag = q(new_tag)
     # transfer attributes
     attrs = {}
@@ -395,6 +468,11 @@ def process_token(tok, s_id, token_idx):
               continue
          if k == "lemma":
               attrs["lemma"] = v
+              continue
+         if k == "hyphmerged":
+              continue
+         if k == "force":
+              attrs["force"] = v
               continue
          print (f"WARN: Unhandled attribute {k}={v} in token {token_idx} of sentence {s_id}", flush=True)
     tok.attrib.clear()
