@@ -109,6 +109,8 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b1-p1",
@@ -277,6 +279,8 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b2-p1",
@@ -457,18 +461,20 @@
    ],
    "text_left": 156,
    "text_right": 637,
+   "first_left": 155,
+   "last_right": 635,
    "paragraphs": [
     {
      "id": "p1-b3-p1",
      "order": 3,
      "bbox": [
-      165,
+      153,
       443,
       623,
-      492
+      577
      ],
      "runin_title": false,
-     "text": "NA „MORAVSKOU ORLICE",
+     "text": "NA „MORAVSKOU ORLICE předplácí se v Brně: bez donášení měsíně.",
      "lines": [
       {
        "id": "r005-l004",
@@ -608,26 +614,7 @@
        ],
        "text": "NA „MORAVSKOU ORLICE",
        "conf": 0.999
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p2",
-     "order": 4,
-     "bbox": [
-      232,
-      485,
-      563,
-      540
-     ],
-     "runin_title": false,
-     "text": "předplácí se v Brně:",
-     "lines": [
+      },
       {
        "id": "r005-l007",
        "bbox": [
@@ -766,26 +753,7 @@
        ],
        "text": "předplácí se v Brně:",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p3",
-     "order": 5,
-     "bbox": [
-      153,
-      534,
-      515,
-      577
-     ],
-     "runin_title": false,
-     "text": "bez donášení měsíně.",
-     "lines": [
+      },
       {
        "id": "r005-l009",
        "bbox": [
@@ -933,8 +901,8 @@
      }
     },
     {
-     "id": "p1-b3-p4",
-     "order": 6,
+     "id": "p1-b3-p2",
+     "order": 4,
      "bbox": [
       155,
       545,
@@ -1110,16 +1078,16 @@
      }
     },
     {
-     "id": "p1-b3-p5",
-     "order": 7,
+     "id": "p1-b3-p3",
+     "order": 5,
      "bbox": [
-      232,
+      156,
       603,
-      550,
-      644
+      638,
+      704
      ],
      "runin_title": false,
-     "text": "Na předplaté lstky",
+     "text": "Na předplaté lstky znějící na 6 po sobě jdoucích čísel 48 laléřů.",
      "lines": [
       {
        "id": "r005-l015",
@@ -1247,26 +1215,7 @@
        ],
        "text": "Na předplaté lstky",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p6",
-     "order": 8,
-     "bbox": [
-      156,
-      631,
-      638,
-      678
-     ],
-     "runin_title": false,
-     "text": "znějící na 6 po sobě jdoucích",
-     "lines": [
+      },
       {
        "id": "r005-l016",
        "bbox": [
@@ -1405,26 +1354,7 @@
        ],
        "text": "znějící na 6 po sobě jdoucích",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p7",
-     "order": 9,
-     "bbox": [
-      276,
-      664,
-      524,
-      704
-     ],
-     "runin_title": false,
-     "text": "čísel 48 laléřů.",
-     "lines": [
+      },
       {
        "id": "r005-l018",
        "bbox": [
@@ -1536,16 +1466,16 @@
      }
     },
     {
-     "id": "p1-b3-p8",
-     "order": 10,
+     "id": "p1-b3-p4",
+     "order": 6,
      "bbox": [
       160,
       700,
       638,
-      752
+      774
      ],
      "runin_title": false,
-     "text": "Jednotlivá čísla po 8 h, sobotní",
+     "text": "Jednotlivá čísla po 8 h, sobotní v Brně po 10 hal.",
      "lines": [
       {
        "id": "r005-l021",
@@ -1685,26 +1615,7 @@
        ],
        "text": "Jednotlivá čísla po 8 h, sobotní",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p9",
-     "order": 11,
-     "bbox": [
-      264,
-      730,
-      537,
-      774
-     ],
-     "runin_title": false,
-     "text": "v Brně po 10 hal.",
-     "lines": [
+      },
       {
        "id": "r005-l022",
        "bbox": [
@@ -1828,16 +1739,16 @@
      }
     },
     {
-     "id": "p1-b3-p10",
-     "order": 12,
+     "id": "p1-b3-p5",
+     "order": 7,
      "bbox": [
       172,
       768,
-      548,
-      816
+      637,
+      968
      ],
      "runin_title": false,
-     "text": "Poštou měsíčě . . .",
+     "text": "Poštou měsíčě . . . čtvrtidně. . . 750 „ pololáně . . . 15.— celorčně. . . 30.— Jednotlivá čsla na venkově po 10 haléřích.",
      "lines": [
       {
        "id": "r005-l024",
@@ -1977,26 +1888,7 @@
        ],
        "text": "Poštou měsíčě . . .",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p11",
-     "order": 13,
-     "bbox": [
-      237,
-      798,
-      632,
-      850
-     ],
-     "runin_title": false,
-     "text": "čtvrtidně. . . 750",
-     "lines": [
+      },
       {
        "id": "r005-l026",
        "bbox": [
@@ -2135,26 +2027,7 @@
        ],
        "text": "čtvrtidně. . . 750",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p12",
-     "order": 14,
-     "bbox": [
-      217,
-      824,
-      632,
-      873
-     ],
-     "runin_title": false,
-     "text": "„ pololáně . . . 15.—",
-     "lines": [
+      },
       {
        "id": "r005-l028",
        "bbox": [
@@ -2293,26 +2166,7 @@
        ],
        "text": "„ pololáně . . . 15.—",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p13",
-     "order": 15,
-     "bbox": [
-      172,
-      850,
-      637,
-      936
-     ],
-     "runin_title": false,
-     "text": "celorčně. . . 30.— Jednotlivá čsla na venkově",
-     "lines": [
+      },
       {
        "id": "r005-l029",
        "bbox": [
@@ -2590,26 +2444,7 @@
        ],
        "text": "Jednotlivá čsla na venkově",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p14",
-     "order": 16,
-     "bbox": [
-      281,
-      924,
-      518,
-      968
-     ],
-     "runin_title": false,
-     "text": "po 10 haléřích.",
-     "lines": [
+      },
       {
        "id": "r005-l034",
        "bbox": [
@@ -2721,16 +2556,16 @@
      }
     },
     {
-     "id": "p1-b3-p15",
-     "order": 17,
+     "id": "p1-b3-p6",
+     "order": 8,
      "bbox": [
       153,
       960,
       635,
-      1013
+      1044
      ],
      "runin_title": false,
-     "text": "List vycház denně vyjímaje",
+     "text": "List vycház denně vyjímaje neděle a svátky.",
      "lines": [
       {
        "id": "r005-l039",
@@ -2870,26 +2705,7 @@
        ],
        "text": "List vycház denně vyjímaje",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b3-p16",
-     "order": 18,
-     "bbox": [
-      277,
-      996,
-      552,
-      1044
-     ],
-     "runin_title": false,
-     "text": "neděle a svátky.",
-     "lines": [
+      },
       {
        "id": "r005-l041",
        "bbox": [
@@ -3033,10 +2849,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b4-p1",
-     "order": 19,
+     "order": 9,
      "bbox": [
       683,
       610,
@@ -3214,10 +3032,12 @@
    ],
    "text_left": 1292,
    "text_right": 3235,
+   "first_left": 1292,
+   "last_right": 3235,
    "paragraphs": [
     {
      "id": "p1-b5-p1",
-     "order": 20,
+     "order": 10,
      "bbox": [
       1292,
       541,
@@ -3387,10 +3207,12 @@
    ],
    "text_left": 1271,
    "text_right": 2742,
+   "first_left": 1271,
+   "last_right": 2742,
    "paragraphs": [
     {
      "id": "p1-b6-p1",
-     "order": 21,
+     "order": 11,
      "bbox": [
       2617,
       1031,
@@ -3452,7 +3274,7 @@
     },
     {
      "id": "p1-b6-p2",
-     "order": 22,
+     "order": 12,
      "bbox": [
       1271,
       1109,
@@ -3621,10 +3443,12 @@
    ],
    "text_left": 3331,
    "text_right": 3812,
+   "first_left": 3339,
+   "last_right": 3813,
    "paragraphs": [
     {
      "id": "p1-b7-p1",
-     "order": 23,
+     "order": 13,
      "bbox": [
       3339,
       446,
@@ -3782,15 +3606,15 @@
     },
     {
      "id": "p1-b7-p2",
-     "order": 24,
+     "order": 14,
      "bbox": [
-      3451,
+      3339,
       492,
-      3695,
-      533
+      3810,
+      569
      ],
      "runin_title": false,
-     "text": "A E.. ..DICE",
+     "text": "A E.. ..DICE v Besedním domě, Eliščina tř",
      "lines": [
       {
        "id": "r016-l006",
@@ -3894,26 +3718,7 @@
        ],
        "text": "A E.. ..DICE",
        "conf": 0.973
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b7-p3",
-     "order": 25,
-     "bbox": [
-      3339,
-      521,
-      3810,
-      569
-     ],
-     "runin_title": false,
-     "text": "v Besedním domě, Eliščina tř",
-     "lines": [
+      },
       {
        "id": "r016-l008",
        "bbox": [
@@ -4061,8 +3866,8 @@
      }
     },
     {
-     "id": "p1-b7-p4",
-     "order": 26,
+     "id": "p1-b7-p3",
+     "order": 15,
      "bbox": [
       3332,
       563,
@@ -4358,16 +4163,16 @@
      }
     },
     {
-     "id": "p1-b7-p5",
-     "order": 27,
+     "id": "p1-b7-p4",
+     "order": 16,
      "bbox": [
       3400,
       637,
       3743,
-      679
+      714
      ],
      "runin_title": false,
-     "text": "Listy přijímují se",
+     "text": "Listy přijímují se frankované.",
      "lines": [
       {
        "id": "r016-l017",
@@ -4507,26 +4312,7 @@
        ],
        "text": "Listy přijímují se",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b7-p6",
-     "order": 28,
-     "bbox": [
-      3482,
-      669,
-      3681,
-      714
-     ],
-     "runin_title": false,
-     "text": "frankované.",
-     "lines": [
+      },
       {
        "id": "r016-l019",
        "bbox": [
@@ -4614,8 +4400,8 @@
      }
     },
     {
-     "id": "p1-b7-p7",
-     "order": 29,
+     "id": "p1-b7-p5",
+     "order": 17,
      "bbox": [
       3327,
       704,
@@ -5042,16 +4828,16 @@
      }
     },
     {
-     "id": "p1-b7-p8",
-     "order": 30,
+     "id": "p1-b7-p6",
+     "order": 18,
      "bbox": [
-      3486,
+      3328,
       820,
-      3676,
-      864
+      3813,
+      930
      ],
      "runin_title": false,
-     "text": "INSERÁTY",
+     "text": "INSERÁTY přijímá jen administrace a účtní« je mírně.",
      "lines": [
       {
        "id": "r016-l027",
@@ -5131,26 +4917,7 @@
        ],
        "text": "INSERÁTY",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b7-p9",
-     "order": 31,
-     "bbox": [
-      3328,
-      854,
-      3813,
-      905
-     ],
-     "runin_title": false,
-     "text": "přijímá jen administrace a účtní«",
-     "lines": [
+      },
       {
        "id": "r016-l030",
        "bbox": [
@@ -5289,26 +5056,7 @@
        ],
        "text": "přijímá jen administrace a účtní«",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p1-b7-p10",
-     "order": 32,
-     "bbox": [
-      3495,
-      889,
-      3657,
-      930
-     ],
-     "runin_title": false,
-     "text": "je mírně.",
-     "lines": [
+      },
       {
        "id": "r016-l032",
        "bbox": [
@@ -5384,8 +5132,8 @@
      }
     },
     {
-     "id": "p1-b7-p11",
-     "order": 33,
+     "id": "p1-b7-p7",
+     "order": 19,
      "bbox": [
       3331,
       924,
@@ -5804,10 +5552,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b8-p1",
-     "order": 34,
+     "order": 20,
      "bbox": [
       229,
       1104,
@@ -5960,10 +5710,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b9-p1",
-     "order": 35,
+     "order": 21,
      "bbox": [
       3435,
       1114,
@@ -6117,10 +5869,12 @@
    ],
    "text_left": 899,
    "text_right": 3070,
+   "first_left": 899,
+   "last_right": 3070,
    "paragraphs": [
     {
      "id": "p1-b10-p1",
-     "order": 36,
+     "order": 22,
      "bbox": [
       899,
       1336,
@@ -6296,10 +6050,12 @@
    ],
    "text_left": 113,
    "text_right": 3844,
+   "first_left": 121,
+   "last_right": 3844,
    "paragraphs": [
     {
      "id": "p1-b11-p1",
-     "order": 37,
+     "order": 23,
      "bbox": [
       1017,
       1679,
@@ -6437,7 +6193,7 @@
     },
     {
      "id": "p1-b11-p2",
-     "order": 38,
+     "order": 24,
      "bbox": [
       299,
       1782,
@@ -6575,7 +6331,7 @@
     },
     {
      "id": "p1-b11-p3",
-     "order": 39,
+     "order": 25,
      "bbox": [
       121,
       1838,
@@ -7011,7 +6767,7 @@
     },
     {
      "id": "p1-b11-p4",
-     "order": 40,
+     "order": 26,
      "bbox": [
       111,
       2016,
@@ -7593,10 +7349,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b12-p1",
-     "order": 41,
+     "order": 27,
      "bbox": [
       283,
       2355,
@@ -7769,10 +7527,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b13-p1",
-     "order": 42,
+     "order": 28,
      "bbox": [
       261,
       2450,
@@ -7949,10 +7709,12 @@
    ],
    "text_left": 191,
    "text_right": 1026,
+   "first_left": 123,
+   "last_right": 1026,
    "paragraphs": [
     {
      "id": "p1-b14-p1",
-     "order": 43,
+     "order": 29,
      "bbox": [
       121,
       2508,
@@ -8364,7 +8126,7 @@
     },
     {
      "id": "p1-b14-p2",
-     "order": 44,
+     "order": 30,
      "bbox": [
       191,
       2659,
@@ -9229,7 +8991,7 @@
     },
     {
      "id": "p1-b14-p3",
-     "order": 45,
+     "order": 31,
      "bbox": [
       191,
       2957,
@@ -9676,10 +9438,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b15-p1",
-     "order": 46,
+     "order": 32,
      "bbox": [
       183,
       3134,
@@ -9824,10 +9588,12 @@
    ],
    "text_left": 122,
    "text_right": 1026,
+   "first_left": 122,
+   "last_right": 1026,
    "paragraphs": [
     {
      "id": "p1-b16-p1",
-     "order": 47,
+     "order": 33,
      "bbox": [
       121,
       3184,
@@ -10540,10 +10306,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b17-p1",
-     "order": 48,
+     "order": 34,
      "bbox": [
       191,
       3488,
@@ -10716,10 +10484,12 @@
    ],
    "text_left": 194,
    "text_right": 1025,
+   "first_left": 194,
+   "last_right": 1025,
    "paragraphs": [
     {
      "id": "p1-b18-p1",
-     "order": 49,
+     "order": 35,
      "bbox": [
       248,
       3580,
@@ -10877,7 +10647,7 @@
     },
     {
      "id": "p1-b18-p2",
-     "order": 50,
+     "order": 36,
      "bbox": [
       210,
       3637,
@@ -11035,7 +10805,7 @@
     },
     {
      "id": "p1-b18-p3",
-     "order": 51,
+     "order": 37,
      "bbox": [
       187,
       3696,
@@ -12300,10 +12070,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b19-p1",
-     "order": 52,
+     "order": 38,
      "bbox": [
       241,
       4173,
@@ -12480,10 +12252,12 @@
    ],
    "text_left": 118,
    "text_right": 1021,
+   "first_left": 118,
+   "last_right": 1021,
    "paragraphs": [
     {
      "id": "p1-b20-p1",
-     "order": 53,
+     "order": 39,
      "bbox": [
       118,
       4224,
@@ -13590,7 +13364,7 @@
     },
     {
      "id": "p1-b20-p2",
-     "order": 54,
+     "order": 40,
      "bbox": [
       121,
       4623,
@@ -14049,10 +13823,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b21-p1",
-     "order": 55,
+     "order": 41,
      "bbox": [
       178,
       4820,
@@ -14229,10 +14005,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b22-p1",
-     "order": 56,
+     "order": 42,
      "bbox": [
       454,
       4878,
@@ -14373,10 +14151,12 @@
    ],
    "text_left": 120,
    "text_right": 1030,
+   "first_left": 120,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b23-p1",
-     "order": 57,
+     "order": 43,
      "bbox": [
       375,
       4971,
@@ -14553,10 +14333,12 @@
    ],
    "text_left": 121,
    "text_right": 1030,
+   "first_left": 121,
+   "last_right": 1030,
    "paragraphs": [
     {
      "id": "p1-b24-p1",
-     "order": 58,
+     "order": 44,
      "bbox": [
       121,
       5031,
@@ -14988,7 +14770,7 @@
     },
     {
      "id": "p1-b24-p2",
-     "order": 59,
+     "order": 45,
      "bbox": [
       124,
       5181,
@@ -15205,7 +14987,7 @@
     },
     {
      "id": "p1-b24-p3",
-     "order": 60,
+     "order": 46,
      "bbox": [
       120,
       5275,
@@ -16205,7 +15987,7 @@
     },
     {
      "id": "p1-b24-p4",
-     "order": 61,
+     "order": 47,
      "bbox": [
       120,
       5621,
@@ -16914,10 +16696,12 @@
    ],
    "text_left": 1065,
    "text_right": 1967,
+   "first_left": 1065,
+   "last_right": 1967,
    "paragraphs": [
     {
      "id": "p1-b25-p1",
-     "order": 62,
+     "order": 48,
      "bbox": [
       1064,
       2328,
@@ -17182,7 +16966,7 @@
     },
     {
      "id": "p1-b25-p2",
-     "order": 63,
+     "order": 49,
      "bbox": [
       1065,
       2427,
@@ -18181,10 +17965,12 @@
    ],
    "text_left": 1063,
    "text_right": 1973,
+   "first_left": 1063,
+   "last_right": 1973,
    "paragraphs": [
     {
      "id": "p1-b26-p1",
-     "order": 64,
+     "order": 50,
      "bbox": [
       1169,
       2806,
@@ -18341,10 +18127,12 @@
    ],
    "text_left": 1063,
    "text_right": 1964,
+   "first_left": 1063,
+   "last_right": 1963,
    "paragraphs": [
     {
      "id": "p1-b27-p1",
-     "order": 65,
+     "order": 51,
      "bbox": [
       1061,
       2864,
@@ -20321,7 +20109,7 @@
     },
     {
      "id": "p1-b27-p2",
-     "order": 66,
+     "order": 52,
      "bbox": [
       1061,
       3549,
@@ -22166,10 +21954,12 @@
    ],
    "text_left": 1063,
    "text_right": 1973,
+   "first_left": 1063,
+   "last_right": 1973,
    "paragraphs": [
     {
      "id": "p1-b28-p1",
-     "order": 67,
+     "order": 53,
      "bbox": [
       1343,
       4239,
@@ -22350,10 +22140,12 @@
    ],
    "text_left": 1067,
    "text_right": 1970,
+   "first_left": 1065,
+   "last_right": 1973,
    "paragraphs": [
     {
      "id": "p1-b29-p1",
-     "order": 68,
+     "order": 54,
      "bbox": [
       1064,
       4284,
@@ -25315,7 +25107,7 @@
     },
     {
      "id": "p1-b29-p2",
-     "order": 69,
+     "order": 55,
      "bbox": [
       1064,
       5337,
@@ -26870,10 +26662,12 @@
    ],
    "text_left": 2008,
    "text_right": 2907,
+   "first_left": 2008,
+   "last_right": 2907,
    "paragraphs": [
     {
      "id": "p1-b30-p1",
-     "order": 70,
+     "order": 56,
      "bbox": [
       2008,
       2330,
@@ -27324,10 +27118,12 @@
    ],
    "text_left": 1999,
    "text_right": 2909,
+   "first_left": 1999,
+   "last_right": 2909,
    "paragraphs": [
     {
      "id": "p1-b31-p1",
-     "order": 71,
+     "order": 57,
      "bbox": [
       2042,
       2503,
@@ -27631,10 +27427,12 @@
    ],
    "text_left": 2007,
    "text_right": 2904,
+   "first_left": 2007,
+   "last_right": 2904,
    "paragraphs": [
     {
      "id": "p1-b32-p1",
-     "order": 72,
+     "order": 58,
      "bbox": [
       2007,
       2658,
@@ -28057,10 +27855,12 @@
    ],
    "text_left": 1999,
    "text_right": 2909,
+   "first_left": 1999,
+   "last_right": 2909,
    "paragraphs": [
     {
      "id": "p1-b33-p1",
-     "order": 73,
+     "order": 59,
      "bbox": [
       2205,
       2834,
@@ -28233,10 +28033,12 @@
    ],
    "text_left": 1999,
    "text_right": 2898,
+   "first_left": 2001,
+   "last_right": 2898,
    "paragraphs": [
     {
      "id": "p1-b34-p1",
-     "order": 74,
+     "order": 60,
      "bbox": [
       1999,
       2919,
@@ -31618,10 +31420,12 @@
    ],
    "text_left": 1999,
    "text_right": 2909,
+   "first_left": 1999,
+   "last_right": 2909,
    "paragraphs": [
     {
      "id": "p1-b35-p1",
-     "order": 75,
+     "order": 61,
      "bbox": [
       2094,
       4141,
@@ -31782,10 +31586,12 @@
    ],
    "text_left": 1999,
    "text_right": 2909,
+   "first_left": 1999,
+   "last_right": 2909,
    "paragraphs": [
     {
      "id": "p1-b36-p1",
-     "order": 76,
+     "order": 62,
      "bbox": [
       2246,
       4228,
@@ -31966,10 +31772,12 @@
    ],
    "text_left": 2074,
    "text_right": 2904,
+   "first_left": 2009,
+   "last_right": 2904,
    "paragraphs": [
     {
      "id": "p1-b37-p1",
-     "order": 77,
+     "order": 63,
      "bbox": [
       2008,
       4289,
@@ -32385,7 +32193,7 @@
     },
     {
      "id": "p1-b37-p2",
-     "order": 78,
+     "order": 64,
      "bbox": [
       2078,
       4436,
@@ -32765,7 +32573,7 @@
     },
     {
      "id": "p1-b37-p3",
-     "order": 79,
+     "order": 65,
      "bbox": [
       2081,
       4586,
@@ -33062,7 +32870,7 @@
     },
     {
      "id": "p1-b37-p4",
-     "order": 80,
+     "order": 66,
      "bbox": [
       2074,
       4690,
@@ -33374,10 +33182,12 @@
    ],
    "text_left": 1999,
    "text_right": 2909,
+   "first_left": 1999,
+   "last_right": 2909,
    "paragraphs": [
     {
      "id": "p1-b38-p1",
-     "order": 81,
+     "order": 67,
      "bbox": [
       2008,
       4831,
@@ -33629,10 +33439,12 @@
    ],
    "text_left": 2009,
    "text_right": 2909,
+   "first_left": 2009,
+   "last_right": 2910,
    "paragraphs": [
     {
      "id": "p1-b39-p1",
-     "order": 82,
+     "order": 68,
      "bbox": [
       2009,
       4941,
@@ -35617,7 +35429,7 @@
     },
     {
      "id": "p1-b39-p2",
-     "order": 83,
+     "order": 69,
      "bbox": [
       2011,
       5636,
@@ -36350,10 +36162,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b40-p1",
-     "order": 84,
+     "order": 70,
      "bbox": [
       3101,
       2255,
@@ -36522,10 +36336,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b41-p1",
-     "order": 85,
+     "order": 71,
      "bbox": [
       3082,
       2366,
@@ -36670,10 +36486,12 @@
    ],
    "text_left": 2939,
    "text_right": 3841,
+   "first_left": 2936,
+   "last_right": 3836,
    "paragraphs": [
     {
      "id": "p1-b42-p1",
-     "order": 86,
+     "order": 72,
      "bbox": [
       3061,
       2464,
@@ -36831,7 +36649,7 @@
     },
     {
      "id": "p1-b42-p2",
-     "order": 87,
+     "order": 73,
      "bbox": [
       2936,
       2523,
@@ -37378,7 +37196,7 @@
     },
     {
      "id": "p1-b42-p3",
-     "order": 88,
+     "order": 74,
      "bbox": [
       2939,
       2751,
@@ -38595,10 +38413,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b43-p1",
-     "order": 89,
+     "order": 75,
      "bbox": [
       3076,
       3254,
@@ -38755,10 +38575,12 @@
    ],
    "text_left": 2942,
    "text_right": 3841,
+   "first_left": 2945,
+   "last_right": 3842,
    "paragraphs": [
     {
      "id": "p1-b44-p1",
-     "order": 90,
+     "order": 76,
      "bbox": [
       2940,
       3320,
@@ -41226,10 +41048,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b45-p1",
-     "order": 91,
+     "order": 77,
      "bbox": [
       3266,
       4242,
@@ -41350,10 +41174,12 @@
    ],
    "text_left": 2942,
    "text_right": 3846,
+   "first_left": 2942,
+   "last_right": 3847,
    "paragraphs": [
     {
      "id": "p1-b46-p1",
-     "order": 92,
+     "order": 78,
      "bbox": [
       2939,
       4299,
@@ -44040,10 +43866,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b47-p1",
-     "order": 93,
+     "order": 79,
      "bbox": [
       3098,
       5302,
@@ -44188,10 +44016,12 @@
    ],
    "text_left": 2949,
    "text_right": 3849,
+   "first_left": 2949,
+   "last_right": 3849,
    "paragraphs": [
     {
      "id": "p1-b48-p1",
-     "order": 94,
+     "order": 80,
      "bbox": [
       2949,
       5360,
@@ -44685,10 +44515,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b49-p1",
-     "order": 95,
+     "order": 81,
      "bbox": [
       3034,
       5597,
@@ -44857,10 +44689,12 @@
    ],
    "text_left": 2939,
    "text_right": 3848,
+   "first_left": 2939,
+   "last_right": 3848,
    "paragraphs": [
     {
      "id": "p1-b50-p1",
-     "order": 96,
+     "order": 82,
      "bbox": [
       3187,
       5684,
@@ -45037,10 +44871,12 @@
    ],
    "text_left": 2949,
    "text_right": 3856,
+   "first_left": 2949,
+   "last_right": 3856,
    "paragraphs": [
     {
      "id": "p1-b51-p1",
-     "order": 97,
+     "order": 83,
      "bbox": [
       2949,
       5742,
@@ -45475,7 +45311,7 @@
  "stats": {
   "columns": 4,
   "blocks": 51,
-  "paragraphs": 97,
+  "paragraphs": 83,
   "lines": 317,
   "chars": 10165,
   "noise_lines": 3,
@@ -45484,5 +45320,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 1,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:f7a52970-b8a3-11de-b6eb-000d606f5dc6/full/max/0/default.jpg"
 }

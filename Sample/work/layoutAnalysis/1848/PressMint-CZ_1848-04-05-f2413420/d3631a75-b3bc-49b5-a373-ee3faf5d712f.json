@@ -89,6 +89,8 @@
    ],
    "text_left": 1054,
    "text_right": 2139,
+   "first_left": 1054,
+   "last_right": 2139,
    "paragraphs": [
     {
      "id": "p3-b1-p1",
@@ -245,6 +247,8 @@
    ],
    "text_left": 2110,
    "text_right": 3198,
+   "first_left": 2110,
+   "last_right": 3198,
    "paragraphs": [
     {
      "id": "p3-b2-p1",
@@ -329,6 +333,8 @@
    ],
    "text_left": 51,
    "text_right": 1093,
+   "first_left": 51,
+   "last_right": 1093,
    "paragraphs": [
     {
      "id": "p3-b3-p1",
@@ -626,7 +632,7 @@
       }
      ],
      "flow": {
-      "id": "L106",
+      "id": "L61",
       "prev": "p2-b14-p1",
       "next": null
      }
@@ -1066,7 +1072,7 @@
       }
      ],
      "flow": {
-      "id": "L107",
+      "id": "L62",
       "prev": null,
       "next": "p3-b4-p1"
      }
@@ -1092,6 +1098,8 @@
    ],
    "text_left": 10,
    "text_right": 1070,
+   "first_left": 49,
+   "last_right": 1035,
    "paragraphs": [
     {
      "id": "p3-b4-p1",
@@ -1246,7 +1254,7 @@
       }
      ],
      "flow": {
-      "id": "L107",
+      "id": "L62",
       "prev": "p3-b3-p2",
       "next": null
      }
@@ -1255,13 +1263,13 @@
      "id": "p3-b4-p2",
      "order": 6,
      "bbox": [
-      155,
+      49,
       521,
       1087,
-      574
+      678
      ],
      "runin_title": false,
-     "text": "§. 32. I cizozemský spisowatel, redaktor, nakladatel",
+     "text": "§. 32. I cizozemský spisowatel, redaktor, nakladatel a tlačitel může se k zdejšímu saudu pohnati, když spis zem neb některého tuzemce uráží.",
      "lines": [
       {
        "id": "r003-l019",
@@ -1401,26 +1409,7 @@
        ],
        "text": "§. 32. I cizozemský spisowatel, redaktor, nakladatel",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L108",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p3",
-     "order": 7,
-     "bbox": [
-      50,
-      573,
-      1086,
-      628
-     ],
-     "runin_title": false,
-     "text": "a tlačitel může se k zdejšímu saudu pohnati, když spis",
-     "lines": [
+      },
       {
        "id": "r003-l022",
        "bbox": [
@@ -1567,26 +1556,7 @@
        ],
        "text": "a tlačitel může se k zdejšímu saudu pohnati, když spis",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L109",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p4",
-     "order": 8,
-     "bbox": [
-      49,
-      624,
-      666,
-      678
-     ],
-     "runin_title": false,
-     "text": "zem neb některého tuzemce uráží.",
-     "lines": [
+      },
       {
        "id": "r003-l025",
        "bbox": [
@@ -1728,22 +1698,22 @@
       }
      ],
      "flow": {
-      "id": "L110",
+      "id": "L63",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p5",
-     "order": 9,
+     "id": "p3-b4-p3",
+     "order": 7,
      "bbox": [
-      153,
+      48,
       675,
       1084,
-      725
+      877
      ],
      "runin_title": false,
-     "text": "§. 33. Neučiní-li cizozemský wydawatel nowin neb",
+     "text": "§. 33. Neučiní-li cizozemský wydawatel nowin neb časopisu usudku na něho wynešenému zadost, mohau se nowiny neb časopis na čas až 6 měsíců a, opakuje-li se prowinění, i na wždy zakázati.",
      "lines": [
       {
        "id": "r003-l028",
@@ -1883,26 +1853,7 @@
        ],
        "text": "§. 33. Neučiní-li cizozemský wydawatel nowin neb",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L111",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p6",
-     "order": 10,
-     "bbox": [
-      49,
-      729,
-      1083,
-      776
-     ],
-     "runin_title": false,
-     "text": "časopisu usudku na něho wynešenému zadost, mohau se",
-     "lines": [
+      },
       {
        "id": "r003-l031",
        "bbox": [
@@ -2041,26 +1992,7 @@
        ],
        "text": "časopisu usudku na něho wynešenému zadost, mohau se",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L112",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p7",
-     "order": 11,
-     "bbox": [
-      49,
-      780,
-      1082,
-      829
-     ],
-     "runin_title": false,
-     "text": "nowiny neb časopis na čas až 6 měsíců a, opakuje-li se",
-     "lines": [
+      },
       {
        "id": "r003-l034",
        "bbox": [
@@ -2199,26 +2131,7 @@
        ],
        "text": "nowiny neb časopis na čas až 6 měsíců a, opakuje-li se",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L113",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p8",
-     "order": 12,
-     "bbox": [
-      48,
-      832,
-      620,
-      877
-     ],
-     "runin_title": false,
-     "text": "prowinění, i na wždy zakázati.",
-     "lines": [
+      },
       {
        "id": "r003-l036",
        "bbox": [
@@ -2364,22 +2277,22 @@
       }
      ],
      "flow": {
-      "id": "L114",
+      "id": "L64",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p9",
-     "order": 13,
+     "id": "p3-b4-p4",
+     "order": 8,
      "bbox": [
-      145,
+      43,
       882,
       1078,
-      932
+      1084
      ],
      "runin_title": false,
-     "text": "§. 34. Práwo na potrestání pomine zastaralostí, když",
+     "text": "§. 34. Práwo na potrestání pomine zastaralostí, když w 6 měsících od chwíle dokončeného přestaupení zákonu o tisku pře se nepočne aneb w započaté při rowně po tak dlauhý čas se nepokračuje.",
      "lines": [
       {
        "id": "r003-l039",
@@ -2519,26 +2432,7 @@
        ],
        "text": "§. 34. Práwo na potrestání pomine zastaralostí, když",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L115",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p10",
-     "order": 14,
-     "bbox": [
-      48,
-      936,
-      1078,
-      983
-     ],
-     "runin_title": false,
-     "text": "w 6 měsících od chwíle dokončeného přestaupení zákonu",
-     "lines": [
+      },
       {
        "id": "r003-l042",
        "bbox": [
@@ -2677,26 +2571,7 @@
        ],
        "text": "w 6 měsících od chwíle dokončeného přestaupení zákonu",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L116",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p11",
-     "order": 15,
-     "bbox": [
-      43,
-      988,
-      1078,
-      1034
-     ],
-     "runin_title": false,
-     "text": "o tisku pře se nepočne aneb w započaté při rowně po",
-     "lines": [
+      },
       {
        "id": "r003-l045",
        "bbox": [
@@ -2835,26 +2710,7 @@
        ],
        "text": "o tisku pře se nepočne aneb w započaté při rowně po",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L117",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b4-p12",
-     "order": 16,
-     "bbox": [
-      43,
-      1037,
-      607,
-      1084
-     ],
-     "runin_title": false,
-     "text": "tak dlauhý čas se nepokračuje.",
-     "lines": [
+      },
       {
        "id": "r003-l048",
        "bbox": [
@@ -2996,14 +2852,14 @@
       }
      ],
      "flow": {
-      "id": "L118",
+      "id": "L65",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p13",
-     "order": 17,
+     "id": "p3-b4-p5",
+     "order": 9,
      "bbox": [
       37,
       1088,
@@ -3527,14 +3383,14 @@
       }
      ],
      "flow": {
-      "id": "L119",
+      "id": "L66",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p14",
-     "order": 18,
+     "id": "p3-b4-p6",
+     "order": 10,
      "bbox": [
       40,
       1295,
@@ -3824,14 +3680,14 @@
       }
      ],
      "flow": {
-      "id": "L120",
+      "id": "L67",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p15",
-     "order": 19,
+     "id": "p3-b4-p7",
+     "order": 11,
      "bbox": [
       26,
       1400,
@@ -5098,14 +4954,14 @@
       }
      ],
      "flow": {
-      "id": "L121",
+      "id": "L68",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p16",
-     "order": 20,
+     "id": "p3-b4-p8",
+     "order": 12,
      "bbox": [
       26,
       1863,
@@ -5601,14 +5457,14 @@
       }
      ],
      "flow": {
-      "id": "L122",
+      "id": "L69",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p17",
-     "order": 21,
+     "id": "p3-b4-p9",
+     "order": 13,
      "bbox": [
       21,
       2085,
@@ -6116,14 +5972,14 @@
       }
      ],
      "flow": {
-      "id": "L123",
+      "id": "L70",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p18",
-     "order": 22,
+     "id": "p3-b4-p10",
+     "order": 14,
      "bbox": [
       17,
       2290,
@@ -7390,14 +7246,14 @@
       }
      ],
      "flow": {
-      "id": "L124",
+      "id": "L71",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p19",
-     "order": 23,
+     "id": "p3-b4-p11",
+     "order": 15,
      "bbox": [
       15,
       2753,
@@ -8116,14 +7972,14 @@
       }
      ],
      "flow": {
-      "id": "L125",
+      "id": "L72",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p20",
-     "order": 24,
+     "id": "p3-b4-p12",
+     "order": 16,
      "bbox": [
       14,
       3028,
@@ -8341,14 +8197,14 @@
       }
      ],
      "flow": {
-      "id": "L126",
+      "id": "L73",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p21",
-     "order": 25,
+     "id": "p3-b4-p13",
+     "order": 17,
      "bbox": [
       7,
       3141,
@@ -10040,14 +9896,14 @@
       }
      ],
      "flow": {
-      "id": "L127",
+      "id": "L74",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p22",
-     "order": 26,
+     "id": "p3-b4-p14",
+     "order": 18,
      "bbox": [
       6,
       3764,
@@ -10587,14 +10443,14 @@
       }
      ],
      "flow": {
-      "id": "L128",
+      "id": "L75",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b4-p23",
-     "order": 27,
+     "id": "p3-b4-p15",
+     "order": 19,
      "bbox": [
       6,
       3973,
@@ -11166,7 +11022,7 @@
       }
      ],
      "flow": {
-      "id": "L129",
+      "id": "L76",
       "prev": null,
       "next": "p3-b5-p1"
      }
@@ -11192,10 +11048,12 @@
    ],
    "text_left": 5,
    "text_right": 1031,
+   "first_left": 5,
+   "last_right": 1031,
    "paragraphs": [
     {
      "id": "p3-b5-p1",
-     "order": 28,
+     "order": 20,
      "bbox": [
       5,
       4180,
@@ -11548,8 +11406,8 @@
       }
      ],
      "flow": {
-      "id": "L129",
-      "prev": "p3-b4-p23",
+      "id": "L76",
+      "prev": "p3-b4-p15",
       "next": null
      }
     }
@@ -11574,10 +11432,12 @@
    ],
    "text_left": 2,
    "text_right": 1029,
+   "first_left": 2,
+   "last_right": 1029,
    "paragraphs": [
     {
      "id": "p3-b6-p1",
-     "order": 29,
+     "order": 21,
      "bbox": [
       110,
       4334,
@@ -11728,14 +11588,14 @@
       }
      ],
      "flow": {
-      "id": "L130",
+      "id": "L77",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b6-p2",
-     "order": 30,
+     "order": 22,
      "bbox": [
       0,
       4396,
@@ -12446,7 +12306,7 @@
       }
      ],
      "flow": {
-      "id": "L131",
+      "id": "L78",
       "prev": null,
       "next": "p3-b7-p1"
      }
@@ -12472,10 +12332,12 @@
    ],
    "text_left": 1054,
    "text_right": 2139,
+   "first_left": 1054,
+   "last_right": 2139,
    "paragraphs": [
     {
      "id": "p3-b7-p1",
-     "order": 31,
+     "order": 23,
      "bbox": [
       1053,
       4139,
@@ -12566,7 +12428,7 @@
       }
      ],
      "flow": {
-      "id": "L131",
+      "id": "L78",
       "prev": "p3-b6-p2",
       "next": null
      }
@@ -12592,10 +12454,12 @@
    ],
    "text_left": 1054,
    "text_right": 2139,
+   "first_left": 1054,
+   "last_right": 2139,
    "paragraphs": [
     {
      "id": "p3-b8-p1",
-     "order": 32,
+     "order": 24,
      "bbox": [
       1123,
       213,
@@ -12861,7 +12725,7 @@
       }
      ],
      "flow": {
-      "id": "L132",
+      "id": "L79",
       "prev": null,
       "next": null
      }
@@ -12887,10 +12751,12 @@
    ],
    "text_left": 1054,
    "text_right": 2139,
+   "first_left": 1054,
+   "last_right": 2139,
    "paragraphs": [
     {
      "id": "p3-b9-p1",
-     "order": 33,
+     "order": 25,
      "bbox": [
       1393,
       426,
@@ -13021,7 +12887,7 @@
       }
      ],
      "flow": {
-      "id": "L133",
+      "id": "L80",
       "prev": null,
       "next": null
      }
@@ -13047,18 +12913,20 @@
    ],
    "text_left": 1065,
    "text_right": 2128,
+   "first_left": 1105,
+   "last_right": 2091,
    "paragraphs": [
     {
      "id": "p3-b10-p1",
-     "order": 34,
+     "order": 26,
      "bbox": [
-      1203,
+      1105,
       502,
       2142,
-      553
+      758
      ],
      "runin_title": false,
-     "text": "Abychom předešli mnohonásobné mylné powěsti a",
+     "text": "Abychom předešli mnohonásobné mylné powěsti a obecenstwu abychom wyjewili swé úmysly upřímně a zřetelně, widěli jsme se wedeny k tomu, abychom se nikoli jmenem stawowského sboru, nébrž jakožto jednotliwí jeho audowé oswědčili tímto:",
      "lines": [
       {
        "id": "r007-l018",
@@ -13198,26 +13066,7 @@
        ],
        "text": "Abychom předešli mnohonásobné mylné powěsti a",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L134",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p2",
-     "order": 35,
-     "bbox": [
-      1110,
-      553,
-      2139,
-      660
-     ],
-     "runin_title": false,
-     "text": "obecenstwu abychom wyjewili swé úmysly upřímně a zřetelně, widěli jsme se wedeny k tomu, abychom se nikoli",
-     "lines": [
+      },
       {
        "id": "r007-l021",
        "bbox": [
@@ -13499,26 +13348,7 @@
        ],
        "text": "telně, widěli jsme se wedeny k tomu, abychom se nikoli",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L135",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p3",
-     "order": 36,
-     "bbox": [
-      1107,
-      657,
-      2139,
-      708
-     ],
-     "runin_title": false,
-     "text": "jmenem stawowského sboru, nébrž jakožto jednotliwí",
-     "lines": [
+      },
       {
        "id": "r007-l027",
        "bbox": [
@@ -13665,26 +13495,7 @@
        ],
        "text": "jmenem stawowského sboru, nébrž jakožto jednotliwí",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L136",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p4",
-     "order": 37,
-     "bbox": [
-      1105,
-      712,
-      1649,
-      758
-     ],
-     "runin_title": false,
-     "text": "jeho audowé oswědčili tímto:",
-     "lines": [
+      },
       {
        "id": "r007-l029",
        "bbox": [
@@ -13830,22 +13641,22 @@
       }
      ],
      "flow": {
-      "id": "L137",
+      "id": "L81",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p5",
-     "order": 38,
+     "id": "p3-b10-p2",
+     "order": 27,
      "bbox": [
-      1198,
+      1101,
       761,
       2137,
-      812
+      1019
      ],
      "runin_title": false,
-     "text": "S utěchau a s wděčností wítáme rozhodnutí J. M. C.,",
+     "text": "S utěchau a s wděčností wítáme rozhodnutí J. M. C., že swým národům propůjčuje konstitucí, a že prwním a hlawním jejím základem bude zastaupení národu, kteréž se dokonale hodí k práwům a žádostem, k stupni wzdělanosti weškerých tříd, k interessům a národnostem.",
      "lines": [
       {
        "id": "r007-l032",
@@ -13985,26 +13796,7 @@
        ],
        "text": "S utěchau a s wděčností wítáme rozhodnutí J. M. C.,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L138",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p6",
-     "order": 39,
-     "bbox": [
-      1101,
-      812,
-      2136,
-      866
-     ],
-     "runin_title": false,
-     "text": "že swým národům propůjčuje konstitucí, a že prwním a",
-     "lines": [
+      },
       {
        "id": "r007-l035",
        "bbox": [
@@ -14143,26 +13935,7 @@
        ],
        "text": "že swým národům propůjčuje konstitucí, a že prwním a",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L139",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p7",
-     "order": 40,
-     "bbox": [
-      1102,
-      865,
-      2131,
-      915
-     ],
-     "runin_title": false,
-     "text": "hlawním jejím základem bude zastaupení národu, kteréž",
-     "lines": [
+      },
       {
        "id": "r007-l038",
        "bbox": [
@@ -14301,26 +14074,7 @@
        ],
        "text": "hlawním jejím základem bude zastaupení národu, kteréž",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L140",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p8",
-     "order": 41,
-     "bbox": [
-      1102,
-      916,
-      2131,
-      1019
-     ],
-     "runin_title": false,
-     "text": "se dokonale hodí k práwům a žádostem, k stupni wzdělanosti weškerých tříd, k interessům a národnostem.",
-     "lines": [
+      },
       {
        "id": "r007-l041",
        "bbox": [
@@ -14601,22 +14355,22 @@
       }
      ],
      "flow": {
-      "id": "L141",
+      "id": "L82",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p9",
-     "order": 42,
+     "id": "p3-b10-p3",
+     "order": 28,
      "bbox": [
-      1198,
+      1095,
       1018,
       2131,
-      1071
+      1485
      ],
      "runin_title": false,
-     "text": "Prohlašujeme, že podlé našeho přeswědčení musí",
+     "text": "Prohlašujeme, že podlé našeho přeswědčení musí swobodně wolné zastaupení weškerých měst ochranných čili municipalních, stawu selského, průmyslu, intelligencí, umění a wěd a t. p. býti základní wýminkau budaucího zastaupení národu; a že poslanci ti, kteří podlé slow patentu, dne 15. Března t. r. o konstitučním zřízení wydaného, mají swým časem posláni býti do Wídně, měliby wyjíti ze sněmu, shromážděného již podlé zastaupení národu nowě ustanoweného.",
      "lines": [
       {
        "id": "r007-l047",
@@ -14756,26 +14510,7 @@
        ],
        "text": "Prohlašujeme, že podlé našeho přeswědčení musí",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L142",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p10",
-     "order": 43,
-     "bbox": [
-      1102,
-      1073,
-      2131,
-      1122
-     ],
-     "runin_title": false,
-     "text": "swobodně wolné zastaupení weškerých měst ochranných",
-     "lines": [
+      },
       {
        "id": "r007-l050",
        "bbox": [
@@ -14914,26 +14649,7 @@
        ],
        "text": "swobodně wolné zastaupení weškerých měst ochranných",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L143",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p11",
-     "order": 44,
-     "bbox": [
-      1102,
-      1124,
-      2128,
-      1173
-     ],
-     "runin_title": false,
-     "text": "čili municipalních, stawu selského, průmyslu, intelligencí,",
-     "lines": [
+      },
       {
        "id": "r007-l053",
        "bbox": [
@@ -15072,26 +14788,7 @@
        ],
        "text": "čili municipalních, stawu selského, průmyslu, intelligencí,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L144",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p12",
-     "order": 45,
-     "bbox": [
-      1100,
-      1175,
-      2128,
-      1224
-     ],
-     "runin_title": false,
-     "text": "umění a wěd a t. p. býti základní wýminkau budaucího",
-     "lines": [
+      },
       {
        "id": "r007-l056",
        "bbox": [
@@ -15230,26 +14927,7 @@
        ],
        "text": "umění a wěd a t. p. býti základní wýminkau budaucího",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L145",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p13",
-     "order": 46,
-     "bbox": [
-      1097,
-      1228,
-      2128,
-      1383
-     ],
-     "runin_title": false,
-     "text": "zastaupení národu; a že poslanci ti, kteří podlé slow patentu, dne 15. Března t. r. o konstitučním zřízení wydaného, mají swým časem posláni býti do Wídně, měliby",
-     "lines": [
+      },
       {
        "id": "r007-l058",
        "bbox": [
@@ -15670,26 +15348,7 @@
        ],
        "text": "ného, mají swým časem posláni býti do Wídně, měliby",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L146",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b10-p14",
-     "order": 47,
-     "bbox": [
-      1095,
-      1385,
-      2126,
-      1485
-     ],
-     "runin_title": false,
-     "text": "wyjíti ze sněmu, shromážděného již podlé zastaupení národu nowě ustanoweného.",
-     "lines": [
+      },
       {
        "id": "r007-l067",
        "bbox": [
@@ -15970,14 +15629,14 @@
       }
      ],
      "flow": {
-      "id": "L147",
+      "id": "L83",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p15",
-     "order": 48,
+     "id": "p3-b10-p4",
+     "order": 29,
      "bbox": [
       1088,
       1485,
@@ -16823,14 +16482,14 @@
       }
      ],
      "flow": {
-      "id": "L148",
+      "id": "L84",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p16",
-     "order": 49,
+     "id": "p3-b10-p5",
+     "order": 30,
      "bbox": [
       1072,
       1797,
@@ -19368,14 +19027,14 @@
       }
      ],
      "flow": {
-      "id": "L149",
+      "id": "L85",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p17",
-     "order": 50,
+     "id": "p3-b10-p6",
+     "order": 31,
      "bbox": [
       1064,
       2726,
@@ -20038,14 +19697,14 @@
       }
      ],
      "flow": {
-      "id": "L150",
+      "id": "L86",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p18",
-     "order": 51,
+     "id": "p3-b10-p7",
+     "order": 32,
      "bbox": [
       1169,
       2987,
@@ -20188,14 +19847,14 @@
       }
      ],
      "flow": {
-      "id": "L151",
+      "id": "L87",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b10-p19",
-     "order": 52,
+     "id": "p3-b10-p8",
+     "order": 33,
      "bbox": [
       1055,
       3050,
@@ -23134,7 +22793,7 @@
       }
      ],
      "flow": {
-      "id": "L152",
+      "id": "L88",
       "prev": null,
       "next": null
      }
@@ -23160,10 +22819,12 @@
    ],
    "text_left": 1052,
    "text_right": 2087,
+   "first_left": 1052,
+   "last_right": 2087,
    "paragraphs": [
     {
      "id": "p3-b11-p1",
-     "order": 53,
+     "order": 34,
      "bbox": [
       1054,
       4296,
@@ -23433,14 +23094,14 @@
       }
      ],
      "flow": {
-      "id": "L153",
+      "id": "L89",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b11-p2",
-     "order": 54,
+     "order": 35,
      "bbox": [
       1052,
       4399,
@@ -23833,14 +23494,14 @@
       }
      ],
      "flow": {
-      "id": "L154",
+      "id": "L90",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b11-p3",
-     "order": 55,
+     "order": 36,
      "bbox": [
       1051,
       4558,
@@ -24126,7 +23787,7 @@
       }
      ],
      "flow": {
-      "id": "L155",
+      "id": "L91",
       "prev": null,
       "next": "p3-b12-p1"
      }
@@ -24152,10 +23813,12 @@
    ],
    "text_left": 2151,
    "text_right": 3197,
+   "first_left": 2166,
+   "last_right": 3187,
    "paragraphs": [
     {
      "id": "p3-b12-p1",
-     "order": 56,
+     "order": 37,
      "bbox": [
       2171,
       215,
@@ -24449,14 +24112,14 @@
       }
      ],
      "flow": {
-      "id": "L155",
+      "id": "L91",
       "prev": "p3-b11-p3",
       "next": null
      }
     },
     {
      "id": "p3-b12-p2",
-     "order": 57,
+     "order": 38,
      "bbox": [
       2166,
       331,
@@ -24849,14 +24512,14 @@
       }
      ],
      "flow": {
-      "id": "L156",
+      "id": "L92",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p3",
-     "order": 58,
+     "order": 39,
      "bbox": [
       2163,
       502,
@@ -25424,14 +25087,14 @@
       }
      ],
      "flow": {
-      "id": "L157",
+      "id": "L93",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p4",
-     "order": 59,
+     "order": 40,
      "bbox": [
       2158,
       721,
@@ -25649,14 +25312,14 @@
       }
      ],
      "flow": {
-      "id": "L158",
+      "id": "L94",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p5",
-     "order": 60,
+     "order": 41,
      "bbox": [
       2260,
       838,
@@ -25807,14 +25470,14 @@
       }
      ],
      "flow": {
-      "id": "L159",
+      "id": "L95",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p6",
-     "order": 61,
+     "order": 42,
      "bbox": [
       2155,
       898,
@@ -26390,14 +26053,14 @@
       }
      ],
      "flow": {
-      "id": "L160",
+      "id": "L96",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p7",
-     "order": 62,
+     "order": 43,
      "bbox": [
       2151,
       1116,
@@ -26691,14 +26354,14 @@
       }
      ],
      "flow": {
-      "id": "L161",
+      "id": "L97",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p8",
-     "order": 63,
+     "order": 44,
      "bbox": [
       2148,
       1235,
@@ -27127,14 +26790,14 @@
       }
      ],
      "flow": {
-      "id": "L162",
+      "id": "L98",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b12-p9",
-     "order": 64,
+     "order": 45,
      "bbox": [
       2144,
       1407,
@@ -27658,7 +27321,7 @@
       }
      ],
      "flow": {
-      "id": "L163",
+      "id": "L99",
       "prev": null,
       "next": null
      }
@@ -27684,10 +27347,12 @@
    ],
    "text_left": 2120,
    "text_right": 3168,
+   "first_left": 2141,
+   "last_right": 3139,
    "paragraphs": [
     {
      "id": "p3-b13-p1",
-     "order": 65,
+     "order": 46,
      "bbox": [
       2139,
       1670,
@@ -28366,14 +28031,14 @@
       }
      ],
      "flow": {
-      "id": "L164",
+      "id": "L100",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b13-p2",
-     "order": 66,
+     "order": 47,
      "bbox": [
       2508,
       1932,
@@ -28508,14 +28173,14 @@
       }
      ],
      "flow": {
-      "id": "L165",
+      "id": "L101",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b13-p3",
-     "order": 67,
+     "order": 48,
      "bbox": [
       2136,
       1997,
@@ -28805,14 +28470,14 @@
       }
      ],
      "flow": {
-      "id": "L166",
+      "id": "L102",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b13-p4",
-     "order": 68,
+     "order": 49,
      "bbox": [
       2239,
       2101,
@@ -28963,14 +28628,14 @@
       }
      ],
      "flow": {
-      "id": "L167",
+      "id": "L103",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b13-p5",
-     "order": 69,
+     "order": 50,
      "bbox": [
       2236,
       2153,
@@ -29121,22 +28786,22 @@
       }
      ],
      "flow": {
-      "id": "L168",
+      "id": "L104",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b13-p6",
-     "order": 70,
+     "order": 51,
      "bbox": [
       2232,
       2207,
       3171,
-      2258
+      2413
      ],
      "runin_title": false,
-     "text": "Die czechischen Ultras oben an, doch im Kampfe unter",
+     "text": "Die czechischen Ultras oben an, doch im Kampfe unter einander, aber in den lächerlichsten, wenn jetzt etwas lächerliches sein könnte. Aufgepaßt! Einigkeit ihr deutschen Brüder!!",
      "lines": [
       {
        "id": "r013-l114",
@@ -29276,26 +28941,7 @@
        ],
        "text": "Die czechischen Ultras oben an, doch im Kampfe unter",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L169",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b13-p7",
-     "order": 71,
-     "bbox": [
-      2284,
-      2259,
-      3171,
-      2308
-     ],
-     "runin_title": false,
-     "text": "einander, aber in den lächerlichsten, wenn jetzt etwas",
-     "lines": [
+      },
       {
        "id": "r013-l117",
        "bbox": [
@@ -29434,26 +29080,7 @@
        ],
        "text": "einander, aber in den lächerlichsten, wenn jetzt etwas",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L170",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b13-p8",
-     "order": 72,
-     "bbox": [
-      2276,
-      2307,
-      3171,
-      2359
-     ],
-     "runin_title": false,
-     "text": "lächerliches sein könnte. Aufgepaßt! Einigkeit ihr",
-     "lines": [
+      },
       {
        "id": "r013-l119",
        "bbox": [
@@ -29592,26 +29219,7 @@
        ],
        "text": "lächerliches sein könnte. Aufgepaßt! Einigkeit ihr",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L171",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b13-p9",
-     "order": 73,
-     "bbox": [
-      2276,
-      2357,
-      2635,
-      2413
-     ],
-     "runin_title": false,
-     "text": "deutschen Brüder!!",
-     "lines": [
+      },
       {
        "id": "r013-l122",
        "bbox": [
@@ -29753,14 +29361,14 @@
       }
      ],
      "flow": {
-      "id": "L172",
+      "id": "L105",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b13-p10",
-     "order": 74,
+     "id": "p3-b13-p7",
+     "order": 52,
      "bbox": [
       2126,
       2423,
@@ -31174,14 +30782,14 @@
       }
      ],
      "flow": {
-      "id": "L173",
+      "id": "L106",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b13-p11",
-     "order": 75,
+     "id": "p3-b13-p8",
+     "order": 53,
      "bbox": [
       2120,
       2958,
@@ -32134,14 +31742,14 @@
       }
      ],
      "flow": {
-      "id": "L174",
+      "id": "L107",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b13-p12",
-     "order": 76,
+     "id": "p3-b13-p9",
+     "order": 54,
      "bbox": [
       2117,
       3343,
@@ -33483,14 +33091,14 @@
       }
      ],
      "flow": {
-      "id": "L175",
+      "id": "L108",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b13-p13",
-     "order": 77,
+     "id": "p3-b13-p10",
+     "order": 55,
      "bbox": [
       2214,
       3876,
@@ -33617,14 +33225,14 @@
       }
      ],
      "flow": {
-      "id": "L176",
+      "id": "L109",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b13-p14",
-     "order": 78,
+     "id": "p3-b13-p11",
+     "order": 56,
      "bbox": [
       2106,
       3951,
@@ -34871,7 +34479,7 @@
       }
      ],
      "flow": {
-      "id": "L177",
+      "id": "L110",
       "prev": null,
       "next": null
      }
@@ -34883,7 +34491,7 @@
  "stats": {
   "columns": 3,
   "blocks": 13,
-  "paragraphs": 78,
+  "paragraphs": 56,
   "lines": 244,
   "chars": 11613,
   "noise_lines": 0,
@@ -34892,5 +34500,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 3,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:d3631a75-b3bc-49b5-a373-ee3faf5d712f/full/max/0/default.jpg"
 }

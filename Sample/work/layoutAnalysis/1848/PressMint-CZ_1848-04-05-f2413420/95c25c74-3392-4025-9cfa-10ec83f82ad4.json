@@ -80,6 +80,8 @@
    ],
    "text_left": 1115,
    "text_right": 2191,
+   "first_left": 1115,
+   "last_right": 2191,
    "paragraphs": [
     {
      "id": "p4-b1-p1",
@@ -218,7 +220,7 @@
       }
      ],
      "flow": {
-      "id": "L178",
+      "id": "L111",
       "prev": null,
       "next": null
      }
@@ -244,6 +246,8 @@
    ],
    "text_left": 100,
    "text_right": 1136,
+   "first_left": 103,
+   "last_right": 1129,
    "paragraphs": [
     {
      "id": "p4-b2-p1",
@@ -2225,7 +2229,7 @@
       }
      ],
      "flow": {
-      "id": "L179",
+      "id": "L112",
       "prev": null,
       "next": null
      }
@@ -2629,7 +2633,7 @@
       }
      ],
      "flow": {
-      "id": "L180",
+      "id": "L113",
       "prev": null,
       "next": null
      }
@@ -2655,6 +2659,8 @@
    ],
    "text_left": 93,
    "text_right": 1129,
+   "first_left": 93,
+   "last_right": 1129,
    "paragraphs": [
     {
      "id": "p4-b3-p1",
@@ -3047,7 +3053,7 @@
       }
      ],
      "flow": {
-      "id": "L181",
+      "id": "L114",
       "prev": null,
       "next": null
      }
@@ -3133,7 +3139,7 @@
       }
      ],
      "flow": {
-      "id": "L182",
+      "id": "L115",
       "prev": null,
       "next": null
      }
@@ -3159,6 +3165,8 @@
    ],
    "text_left": 90,
    "text_right": 1126,
+   "first_left": 90,
+   "last_right": 1126,
    "paragraphs": [
     {
      "id": "p4-b4-p1",
@@ -3877,7 +3885,7 @@
       }
      ],
      "flow": {
-      "id": "L183",
+      "id": "L116",
       "prev": null,
       "next": null
      }
@@ -3903,6 +3911,8 @@
    ],
    "text_left": 62,
    "text_right": 1113,
+   "first_left": 85,
+   "last_right": 1089,
    "paragraphs": [
     {
      "id": "p4-b5-p1",
@@ -7143,7 +7153,7 @@
       }
      ],
      "flow": {
-      "id": "L184",
+      "id": "L117",
       "prev": null,
       "next": null
      }
@@ -11638,7 +11648,7 @@
       }
      ],
      "flow": {
-      "id": "L185",
+      "id": "L118",
       "prev": null,
       "next": null
      }
@@ -12205,7 +12215,7 @@
       }
      ],
      "flow": {
-      "id": "L186",
+      "id": "L119",
       "prev": null,
       "next": "p4-b6-p1"
      }
@@ -12231,6 +12241,8 @@
    ],
    "text_left": 1161,
    "text_right": 2192,
+   "first_left": 1160,
+   "last_right": 2191,
    "paragraphs": [
     {
      "id": "p4-b6-p1",
@@ -13914,7 +13926,7 @@
       }
      ],
      "flow": {
-      "id": "L186",
+      "id": "L119",
       "prev": "p4-b5-p3",
       "next": null
      }
@@ -13940,6 +13952,8 @@
    ],
    "text_left": 1115,
    "text_right": 2191,
+   "first_left": 1115,
+   "last_right": 2191,
    "paragraphs": [
     {
      "id": "p4-b7-p1",
@@ -14074,7 +14088,7 @@
       }
      ],
      "flow": {
-      "id": "L187",
+      "id": "L120",
       "prev": null,
       "next": null
      }
@@ -14100,6 +14114,8 @@
    ],
    "text_left": 1136,
    "text_right": 2180,
+   "first_left": 1155,
+   "last_right": 2159,
    "paragraphs": [
     {
      "id": "p4-b8-p1",
@@ -17538,7 +17554,7 @@
       }
      ],
      "flow": {
-      "id": "L188",
+      "id": "L121",
       "prev": null,
       "next": null
      }
@@ -19519,7 +19535,7 @@
       }
      ],
      "flow": {
-      "id": "L189",
+      "id": "L122",
       "prev": null,
       "next": null
      }
@@ -19820,7 +19836,7 @@
       }
      ],
      "flow": {
-      "id": "L190",
+      "id": "L123",
       "prev": null,
       "next": null
      }
@@ -20117,7 +20133,7 @@
       }
      ],
      "flow": {
-      "id": "L191",
+      "id": "L124",
       "prev": null,
       "next": null
      }
@@ -20143,6 +20159,8 @@
    ],
    "text_left": 1120,
    "text_right": 2161,
+   "first_left": 1123,
+   "last_right": 2161,
    "paragraphs": [
     {
      "id": "p4-b9-p1",
@@ -21389,7 +21407,7 @@
       }
      ],
      "flow": {
-      "id": "L192",
+      "id": "L125",
       "prev": null,
       "next": null
      }
@@ -21415,6 +21433,8 @@
    ],
    "text_left": 1118,
    "text_right": 2152,
+   "first_left": 1121,
+   "last_right": 2152,
    "paragraphs": [
     {
      "id": "p4-b10-p1",
@@ -21986,7 +22006,7 @@
       }
      ],
      "flow": {
-      "id": "L193",
+      "id": "L126",
       "prev": null,
       "next": null
      }
@@ -22287,7 +22307,7 @@
       }
      ],
      "flow": {
-      "id": "L194",
+      "id": "L127",
       "prev": null,
       "next": null
      }
@@ -22584,7 +22604,7 @@
       }
      ],
      "flow": {
-      "id": "L195",
+      "id": "L128",
       "prev": null,
       "next": null
      }
@@ -23012,7 +23032,7 @@
       }
      ],
      "flow": {
-      "id": "L196",
+      "id": "L129",
       "prev": null,
       "next": null
      }
@@ -23038,6 +23058,8 @@
    ],
    "text_left": 1115,
    "text_right": 2191,
+   "first_left": 1115,
+   "last_right": 2191,
    "paragraphs": [
     {
      "id": "p4-b11-p1",
@@ -23192,7 +23214,7 @@
       }
      ],
      "flow": {
-      "id": "L197",
+      "id": "L130",
       "prev": null,
       "next": null
      }
@@ -23218,6 +23240,8 @@
    ],
    "text_left": 1106,
    "text_right": 2150,
+   "first_left": 1106,
+   "last_right": 2150,
    "paragraphs": [
     {
      "id": "p4-b12-p1",
@@ -23757,7 +23781,7 @@
       }
      ],
      "flow": {
-      "id": "L198",
+      "id": "L131",
       "prev": null,
       "next": null
      }
@@ -23783,6 +23807,8 @@
    ],
    "text_left": 2173,
    "text_right": 3246,
+   "first_left": 2173,
+   "last_right": 3246,
    "paragraphs": [
     {
      "id": "p4-b13-p1",
@@ -23913,7 +23939,7 @@
       }
      ],
      "flow": {
-      "id": "L199",
+      "id": "L132",
       "prev": null,
       "next": null
      }
@@ -23939,6 +23965,8 @@
    ],
    "text_left": 2212,
    "text_right": 3247,
+   "first_left": 2212,
+   "last_right": 3247,
    "paragraphs": [
     {
      "id": "p4-b14-p1",
@@ -24939,7 +24967,7 @@
       }
      ],
      "flow": {
-      "id": "L200",
+      "id": "L133",
       "prev": null,
       "next": null
      }
@@ -24965,6 +24993,8 @@
    ],
    "text_left": 2209,
    "text_right": 3245,
+   "first_left": 2209,
+   "last_right": 3245,
    "paragraphs": [
     {
      "id": "p4-b15-p1",
@@ -25389,7 +25419,7 @@
       }
      ],
      "flow": {
-      "id": "L201",
+      "id": "L134",
       "prev": null,
       "next": null
      }
@@ -25415,6 +25445,8 @@
    ],
    "text_left": 2173,
    "text_right": 3246,
+   "first_left": 2173,
+   "last_right": 3246,
    "paragraphs": [
     {
      "id": "p4-b16-p1",
@@ -25573,7 +25605,7 @@
       }
      ],
      "flow": {
-      "id": "L202",
+      "id": "L135",
       "prev": null,
       "next": null
      }
@@ -25599,18 +25631,20 @@
    ],
    "text_left": 2182,
    "text_right": 3233,
+   "first_left": 2211,
+   "last_right": 3204,
    "paragraphs": [
     {
      "id": "p4-b17-p1",
      "order": 27,
      "bbox": [
-      2301,
+      2180,
       942,
-      3088,
-      1004
+      3244,
+      3481
      ],
      "runin_title": true,
-     "text": "Staw bulharského národa. Ten",
+     "text": "Staw bulharského národa. Ten pod tak těžkým jarmem tureckým stenající býwá hněten i od odpadlíků; neboť již i řečtí jeho wladaři, jeaž podlé jména swého národ by měli brániti, ho trýznějí a drau. We Wraci w Bulharsku sedí wládyka Agapius, jenž již před 14 lety na tuto eparchii poslán pod sebau má ještě dwě města Plewen a Rjachowo. S počátku si lžiwými přípowědmi a pochlebowáním znal přikloniti lid. Jeho matka zarazila jako dobrá křesťanka z lásky k bulharskému národu školu pro ženské pohlawí, jenž stojí pátý, šestý rok. Ale k žalosti lidu ona skonala a tak připadla škola pod spráwu wládyky Agapia, který, místo co by matčin záwod podporowal, jmenowal w té škole dwě mladé díwky za učitelky, s nimiž on čas nečinně tráwiti a swým chtíčům slaužiti může. A poněwadž jedna těchto učitelek je we Wraci a druhá w Plewenu, nemá wládyka na jednom místě stání. — Nemůže-li který poddaný nečinnost wládykowu snésti a naříkat začne-li, očerní ho tento u pašete a bez dálšího wýslechu býwá spiat do paut a dán do wězení. Tak biskup wračanský starešiny městské, kteří mu na jeho rozkaz nechtěli 22.000 grošů sehnati a poslati, a do Wrace přišli s otázkau, proč jim on to psal, očernil u plewenského náčelníka, že se spikli a ručnice a bambitky skaupili, by se zdwihli proti pašeti. Náčelník poslal i hned rychlíka k pašeti, wyjewil mu onu lžiwau wládykowu žalobu, a on ony starešiny w pauta a u wězení dáti nařídil. A když jich newinnost seznal, hodil je do wětšího a temnějšího žaláře a jen na rukojemstwí hlawního tamnějšího kupce je propustil. Mimo to je řečený wládyka s náčelníkem rjachowačským we srozumění, a poddané, jenž hezké ženy mají, stíhá, tyto z jich obydí wywádí a Turky nabádá, by je honili a zabawili. Za pohřeb nebo swatbu wdowců musí se platit chiljada grošů. — Několik obywatelů chtělo, by w Lowči národní školy založeny byly, ale wládyka lidi z tohoto úmyslu zradil. Když proti wladyce lid chce učiniti žalobu, swolá on wšechny poddané swého města, aby písemně od sebe dali, že je žaloba lidu nesprawedliwá, a nechtějí-li měšťané podepsati, přimluwí se on za ně u pašy a ten je dá do wězení. — Awšak přeweliké bezzákonnosti a samowolnosti tohoto wládyky nemohu dlauho nésti; on na místo národního jazyka uwádí do církwe jazyk řecký; a když wšichni národowé swůj jazyk zwelebují, on bulharský jazyk a národnost hněte; a to jest, co národ může pobauřiti. Celý bulharský národ obrací se s krwawě-slzawýma očima k nebeskému stwořiteli, a hledě na Srbsko, Multansko a Řecko prosí ze srdce, by ho od nájezdu odpadlíků, a předewším od řeckého a surowého tohoto vládyky sprostil.",
      "lines": [
       {
        "id": "r013-l041",
@@ -25750,26 +25784,7 @@
        ],
        "text": "Staw bulharského národa. Ten",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L203",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b17-p2",
-     "order": 28,
-     "bbox": [
-      2180,
-      998,
-      3244,
-      3481
-     ],
-     "runin_title": false,
-     "text": "pod tak těžkým jarmem tureckým stenající býwá hněten i od odpadlíků; neboť již i řečtí jeho wladaři, jeaž podlé jména swého národ by měli brániti, ho trýznějí a drau. We Wraci w Bulharsku sedí wládyka Agapius, jenž již před 14 lety na tuto eparchii poslán pod sebau má ještě dwě města Plewen a Rjachowo. S počátku si lžiwými přípowědmi a pochlebowáním znal přikloniti lid. Jeho matka zarazila jako dobrá křesťanka z lásky k bulharskému národu školu pro ženské pohlawí, jenž stojí pátý, šestý rok. Ale k žalosti lidu ona skonala a tak připadla škola pod spráwu wládyky Agapia, který, místo co by matčin záwod podporowal, jmenowal w té škole dwě mladé díwky za učitelky, s nimiž on čas nečinně tráwiti a swým chtíčům slaužiti může. A poněwadž jedna těchto učitelek je we Wraci a druhá w Plewenu, nemá wládyka na jednom místě stání. — Nemůže-li který poddaný nečinnost wládykowu snésti a naříkat začne-li, očerní ho tento u pašete a bez dálšího wýslechu býwá spiat do paut a dán do wězení. Tak biskup wračanský starešiny městské, kteří mu na jeho rozkaz nechtěli 22.000 grošů sehnati a poslati, a do Wrace přišli s otázkau, proč jim on to psal, očernil u plewenského náčelníka, že se spikli a ručnice a bambitky skaupili, by se zdwihli proti pašeti. Náčelník poslal i hned rychlíka k pašeti, wyjewil mu onu lžiwau wládykowu žalobu, a on ony starešiny w pauta a u wězení dáti nařídil. A když jich newinnost seznal, hodil je do wětšího a temnějšího žaláře a jen na rukojemstwí hlawního tamnějšího kupce je propustil. Mimo to je řečený wládyka s náčelníkem rjachowačským we srozumění, a poddané, jenž hezké ženy mají, stíhá, tyto z jich obydí wywádí a Turky nabádá, by je honili a zabawili. Za pohřeb nebo swatbu wdowců musí se platit chiljada grošů. — Několik obywatelů chtělo, by w Lowči národní školy založeny byly, ale wládyka lidi z tohoto úmyslu zradil. Když proti wladyce lid chce učiniti žalobu, swolá on wšechny poddané swého města, aby písemně od sebe dali, že je žaloba lidu nesprawedliwá, a nechtějí-li měšťané podepsati, přimluwí se on za ně u pašy a ten je dá do wězení. — Awšak přeweliké bezzákonnosti a samowolnosti tohoto wládyky nemohu dlauho nésti; on na místo národního jazyka uwádí do církwe jazyk řecký; a když wšichni národowé swůj jazyk zwelebují, on bulharský jazyk a národnost hněte; a to jest, co národ může pobauřiti. Celý bulharský národ obrací se s krwawě-slzawýma očima k nebeskému stwořiteli, a hledě na Srbsko, Multansko a Řecko prosí ze srdce, by ho od nájezdu odpadlíků, a předewším od řeckého a surowého tohoto vládyky sprostil.",
-     "lines": [
+      },
       {
        "id": "r013-l045",
        "bbox": [
@@ -32500,14 +32515,14 @@
       }
      ],
      "flow": {
-      "id": "L204",
+      "id": "L136",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p4-b17-p3",
-     "order": 29,
+     "id": "p4-b17-p2",
+     "order": 28,
      "bbox": [
       2174,
       3482,
@@ -33500,14 +33515,14 @@
       }
      ],
      "flow": {
-      "id": "L205",
+      "id": "L137",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p4-b17-p4",
-     "order": 30,
+     "id": "p4-b17-p3",
+     "order": 29,
      "bbox": [
       2912,
       3846,
@@ -33646,7 +33661,7 @@
       }
      ],
      "flow": {
-      "id": "L206",
+      "id": "L138",
       "prev": null,
       "next": null
      }
@@ -33672,10 +33687,12 @@
    ],
    "text_left": 2172,
    "text_right": 3200,
+   "first_left": 2173,
+   "last_right": 3198,
    "paragraphs": [
     {
      "id": "p4-b18-p1",
-     "order": 31,
+     "order": 30,
      "bbox": [
       2171,
       3997,
@@ -34902,7 +34919,7 @@
       }
      ],
      "flow": {
-      "id": "L207",
+      "id": "L139",
       "prev": null,
       "next": null
      }
@@ -34928,10 +34945,12 @@
    ],
    "text_left": 2173,
    "text_right": 3246,
+   "first_left": 2173,
+   "last_right": 3246,
    "paragraphs": [
     {
      "id": "p4-b19-p1",
-     "order": 32,
+     "order": 31,
      "bbox": [
       2398,
       4533,
@@ -35074,7 +35093,7 @@
       }
      ],
      "flow": {
-      "id": "L208",
+      "id": "L140",
       "prev": null,
       "next": null
      }
@@ -35100,10 +35119,12 @@
    ],
    "text_left": 2173,
    "text_right": 3246,
+   "first_left": 2173,
+   "last_right": 3246,
    "paragraphs": [
     {
      "id": "p4-b20-p1",
-     "order": 33,
+     "order": 32,
      "bbox": [
       2171,
       4590,
@@ -35357,7 +35378,7 @@
       }
      ],
      "flow": {
-      "id": "L209",
+      "id": "L141",
       "prev": null,
       "next": null
      }
@@ -35381,7 +35402,7 @@
  "stats": {
   "columns": 3,
   "blocks": 20,
-  "paragraphs": 33,
+  "paragraphs": 32,
   "lines": 248,
   "chars": 12325,
   "noise_lines": 1,
@@ -35390,5 +35411,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 4,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:95c25c74-3392-4025-9cfa-10ec83f82ad4/full/max/0/default.jpg"
 }

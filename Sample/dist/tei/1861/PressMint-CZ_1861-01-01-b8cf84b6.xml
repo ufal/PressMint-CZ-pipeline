@@ -20,8 +20,8 @@
             <edition>1.0</edition>
          </editionStmt>
          <extent>
-            <measure unit="words" quantity="9545" xml:lang="en">9545 words</measure>
-            <measure unit="words" quantity="9545" xml:lang="cs">9545 slov</measure>
+            <measure unit="words" quantity="9546" xml:lang="en">9546 words</measure>
+            <measure unit="words" quantity="9546" xml:lang="cs">9546 slov</measure>
          </extent>
          <publicationStmt>
             <publisher>
@@ -56,13 +56,14 @@
       <encodingDesc>
          <tagsDecl>
             <namespace name="http://www.tei-c.org/ns/1.0">
+               <tagUsage gi="back" occurs="1"/>
                <tagUsage gi="body" occurs="1"/>
                <tagUsage gi="cb" occurs="32"/>
                <tagUsage gi="div" occurs="9"/>
                <tagUsage gi="front" occurs="1"/>
                <tagUsage gi="head" occurs="11"/>
                <tagUsage gi="lb" occurs="1377"/>
-               <tagUsage gi="p" occurs="227"/>
+               <tagUsage gi="p" occurs="179"/>
                <tagUsage gi="pb" occurs="8"/>
                <tagUsage gi="pc" occurs="367"/>
                <tagUsage gi="text" occurs="1"/>
@@ -11513,39 +11514,37 @@
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p1">Cena se zásilkou po poště: měsíčně 1 zl. 44 kr.</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb2"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p2">čtvrtletně 4 zl. 32 kr. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb3"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p1">Cena se zásilkou po poště: měsíčně 1 zl. 44 kr. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb2"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l2"/>čtvrtletně 4 zl. 32 kr. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb3"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l3"/>Pro Prahu: měsíčně 1 zl. čtvrtletně 3 zl. — kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p3">Za donášku do domu platí se měsíčně 10 kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p2">Za donášku do domu platí se měsíčně 10 kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb5.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c5.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p4">Jednotlivá čísla prodávají se po 6 kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p3">Jednotlivá čísla prodávají se po 6 kr.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb6"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c6"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb6.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c6.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p5">Odpovědný redaktor: <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb6.lb2"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p4">Odpovědný redaktor: <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb6.lb2"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c6.l2"/>JUD Julius Gréger.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb6.lb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c6.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p6">Vychází denně vyjma dny po velkých svátcích.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p5">Vychází denně vyjma dny po velkých svátcích.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p7">Za inserty platí se od řádků drobného tisku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb2"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p6">Za inserty platí se od řádků drobného tisku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb2"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7.l2"/>za první vytisknutí 6 kr., po druhé 5 kr. a za <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb3"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7.l3"/>každé následující 4 kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p8">Dopisy nefránkované se nepřijímaji.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p7">Dopisy nefránkované se nepřijímaji.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb1.cb7.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a1.c7.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p9">Redakce nachází se v Kolovratské třídě č. 862—II.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p8">Redakce nachází se v Kolovratské třídě č. 862—II.</p>
          </div>
       </front>
       <body>
@@ -11560,7 +11559,7 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head5">Telegramy Národních Listů.</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb2"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p10">Vídeň 31. prosince v 9 hodin 30 min. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb3"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p9">Vídeň 31. prosince v 9 hodin 30 min. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb3"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l3"/>večer. Uvěrní ústav platí za akcii 5% <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb4"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l4"/>úroků. Na večerní burse: Úvěrní ak<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb5"
@@ -11569,18 +11568,18 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l6"/>půjčka 73.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb7"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l7"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p11">Londýn, 31. prosince. Anglický bank <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb8"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p10">Londýn, 31. prosince. Anglický bank <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb8"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l8"/>zvýšil diskonto na 6%</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p12">Paříž, 31. prosince. Oddělení fran<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p11">Paříž, 31. prosince. Oddělení fran<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb10"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l10"/>couzského loďstva neopustilo ještě přístav <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb11"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l11"/>Gaetský. 3% duchod 67.55.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb12"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p13">Turin, 31. prosince. Peněžník Genero <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb13"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p12">Turin, 31. prosince. Peněžník Genero <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb13"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l13"/>se odebéře do Pařiže, aby uzavřel půjčku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l14"/>300 milionů.</p>
          </div>
@@ -11590,14 +11589,12 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head6">Program Národních Listů,</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb16"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l16"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p14">kterýž jsme rozeslali, jest základním kamenem, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb17"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l17"/>na němž dále, trvale a důsledne stavěti budeme,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb18"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l18"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p15">a protož jím počínáme vážné dílo své.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p13">kterýž jsme rozeslali, jest základním kamenem, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb17"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l17"/>na němž dále, trvale a důsledne stavěti budeme, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb18"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l18"/>a protož jím počínáme vážné dílo své.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb19"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l19"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p16">Učel těchto novin jest napomáhati politi<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p14">Učel těchto novin jest napomáhati politi<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb20"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l20"/>ckému a obecnému vzdělání národu našeho, aby <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb21"
@@ -11614,7 +11611,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l25"/>stojným ohlasem veliké naší minulosti.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb26"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l26"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p17">Z ohledu poměrů státních a ústavních žádá<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p15">Z ohledu poměrů státních a ústavních žádá<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb27"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l27"/>me důsledného provedení nejvyššího diplomu od <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb28"
@@ -11640,7 +11637,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l39"/>zemský.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb40"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l40"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p18">Diplom od 20. října 1860 zaručuje nám <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb41"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p16">Diplom od 20. října 1860 zaručuje nám <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb41"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c1.l41"/>právo historické. Historickou oprávněnou oso<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb1.lb42"
                    break="no"
@@ -11701,7 +11698,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c2.l22"/>valném, všem zemím kornny společném.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb2.lb23"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c2.l23"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p19">Privilegií politických mezi občany nechceme, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb2.lb24"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p17">Privilegií politických mezi občany nechceme, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb2.lb24"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c2.l24"/>majíce za to, že staré zřízení stavovské histori<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb2.lb25"
                    break="no"
@@ -11752,7 +11749,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l4"/>svého.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p20">Samosprávě rozumíme tak, aby všickni dle <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb6"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p18">Samosprávě rozumíme tak, aby všickni dle <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb6"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l6"/>zákonův přirozených vyvinutí údové státního tě<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb7"
                    break="no"
@@ -11813,12 +11810,12 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l39"/>nám zůstavil.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb40"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l40"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p21">Spolučinění občanů žádáme i v soudství, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb41"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p19">Spolučinění občanů žádáme i v soudství, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb41"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l41"/>kteréž si přejeme zřízené dle zásady veřejnosti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb42"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l42"/>a ústního jednání, oddělené od správy politické.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb43"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l43"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p22">Jako ve všem, žádáme svobody občanův též <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb44"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p20">Jako ve všem, žádáme svobody občanův též <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb44"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l44"/>vzhledem vyznání náboženského. Žádáme svobody <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb45"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l45"/>církve a neodvislosti její vnitřní správy od státu. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb46"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c3.l46"/>Otázky náboženské, zvláště dogmatické, nejsou <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb3.lb47"
@@ -11846,7 +11843,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l11"/>více překážet.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb12"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p23">I Židé jsou spoluobčané naši; my jsouce <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb13"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p21">I Židé jsou spoluobčané naši; my jsouce <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb13"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l13"/>důslední zastavatelé svobody občanské, chceme <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l14"/>též úplné občanské rovnoprávnosti Židů. Přeje<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb15"
@@ -11877,7 +11874,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l30"/>zákon Kristův nekáže.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb31"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l31"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p24">Vzhledem literatury a vší činnosti duševní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb32"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p22">Vzhledem literatury a vší činnosti duševní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb32"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l32"/>žádáme všem stejné svobody; chceme svobodu <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb33"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l33"/>tisku celou a pravou, neporušenou ordonancemi, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb34"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l34"/>libovolnými koncessemi a policejním dobrým <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb35"
@@ -11889,7 +11886,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l38"/>za slovo své.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb39"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l39"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p25">Jako ruchu duševnímu, žádáme svobody i <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb40"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p23">Jako ruchu duševnímu, žádáme svobody i <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb40"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l40"/>ruchu hmotnému — hospodářství národnímu. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb41"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a2.c4.l41"/>Přejeme si, aby vláda vystříhajíc se ovšem ná<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb2.cb4.lb42"
@@ -11932,7 +11929,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l12"/>v oboru vojenském i správním.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb13"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p26">Vzhledem k národnosti, kteráž je na ten čas <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb14"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p24">Vzhledem k národnosti, kteráž je na ten čas <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l14"/>nejmocnějším činitelem v životě státním, žádáme <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb15"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l15"/>národnosti své ve všem veřejném životě oné cti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb16"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l16"/>a šetrnosti, kteráž jí přísluší co národnosti histori<pc force="weak">-</pc>
@@ -12003,7 +12000,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l55"/>trhnouti nedovede.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb56"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l56"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p27">My jsme Slované a milujeme Slovanské <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb57"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p25">My jsme Slované a milujeme Slovanské <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb57"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l57"/>kmenovce své. Nebudeť zajisté nám Slovanům <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb58"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c1.l58"/>počteno za zločin, co se Němcům vespolek poklá<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb1.lb59"
@@ -12045,7 +12042,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l16"/>ká-li nás v budoucnosti.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb17"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l17"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p28">Vzhledem bratrův Slovákův přejeme vroucně, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb18"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p26">Vzhledem bratrův Slovákův přejeme vroucně, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb18"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l18"/>aby i jim se dostalo rovnoprávnosti a důstojného <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb19"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l19"/>postavení v mezích království uherského, o jehož <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb20"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l20"/>minulost, válečnou obranu i kulturní vyvinutí <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb21"
@@ -12090,7 +12087,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l41"/>mezi Čechy.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb42"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l42"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p29">Jakož pak Čech pokládá Slovana za bratra, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb43"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p27">Jakož pak Čech pokládá Slovana za bratra, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb43"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l43"/>Slováka za blížence svého, je nám Moravan ta<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb44"
                    break="no"
@@ -12119,7 +12116,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l58"/>vyhledával.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb59"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l59"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p30">To jsou naše zásady, jež v „Listech Ná<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p28">To jsou naše zásady, jež v „Listech Ná<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb60"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c2.l60"/>rodních“ zastupovati hodláme. Co žádáme, je <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb2.lb61"
@@ -12153,14 +12150,14 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l11"/>J. Wenzig, prof. V. Zelený a j.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb12"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p31">Stálí spolupracovníci naši budou: Vojtěch <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb13"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p29">Stálí spolupracovníci naši budou: Vojtěch <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb13"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l13"/>Bělák, Vítězslav Hálek, Jiljí Jahn, JUD. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l14"/>Jeřábek, Fr. Jeřábek, JUD. V. Svatek, dir. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb15"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l15"/>Leop. Zvonař, ve věcech uherských prof. M. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb16"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l16"/>Hattala a j.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb17"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l17"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p32">Ostatně nehledáme v provádění úkolu svého <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb18"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p30">Ostatně nehledáme v provádění úkolu svého <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb18"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l18"/>žádného monopolu. Každá hlava, každá ruka bo<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb19"
                    break="no"
@@ -12183,10 +12180,10 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l27"/>přátel a nepřátelé svých nepřátel.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb28"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p33">V Praze dne 20. prosince 1860.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p31">V Praze dne 20. prosince 1860.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb29"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l29"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p34">Redakce.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p32">Redakce.</p>
          </div>
          <div xml:id="PressMint-CZ_1861-01-01-b8cf84b6.div4" type="article">
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb30"
@@ -12194,7 +12191,7 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head7">Program p. ministra Schmerlinga.</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb31"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l31"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p35">Za posledních dnů neudálo se v politice Ra<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p33">Za posledních dnů neudálo se v politice Ra<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb32"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c3.l32"/>kouska nic tak důležitého jako okružné psaní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb3.lb33"
@@ -12320,7 +12317,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l10"/>mluvíme ještě později.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb11"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l11"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p36">Program Schmerlingův zamlčel ještě ledacos <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb12"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p34">Program Schmerlingův zamlčel ještě ledacos <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb12"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l12"/>jiného. On praví: že předcházející zasaho<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb13"
                    break="no"
@@ -12360,7 +12357,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l32"/>chvíle, co je p. Schmerling ministrem!</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb33"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l33"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p37">Jeho program přislibuje dále veřejné a ústní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb34"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p35">Jeho program přislibuje dále veřejné a ústní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb34"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l34"/>jednání v soudství a však mlčí o zavedení po<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb35"
                    break="no"
@@ -12370,7 +12367,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l36"/>bát bez šosú.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb37"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l37"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p38">Jeho program mluví dále o státech, mezi <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb38"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p36">Jeho program mluví dále o státech, mezi <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb38"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l38"/>něž se prý Rakousko postaví, a jež my obyčejně <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb39"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l39"/>konštitučními nazýváme. Pan minister vy<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb40"
@@ -12402,7 +12399,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l56"/>cím snad ještě liberálnější než Schmerlingův?</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb57"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l57"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p39">Také poměrův říše a zemí neuherských k <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb58"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p37">Také poměrův říše a zemí neuherských k <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb58"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l58"/>uherským podotknuto jen s obalem, že nevíme na <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb59"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l59"/>jisto, kterak si pan ministr tyto věci myslí a <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb60"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l60"/>přeje. To jsou vesměs otázky, o nichž bychom <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb61"
@@ -12452,7 +12449,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l90"/>Otevřený list p. školnímu radovi Marešovi.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb91"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l91"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p40">Chceli národ bez starosti a bez obavání do <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb92"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p38">Chceli národ bez starosti a bez obavání do <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb92"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l92"/>budoucnosti hleděti, nevyhnutelno mu, aby mládež <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb93"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l93"/>národně a k svobodě odchovával. — Jinak <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb3.cb4.lb94"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a1.c4.l94"/>octne se dříve nebo později na rozhraní, kde pře<pc force="weak">-</pc>
@@ -12485,7 +12482,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l8"/>doma i za hranicemi.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p41">Svobodné, národní vychování mláde<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p39">Svobodné, národní vychování mláde<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb10"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l10"/>že to jest čím národ stojí, čim postupuje a zna<pc force="weak">-</pc>
@@ -12495,7 +12492,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l12"/>tam přestává i život národní.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb13"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p42">Tak zajisté smýšleli nejosvícenější učitelé <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb14"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p40">Tak zajisté smýšleli nejosvícenější učitelé <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l14"/>národů uvědomělých a vzdělaných; tak i smýšle<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb15"
                    break="no"
@@ -12504,7 +12501,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l17"/>proti Vám, pane školní rado, veřejně vystoupili.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb18"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l18"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p43">Vládní system, panující po celé desítiletí <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb19"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p41">Vládní system, panující po celé desítiletí <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb19"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l19"/>právě minulé nepřičinil se o vychování mládeže <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb20"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l20"/>naší v směru svrchu podotčeném, v směru náro<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb21"
@@ -12521,38 +12518,30 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l28"/>tehdejšího ministerstva toho na Vás požadovaly.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb29"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l29"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p44">Mohli bychom o této germanisující horlivosti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb30"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p42">Mohli bychom o této germanisující horlivosti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb30"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l30"/>Vaší četných příkladův uvesti, než dostačí, když <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb31"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l31"/>jich zde podáme jen několik obecenstvu našemu <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb32"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l32"/>známějších.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb33"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l33"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p45">Za Vašeho úřadováni zaváděli se německé <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb34"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l34"/>učitelé na hlavní školy české;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb35"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l35"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p46">zaváděli se němečtí učitelé na reálky v mě<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p43">Za Vašeho úřadováni zaváděli se německé <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb34"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l34"/>učitelé na hlavní školy české; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb35"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l35"/>zaváděli se němečtí učitelé na reálky v mě<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb36"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l36"/>stech českých a učitelé čeští strkáni do krajů <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb37"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l37"/>německých;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb38"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l38"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p47">zavedeny německé školské sestry do Čech, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb39"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l39"/>které výhradně německy vyučují;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb40"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l40"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p48">reálky obsazeny nejvíce lidmi jazyka české<pc force="weak">-</pc>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l37"/>německých; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb38"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l38"/>zavedeny německé školské sestry do Čech, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb39"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l39"/>které výhradně německy vyučují; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb40"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l40"/>reálky obsazeny nejvíce lidmi jazyka české<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb41"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l41"/>ho ani gramatikálně, ani orthograficky neznají<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb42"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l42"/>cími, k snahám národním buď lhostejnými, buď <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb43"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l43"/>nepřátelskými;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb44"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l44"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p49">obsazena místa direktorská kaplany, kteří <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb45"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l43"/>nepřátelskými; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb44"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l44"/>obsazena místa direktorská kaplany, kteří <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb45"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l45"/>realního vzdělání nemají, ba podřízení jim uči<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb46"
                    break="no"
@@ -12561,19 +12550,15 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l48"/>můži skoušenému pouze pro bývalé čtvrté třídy.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb49"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l49"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p50">Za vašeho úřadování vyučováno až do roku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb50"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p44">Za vašeho úřadování vyučováno až do roku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb50"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l50"/>1859 skoro ve směsna reálkách německy, ba i <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb51"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l51"/>přikázané české přednášky o náboženství zaned<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb52"
                    break="no"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l52"/>bávány;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb53"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l53"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p51">zaveden místo řádných českých skolních kněh <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb54"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l54"/>německý surogát s českou terminologií;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb55"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l55"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p52">nenaučily se dítky ze čtvrté třidy vystupu<pc force="weak">-</pc>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l52"/>bávány; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb53"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l53"/>zaveden místo řádných českých skolních kněh <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb54"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l54"/>německý surogát s českou terminologií; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb55"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l55"/>nenaučily se dítky ze čtvrté třidy vystupu<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb56"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l56"/>jící češtině, což direktoři středních ústavů do<pc force="weak">-</pc>
@@ -12584,17 +12569,13 @@
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb59"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l59"/>řizuje, že nemá čeština němčinou nikdy újmy <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb60"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l60"/>trpěti;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb61"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l61"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p53">byla němčina úřední řečí při úřadování škol<pc force="weak">-</pc>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l60"/>trpěti; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb61"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l61"/>byla němčina úřední řečí při úřadování škol<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb62"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l62"/>ním, katalalogy, Stundeneintheilungy atd., všechno <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb63"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l63"/>bylo německé;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb64"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l64"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p54">potlačeny jsou r. 1857 sbírky na české <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb65"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l63"/>bylo německé; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb64"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l64"/>potlačeny jsou r. 1857 sbírky na české <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb65"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l65"/>pedagogium Mladoboleslavské, ač jste Vy sám <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb66"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l66"/>tehdá sbíral na pedagogium Pražské, Litoměři<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb67"
@@ -12603,25 +12584,19 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l68"/>na národnost českou považovalo, a posud po<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb69"
                    break="no"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l69"/>važuje;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb70"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l70"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p55">nestala se řeč česká na německé reálce <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb71"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l69"/>važuje; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb70"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l70"/>nestala se řeč česká na německé reálce <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb71"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l71"/>Pražské navzdor veliké většině žákův českých <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb72"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l72"/>předmětem obligátním, taktéž ani na reálce Li<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb73"
                    break="no"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l73"/>berecké;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb74"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l74"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p56">zůstala malostranská Musterhauptschule cele <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb75"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l73"/>berecké; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb74"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l74"/>zůstala malostranská Musterhauptschule cele <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb75"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l75"/>německou, s německými učiteli, bez vyučování <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb76"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l76"/>náboženství v řeči české, bez vyučováni českému <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb77"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l77"/>jazyku, taktéž jest reálka Týnská zcelá německá, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb78"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l78"/>z větší části s německými učiteli;</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb79"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l79"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p57">nežádala se a nežádá kvalifikace česká; dosa<pc force="weak">-</pc>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l78"/>z větší části s německými učiteli; <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb79"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l79"/>nežádala se a nežádá kvalifikace česká; dosa<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb80"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l80"/>zováni jsou na mnoze učitelé bez zákonitě pře<pc force="weak">-</pc>
@@ -12631,7 +12606,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l82"/>Vaše odporuční lístky a t. d. a t. d.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb83"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l83"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p58">Protož není snad osobnosti, o které by se <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb84"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p45">Protož není snad osobnosti, o které by se <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb84"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l84"/>bylo v době novější v české žurnalistice tolik <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb85"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l85"/>psalo jako o Vás, pane rado školní. — Že my <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb86"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c1.l86"/>hned na začátku našich listů národních též slovo <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb1.lb87"
@@ -12680,7 +12655,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l10"/>blahobyt národní!</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb11"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l11"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p59">Že vychování toto však státi musí na půdě <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb12"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p46">Že vychování toto však státi musí na půdě <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb12"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l12"/>národnosti, že musí díti jazykem máterským, jest <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb13"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l13"/>pravda všestranně mnohonásobně osvětlená a do<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb14"
@@ -12688,7 +12663,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l14"/>kázaná, že dalších řeči o ní šířiti zbytečno.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb15"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l15"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p60">A že ste Vy, pane rado, nešetřil jazyka na<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p47">A že ste Vy, pane rado, nešetřil jazyka na<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb16"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l16"/>šeho ve školách Vám svěřených, a nepodporoval <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb17"
@@ -12696,7 +12671,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l18"/>ústavů našich o tom svědčí facta, svrchu uvedená.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb19"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l19"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p61">My upřimně vyznati se musíme, že v dosa<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p48">My upřimně vyznati se musíme, že v dosa<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb20"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l20"/>vádním úřadování Vašem nespatřujeme šetření <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb21"
@@ -12706,14 +12681,14 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l22"/>vání, skracování a utlačování národnosti české.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb23"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l23"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p62">Rány národnosti naší ve školách středních <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb24"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p49">Rány národnosti naší ve školách středních <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb24"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l24"/>Vámi zasazené, nedají se lehce zaceliti, krvácejit <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb25"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l25"/>podnes, a budou ještě dlouho krváceti, i kdyby <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb26"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l26"/>jste je zakrývati chtěl obvazkem výmluv a slov <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb27"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l27"/>nejskvělejších.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb28"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p63">Vy, pane rado, povstana s systemem germa<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p50">Vy, pane rado, povstana s systemem germa<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb29"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l29"/>nisující centralisace, nyní již ztroskotaným, jste <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb30"
@@ -12730,7 +12705,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l36"/>rodní. —</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb37"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l37"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p64">Každý vládní system má své přívržence. — <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb38"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p51">Každý vládní system má své přívržence. — <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb38"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l38"/>Nejspůsobilejším a nejčelnějším dostávají se oby<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb39"
                    break="no"
@@ -12738,13 +12713,13 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l40"/>hlavní podporou, a takřka výkonnou mocí jeho.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb41"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l41"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p65">Padne-li ale system, padají s ním též jednou <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb42"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p52">Padne-li ale system, padají s ním též jednou <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb42"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l42"/>dobou čelní jeho podporovatelé, ovšem jsou-li <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb43"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l43"/>mužové důslední, jímž jde čest a přesvědčení <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb44"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l44"/>nad ctižádost a zisk osobní. —</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb45"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l45"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p66">Očekávali jsme tudiž všickni, že diplom od <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb46"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p53">Očekávali jsme tudiž všickni, že diplom od <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb46"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l46"/>20. října 1860, nímž stará centralisace a germa<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb47"
                    break="no"
@@ -12754,7 +12729,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l50"/>která v národu našem proti Vám povstala.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb51"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l51"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p67">Nadějeme se však, že poznáv nemožnost <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb52"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p54">Nadějeme se však, že poznáv nemožnost <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb52"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l52"/>dalšího trvání v úřadě svém, v době nejblíže příští, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb53"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l53"/>konečně složíte úřad dosavádní činností své — <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb54"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l54"/>nečekaje, až by vláda sama, seznavši spravedlivé <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb55"
@@ -12764,10 +12739,10 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l56"/>stila. —</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb57"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l57"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p68">V Praze dne 1. ledna 1861.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p55">V Praze dne 1. ledna 1861.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb58"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l58"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p69">Gr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p56">Gr.</p>
          </div>
          <div xml:id="PressMint-CZ_1861-01-01-b8cf84b6.div5" type="article">
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb59"
@@ -12775,7 +12750,7 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head8">Politické zprávy.</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb60"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l60"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p70">Videň, 29. prosince. Přivtělení Vojvodiny <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb61"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p57">Videň, 29. prosince. Přivtělení Vojvodiny <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb61"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l61"/>ku koruně Uherské jest úředně prohlášeno. — <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb62"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l62"/>Jak dalece tento krok vládní, který ostatně bez <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb2.lb63"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c2.l63"/>slyšení zastupitelstva, ze svobodných voleb veške<pc force="weak">-</pc>
@@ -12851,7 +12826,7 @@
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p71">— „Wiener Zeitung“ uveřejňuje následující <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb2"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p58">— „Wiener Zeitung“ uveřejňuje následující <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb2"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l2"/>oznámení: Jelikož dle Nejvyššího císařského na<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb3"
                    break="no"
@@ -12876,7 +12851,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l13"/>brné šestáky.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb14"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l14"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p72">— Hlasy naše o rovnoprávnost národní ne<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p59">— Hlasy naše o rovnoprávnost národní ne<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb15"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l15"/>zůstávají bez ohlasu. Vídeňský aristokratický ča<pc force="weak">-</pc>
@@ -12897,7 +12872,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l22"/>zyku se pilně učiti.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb23"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l23"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p73">— Vrchní státní zástupce a rada u ban<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p60">— Vrchní státní zástupce a rada u ban<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb24"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l24"/>ského stolu Jan Mazuranič byl jmenován za <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb25"
@@ -12908,7 +12883,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l27"/>tinské.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb28"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p74">A Pešť-Budín, dne 28. prosince. „Tantae <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb29"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p61">A Pešť-Budín, dne 28. prosince. „Tantae <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb29"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l29"/>molis erat —“ musíme i my zvolati s Virgilem, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb30"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l30"/>a však ne „romanam condere gentem,“ nýbrž <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb31"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l31"/>pořádné, čest a poctivé smýšlení národa českého <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb32"
@@ -13040,11 +13015,11 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l105"/>rintu Slávy:“</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb106"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l106"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p75">Berlin, 30. prosince. Zemský sněm svolán <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb107"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p62">Berlin, 30. prosince. Zemský sněm svolán <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb107"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l107"/>na 14. ledna 1861. (Tel. Presse.)</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb108"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l108"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p76">Milán, 30. prosince. Jak se úředně „Per<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p63">Milán, 30. prosince. Jak se úředně „Per<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb109"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l109"/>severanze“ sděluje, přečten včera senátu a ko<pc force="weak">-</pc>
@@ -13058,14 +13033,14 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l113"/>vzdá. (Tel. Presse.)</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb114"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l114"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p77">Bologna, 28. prosince. Král sem 30. do<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p64">Bologna, 28. prosince. Král sem 30. do<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb115"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l115"/>razí. „Moniteur“ stýská si na obecně panující <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb116"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l116"/>nejistotu. (Tel. Presse.)</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb117"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l117"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p78">Z Londýna, 29. prosince. Zdejší listy ozna<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p65">Z Londýna, 29. prosince. Zdejší listy ozna<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb3.lb118"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c3.l118"/>mují z New Yorku od 15., že státní sekretář<cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4"
@@ -13091,7 +13066,7 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head9">Domácí zprávy.</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p79">Vídeň 31. prosince v 11 hodin 50 m. v noci. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb10"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p66">Vídeň 31. prosince v 11 hodin 50 m. v noci. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb10"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l10"/>Měšťanské besedě v Praze. Čechoslované <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb11"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l11"/>ve Vídni v hostinei u Ruského dvora u <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb12"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l12"/>velikém počtu shromáždění posylají Dr. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb13"
@@ -13099,7 +13074,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l14"/>Sláva!</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb15"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l15"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p80">— Pan Antonín Augusta zasloužilý nakladatel <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb16"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p67">— Pan Antonín Augusta zasloužilý nakladatel <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb16"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l16"/>českých kněh sděluje nám, že hodlá pány předpla<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb17"
                    break="no"
@@ -13114,7 +13089,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l23"/>poštou franko odeslány.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb24"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l24"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p81">— Jeho Jasnosť p. Dr. Rudolf kníže z Turnů <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb25"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p68">— Jeho Jasnosť p. Dr. Rudolf kníže z Turnů <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb25"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l25"/>a Taxisů, náš ctěný spolupracovník, začne v krát<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb26"
                    break="no"
@@ -13152,7 +13127,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l45"/>Proto voláme z celé duše: Zdař Bůh!</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb46"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l46"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p82">— Ve vesnici Syrákově v okresu Polenském <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb47"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p69">— Ve vesnici Syrákově v okresu Polenském <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb47"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l47"/>stala se pověra opět příčinou hrozného neštěstí. Dí<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb48"
                    break="no"
@@ -13160,7 +13135,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l49"/>zadělali a v kteréž se také upeklo.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb50"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l50"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p83">— Dnes v 5 hodin odpůldne hudební beseda na <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb51"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p70">— Dnes v 5 hodin odpůldne hudební beseda na <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb51"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l51"/>střeleckém ostrově v níž se provozovafi budou na <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb52"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l52"/>zkoušku kusy k tanečním zábavám a k plesu ostro<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb53"
@@ -13185,13 +13160,13 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l66"/>„Pražské pamětné listy.“ Směš od Komsáka.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb67"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l67"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p84">— Ve prospěch pana Šimanovského provozuje <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb68"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p71">— Ve prospěch pana Šimanovského provozuje <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb68"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l68"/>dnes se poprve slavná tragedie Viktora Hugo: „Ruy <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb69"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l69"/>Blas.“ Nepochybujeme že divadlo za přičinou tou se <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb70"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l70"/>ve všech místnostech naplní.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb71"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l71"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p85">— Staré na konvenční minci znějící bankovky, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb72"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p72">— Staré na konvenční minci znějící bankovky, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb72"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l72"/>přestanou se v korunních zemich dne 31. prosince <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb73"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l73"/>1860 bráti. U bankovnich pokladníc ve Vídni bu<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb74"
@@ -13203,17 +13178,17 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l78"/>nádraží též železnice raženou mincí vypláceti.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb79"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l79"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p86">Král. stav. divadlo v Praze.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p73">Král. stav. divadlo v Praze.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb80"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l80"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p87">Dnes v úterý dne 1. ledna 1861 — Začátek o půl 4. hodině. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb81"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p74">Dnes v úterý dne 1. ledna 1861 — Začátek o půl 4. hodině. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb81"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l81"/>Ve prospěch pana Karla Šimanovského. (Ponejprv)</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb82"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l82"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p88">RUY BLAS.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p75">RUY BLAS.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb83"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l83"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p89">Drama v 5 odděleních od V. Hugo Překlad od Fr. D. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb84"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p76">Drama v 5 odděleních od V. Hugo Překlad od Fr. D. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb84"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l84"/>První oddělení: Pán a sluha. Druhé oddělení: <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb85"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l85"/>Královna španělská a její dvůr. Třetí oddě<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb86"
@@ -13253,10 +13228,10 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l108"/>Panoš sleč. Hynková. Alkád p. Slavský. Tajní raddové.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb109"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l109"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p90">Dva němí černochové.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p77">Dva němí černochové.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb110"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l110"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p91">Videnská bursa. Telegrafická zpráva o kur<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p78">Videnská bursa. Telegrafická zpráva o kur<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb111"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l111"/>sech od 31. prosince. Národní půjčka 5 za 100 zl. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb112"
@@ -13268,7 +13243,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l115"/>za 10 liber ster. 144. — C. kr. dukáty 6.83.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb116"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l116"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p92">Kupecká beseda, od 31. prosince. Akcie úvěrního <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb117"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p79">Kupecká beseda, od 31. prosince. Akcie úvěrního <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb117"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg3.a1.c4.l117"/>ústavu 157,70 až 157. Národní půjčka 73,80. Nová půjč<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb4.cb4.lb118"
                    break="no"
@@ -13280,13 +13255,13 @@
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p93">paslící, duchové zlí, náčelníci to země nepřátelské, kteří nezameškali ni dne, ni hodiny, aby milému lvu tak neb <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb2"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p80">paslící, duchové zlí, náčelníci to země nepřátelské, kteří nezameškali ni dne, ni hodiny, aby milému lvu tak neb <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb2"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l2"/>onak neublížili. Jednoho času přemluvili jsou chytrým způsobem na nic zlého nemyslícího krále zvířat, by sobě <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb3"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l3"/>pro okrasu těla pazoury ustříhati, zuby vytrhati, ohon přetnouti a na hlavu kastor nasaditi dal, čemuž se í lev <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb4"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l4"/>skutečně podvolil, nemysle na to, že se tím všech svých zbraní dobrovolně zbavuje a nepřátelům v posměch vydává.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p94">Po účinku zlá rada! Lev, oloupen o vše, co lvem jej činilo, byl konečně rád, že alespoň tak s tím <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb6"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p81">Po účinku zlá rada! Lev, oloupen o vše, co lvem jej činilo, byl konečně rád, že alespoň tak s tím <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb6"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l6"/>životem vyváznul, i bloudil světem jako zmoklá slepice, nikde ni rady ni pomoci nenalezaje. Nehoda konečně za<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb7"
                    break="no"
@@ -13324,13 +13299,11 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l26"/>Kouble, Kulda, Mirohorský, Neruda, Peška, Pfleger, Přerhof, Starý, Svátek, Štrauch, Tonner, Trubelka a. j. v., kteří co</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb27"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l27"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p95">2—1</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb28"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p96">lékařští assistenti operaci též přítomni jsou.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p82">2—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb28"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l28"/>lékařští assistenti operaci též přítomni jsou.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb29"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l29"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p97">Komu tedy na tom záleží, aby lev náš přestal býti terčem vtipu trpaslíků zlých a aby v krátkosti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb30"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p83">Komu tedy na tom záleží, aby lev náš přestal býti terčem vtipu trpaslíků zlých a aby v krátkosti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb30"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l30"/>předešlého opět zdraví a brnění nabyl, předplat se na III. ročník „Listův humoristických“, neboť tak jenom umožní <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb5.cb1.lb31"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a1.c1.l31"/>se připravování divotvorné masti</p>
          </div>
@@ -13348,7 +13321,7 @@
             <head xml:id="PressMint-CZ_1861-01-01-b8cf84b6.head11">Divadlo a my.</head>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p98">H. — Zásada rovnoprávnosti národní vyslo<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p84">H. — Zásada rovnoprávnosti národní vyslo<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb4"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l4"/>vena a zaručena nám před nedávnem, musí pro<pc force="weak">-</pc>
@@ -13375,7 +13348,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l13"/>dová: proč ji vylučovat z divadla?</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb14"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l14"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p99">Před třemi roky, než nastoupil nynější diva<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p85">Před třemi roky, než nastoupil nynější diva<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb15"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l15"/>delní ředitel v úřadování své, kolovala v Praze <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb16"
@@ -13391,7 +13364,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l21"/>dvanácté,“ čili dle našeho rozumu — pozdě.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb22"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l22"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p100">Zde nám budiž dovoleno, abysme se poně<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p86">Zde nám budiž dovoleno, abysme se poně<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb23"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l23"/>kud pozdrželi. Nechceme zde opakovat, mnoho-li <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb24"
@@ -13419,7 +13392,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l33"/>mi léty.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb34"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l34"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p101">Stavovské divadlo pražské je vydržováno ze <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb35"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p87">Stavovské divadlo pražské je vydržováno ze <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb35"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c1.l35"/>zemských důchodů. Roční příspěvky tyto obná<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb1.lb36"
                    break="no"
@@ -13430,7 +13403,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l2"/>zlatých — a ty se zapravily ze zemských důchodů.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p102">Peníze zemských důchodů jsou zrovna tak <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb4"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p88">Peníze zemských důchodů jsou zrovna tak <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb4"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l4"/>české jako německé, a je-li v Čechách Čechů ví<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb5"
                    break="no"
@@ -13448,7 +13421,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l12"/>výslovně to pravíme: hned, než se sejde sněm.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb13"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p103">A protož se tážeme nyní zemského výboru <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb14"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p89">A protož se tážeme nyní zemského výboru <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l14"/>v Čechách: Chtějí-li jednat co výbor zemský? <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb15"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c2.l15"/>Chtějí ze zemských důchodů (tak dobře če<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb2.lb16"
@@ -13492,7 +13465,7 @@
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p104">Logika jest na bíledni. Kdo chce zde je<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p90">Logika jest na bíledni. Kdo chce zde je<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb2"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l2"/>dnat nelogicky, jedná neprávě. To však od zem<pc force="weak">-</pc>
@@ -13505,7 +13478,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l7"/>této oprávněnosti šetřit počne bez odkladu.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb8"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l8"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p105">Před třemi léty jsme žádali pouze jedno <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb9"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p91">Před třemi léty jsme žádali pouze jedno <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb9"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l9"/>představení všedního dne. Žádosť ta odepřena. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb10"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l10"/>Čas vše mění, i časy. Myslím, že se teď neuspo<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb11"
@@ -13526,7 +13499,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l18"/>vadla před námi.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb19"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l19"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p106">A protož závěrek náš tento: My chceme, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb20"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p92">A protož závěrek náš tento: My chceme, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb20"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l20"/>a to hned, pokud vlastního svého divadla míti <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb21"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l21"/>nebudeme, polovici večerů v stavovském <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb22"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l22"/>divadle k představením českým, druhou <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb23"
@@ -13537,7 +13510,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l27"/>práva se mu nedostává — to dobrou krev nedělá.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb28"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p107">Déle to tak trvat nemůže. Stížnost ta se <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb29"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p93">Déle to tak trvat nemůže. Stížnost ta se <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb29"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l29"/>ozývá od hranice k hranici, od města k městu. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb30"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l30"/>Stížnosť ta je všeobecná. A na zemském výbo<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb31"
@@ -13546,10 +13519,10 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l32"/>kroky, kterak by stížnosť tuto odstranil.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb33"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l33"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p108">Národní život naš a naše literatura.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p94">Národní život naš a naše literatura.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb34"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l34"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p109">V.— Četl jsi milý čtenáři spisy Daniela Adama <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb35"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p95">V.— Četl jsi milý čtenáři spisy Daniela Adama <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb35"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l35"/>Veleslavínského? — Nečetl; ano Veleslavínský <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb36"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l36"/>jest jeden z těch spisovatelů, které skoro každý <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb37"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c3.l37"/>chválí, ale málo kdo čte. Vezmi tedy aspoň na <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb3.lb38"
@@ -13617,7 +13590,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c4.l38"/>tileté . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb4.lb39"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c4.l39"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p110">Před osmdesáti roky, když Josef II. dosedl <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb4.lb40"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p96">Před osmdesáti roky, když Josef II. dosedl <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb6.cb4.lb40"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg1.a3.c4.l40"/>na stolici císařskou byl národ náš nejhlouběji<pb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7"
                    n="2"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2"/>
@@ -13658,7 +13631,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c1.l20"/>ního jeho útočiště.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb1.lb21"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c1.l21"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p111">Jazyku Svatováclavskému zvonili umíráčkem <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb1.lb22"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p97">Jazyku Svatováclavskému zvonili umíráčkem <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb1.lb22"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c1.l22"/>a zdálo se, jakoby si při tom sotva kdo zpomí<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb1.lb23"
                    break="no"
@@ -13726,7 +13699,7 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c2.l12"/>řili novou naši literaturu.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb2.lb13"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c2.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p112">Literatura naše novější vykvetla v okolno<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p98">Literatura naše novější vykvetla v okolno<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb2.lb14"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c2.l14"/>stech nejtěžších. Jen malá část národu všímala <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb7.cb2.lb15"
@@ -13776,6 +13749,8 @@
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg2.a2.c2.l39"/>stovaným předmětem našich listů.</p>
          </div>
+      </body>
+      <back>
          <div xml:id="PressMint-CZ_1861-01-01-b8cf84b6.div8" type="advertisement">
             <pb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8"
                 n="4"
@@ -13784,267 +13759,229 @@
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p113">Ferdinand Fingerhut,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb2"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p114">sládek a rosolník v Praze,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb3"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p115">odporoučí k nastávajícímu masopustu následující zboží u Halánku a v Černém pivováru.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p99">Ferdinand Fingerhut, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb2"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l2"/>sládek a rosolník v Praze, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb3"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l3"/>odporoučí k nastávajícímu masopustu následující zboží u Halánku a v Černém pivováru.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p116">Cena v novém rakouském čísle.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p100">Cena v novém rakouském čísle.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p117">Celá <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb6"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p101">Celá <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb6"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l6"/>láhev</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb7"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l7"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p118">1/2 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb8"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p102">1/2 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb8"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l8"/>láhve</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p119">14 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb10"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p103">14 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb10"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l10"/>láhve</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb11"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l11"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p120">Při malém <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb12"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l12"/>prodeji</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb13"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p121">stojí <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb14"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p104">Při malém <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb12"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l12"/>prodeji <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb13"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l13"/>stojí <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb14"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l14"/>1 žejdlík</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb15"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l15"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p122">zl.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p105">zl.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb16"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l16"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p123">kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p106">kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb17"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l17"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p124">zl.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p107">zl.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb18"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l18"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p125">kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p108">kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb19"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l19"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p126">kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p109">kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb20"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l20"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p127">kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p110">kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb21"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l21"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p128">40</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p111">40</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb22"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l22"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p129">70</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb23"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l23"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p130">Nejlepší Ruská punčovina s ananasem a s pomeranči</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p112">70 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb23"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l23"/>Nejlepší Ruská punčovina s ananasem a s pomeranči</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb24"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l24"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p131">Pařížská punčovina pro dámy s ananasem a vanilkou,</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p113">Pařížská punčovina pro dámy s ananasem a vanilkou,</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb25"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l25"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p132">26</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb26"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l26"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p133">velmi jemná</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p114">26 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb26"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l26"/>velmi jemná</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb27"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l27"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p134">63</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p115">63</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb28"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l28"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p135">. . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p116">. . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb29"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l29"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p136">. . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p117">. . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb30"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l30"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p137">6</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb31"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l31"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p138">Bílá punčovina s vínem . . . . . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p118">6 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb31"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l31"/>Bílá punčovina s vínem . . . . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb32"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l32"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p139">54 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb33"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p119">54 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb33"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l33"/>Libušina punčovina s pomeranči . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb34"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l34"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p140">Londonská punčovina .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p120">Londonská punčovina .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb35"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l35"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p141">. . . . . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p121">. . . . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb36"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l36"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p142">1</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p122">1</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb37"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l37"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p143">53</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb38"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l38"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p144">Stará slivovice ze Srijemu . . . . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p123">53 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb38"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l38"/>Stará slivovice ze Srijemu . . . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb39"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l39"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p145">Slivovice Slavonská číslo 2 . . . . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p124">Slivovice Slavonská číslo 2 . . . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb40"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l40"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p146">18 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb41"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p125">18 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb41"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l41"/>Slovenská slivovice číslo 1 . . . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb42"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l42"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p147">63</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p126">63</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb43"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l43"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p148">26</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p127">26</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb44"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l44"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p149">34</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p128">34</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb45"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l45"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p150">64</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p129">64</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb46"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l46"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p151">1</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p130">1</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb47"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l47"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p152">Rum z Jamaiky dobrý k čáji . . . . . . . .</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p131">Rum z Jamaiky dobrý k čáji . . . . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb48"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l48"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p153">56</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p132">56</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb49"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l49"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p154">28</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p133">28</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb50"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l50"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p155">15</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p134">15</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb51"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l51"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p156">27 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb52"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p135">27 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb52"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l52"/>Rum antilský domácí číslo 1 . . . . .</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb53"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l53"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p157">Na vědra a soudky se uvedené zboží v levnější ceně toliko „u Halánků“ vydává.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p136">Na vědra a soudky se uvedené zboží v levnější ceně toliko „u Halánků“ vydává.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb54"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l54"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p158">Halánkovský ležák</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb55"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l55"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p159">prodává se máz za 22 kr., půlmáz za 11 kr. r. č. u Halánků, v Černém pívováru a</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb56"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l56"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p160">u Černého orla na Pořiči.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p137">Halánkovský ležák <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb55"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l55"/>prodává se máz za 22 kr., půlmáz za 11 kr. r. č. u Halánků, v Černém pívováru a <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb56"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l56"/>u Černého orla na Pořiči.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb57"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l57"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p161">Na vědra prodává se ležák jen „u Halánků“ a stojí 1 vědro ležáku v Praze 8 zl. r. č., 1 vědro ležáku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb58"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p138">Na vědra prodává se ležák jen „u Halánků“ a stojí 1 vědro ležáku v Praze 8 zl. r. č., 1 vědro ležáku <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb58"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l58"/>na venek 7 zl. 60 kr. r. č. Šrůtky platí se od 1 vědra 4 kr., od půl sudu 8 kr. č., vklad za nádobu od</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb59"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l59"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p162">1—1</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb60"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l60"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p163">vědra 2 zl. 50 kr., od půl sudu 5 zl. Bez vkladu za nádobu se ležák nevydává.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p139">1—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb60"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l60"/>vědra 2 zl. 50 kr., od půl sudu 5 zl. Bez vkladu za nádobu se ležák nevydává.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb61"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l61"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p164">V Budině vyšly a v kněhkupectvích — jmenovitě v Praze u Fr. Rivnáče, ve Vídni u <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb62"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p140">V Budině vyšly a v kněhkupectvích — jmenovitě v Praze u Fr. Rivnáče, ve Vídni u <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb62"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l62"/>O. Wenedikta k dostání jsou:</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb63"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l63"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p165">I</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p141">I</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb64"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l64"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p166">I</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p142">I</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb65"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l65"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p167">Národní zábavník.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p143">Národní zábavník.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb66"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l66"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p168">Redaktor a vydavatel: Josef K. Vyktorin. Ročník prvý. 1860. Str. II. a 406. Cena 2 zl.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p144">Redaktor a vydavatel: Josef K. Vyktorin. Ročník prvý. 1860. Str. II. a 406. Cena 2 zl.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb67"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l67"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p169">Grammatik</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p145">Grammatik</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb68"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l68"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p170">4—1</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb69"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l69"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p171">der</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb70"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l70"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p172">slova kischen Sprache.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p146">4—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb69"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l69"/>der <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb70"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l70"/>slova kischen Sprache.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb71"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l71"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p173">Zum praktischen Gebrauche bearbeitet, mit einem ausführlichen Wörterverzeichnisse und einer po<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p147">Zum praktischen Gebrauche bearbeitet, mit einem ausführlichen Wörterverzeichnisse und einer po<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb72"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l72"/>pulären Chrestomathie versehen von Josef K. Vyktorin. Pest, in Commission bei Lauffer et</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb73"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l73"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p174">Stolp. 1860. Seit. VIII. und 248. Preis 1 fl. 50 kr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p148">Stolp. 1860. Seit. VIII. und 248. Preis 1 fl. 50 kr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb74"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l74"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p175">6—1</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p149">6—1</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb75"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l75"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p176">Losy</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb76"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l76"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p177">knížete Salm-Reifršeida,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb77"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l77"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p178">jejichžto tah na den</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb78"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l78"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p179">15. ledna 1861</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb79"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l79"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p180">dopadá kupujou a prodávají dle denního kursu</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p150">Losy <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb76"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l76"/>knížete Salm-Reifršeida, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb77"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l77"/>jejichžto tah na den <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb78"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l78"/>15. ledna 1861 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb79"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l79"/>dopadá kupujou a prodávají dle denního kursu</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb80"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l80"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p181">Vilím Nedvěd a syn v Slaném.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p151">Vilím Nedvěd a syn v Slaném.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb1.lb81"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c1.l81"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p182">Úřadování v Lánnově domě č. 1830-31-II bliže nádraží.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p152">Úřadování v Lánnově domě č. 1830-31-II bliže nádraží.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p183">U nás není tureckého bubnu zapotřebí!</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p153">U nás není tureckého bubnu zapotřebí!</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb2"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p184">Tak byl jednou jeden lev, a ten lev měl mnoho nepřátel. Jeho nejouhlavnějšími odpůrci ale byli tr-</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p154">Tak byl jednou jeden lev, a ten lev měl mnoho nepřátel. Jeho nejouhlavnějšími odpůrci ale byli tr-</p>
          </div>
          <div xml:id="PressMint-CZ_1861-01-01-b8cf84b6.div9" type="advertisement">
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p185">vydavatelstvu „humoristických listů“.</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb4"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p186">v Praze, v Uršulinské ulici, čís. 140—II.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p155">vydavatelstvu „humoristických listů“. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb4"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l4"/>v Praze, v Uršulinské ulici, čís. 140—II.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p187">Douška. Do 20. ledna 1861 bere vydavatelstvo „H. 1.“ i staré jednušky, tak zvané „zlatky stříbra <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb6"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l6"/>v celé jejich hodnotě, t. j. za 1 zl. 5 kr, r. č., a však jen co předplatné na „L. h.“ zároveň takě oznamnjeme, že</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb7"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l7"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p188">dojde-li nás povolení — ještě během tohoto čtvrtletí „H. 1.“ dvakrát týdně co list politicko-humoristický bez zvý<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p156">Douška. Do 20. ledna 1861 bere vydavatelstvo „H. 1.“ i staré jednušky, tak zvané „zlatky stříbra <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb6"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l6"/>v celé jejich hodnotě, t. j. za 1 zl. 5 kr, r. č., a však jen co předplatné na „L. h.“ zároveň takě oznamnjeme, že <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb7"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l7"/>dojde-li nás povolení — ještě během tohoto čtvrtletí „H. 1.“ dvakrát týdně co list politicko-humoristický bez zvý<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb8"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l8"/>šení předplatného vydávati počneme.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p189">Josef Richard Vilímek,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb10"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l10"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p190">redaktor a nakladatel.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p157">Josef Richard Vilímek, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb2.lb10"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c2.l10"/>redaktor a nakladatel.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p191">K všeobecnému povšimnutí.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p158">K všeobecnému povšimnutí.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb2"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p192">Vzdávaje díky všem posud mým pánům ho<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p159">Vzdávaje díky všem posud mým pánům ho<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb3"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l3"/>stům za uctivou návštěvu, oznamuju též veleslav<pc force="weak">-</pc>
@@ -14061,131 +13998,101 @@
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l8"/>obědy za 22 kr. rak. čísla.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb9"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p193">Prosím veleslavné obecenstvo o hojnou ná<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p160">Prosím veleslavné obecenstvo o hojnou ná<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb10"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l10"/>vštěvu</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb11"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l11"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p194">3—1</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p161">3—1</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb3.lb12"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c3.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p195">Jesef Sebek.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p162">Jesef Sebek.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p196">F. DURST,</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb2"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p197">mechanikus a optikus</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb3"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p198">v Praze v ovocné ulici č. 953 vedle kavárny Böhmovy</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p163">F. DURST, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb2"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l2"/>mechanikus a optikus <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb3"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l3"/>v Praze v ovocné ulici č. 953 vedle kavárny Böhmovy</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p199">8—1</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb5"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p200">odporučuje svůj sklad</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb6"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l6"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p201">brejlí, lorňetů, dalekohle<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p164">8—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb5"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l5"/>odporučuje svůj sklad <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb6"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l6"/>brejlí, lorňetů, dalekohle<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb7"
                    break="no"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l7"/>dů, tlakoměrů, teploměrů, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb8"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l8"/>a jiného podobného zboží všeho druhu, též správky i</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb9"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l9"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p202">zhotovování optických a mechánických nástrojů.</p>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l8"/>a jiného podobného zboží všeho druhu, též správky i <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb9"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l9"/>zhotovování optických a mechánických nástrojů.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb10"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l10"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p203">LITOGRAFIE</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p165">LITOGRAFIE</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb11"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l11"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p204">FARSKÉHO</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p166">FARSKÉHO</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb12"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p205">ЛИТОГРАФIЯ</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb13"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p206">v Praze n Dominikánů číslo 445—I bude od 15. ledna <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb14"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l14"/>přenešena do čísla 365—I, roh nových alejí a sirkové ulice</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb15"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l15"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p207">u Lémonů</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p167">ЛИТОГРАФIЯ <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb13"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l13"/>v Praze n Dominikánů číslo 445—I bude od 15. ledna <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb14"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l14"/>přenešena do čísla 365—I, roh nových alejí a sirkové ulice <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb15"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l15"/>u Lémonů</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb16"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l16"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p208">9 — 1</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb17"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l17"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p209">a odporučuje se k dálší přízni.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p168">9 — 1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb4.lb17"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c4.l17"/>a odporučuje se k dálší přízni.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p210">Cís. král.</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb2"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l2"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p211">výhr.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p169">Cís. král. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb2"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l2"/>výhr.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb3"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l3"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p212">Nuova Società Commerciale di Assicuracioni</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p170">Nuova Società Commerciale di Assicuracioni</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb4"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l4"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p213">Terstu</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb5"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l5"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p214">(zaručující fond záložní asi osm milionů zl. r. č.)</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb6"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l6"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p215">pojištuje skrze své splnomocněné ústřední jednatelstvo proti</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p171">Terstu <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb5"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l5"/>(zaručující fond záložní asi osm milionů zl. r. č.) <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb6"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l6"/>pojištuje skrze své splnomocněné ústřední jednatelstvo proti</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb7"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l7"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p216">Skodám požárem způsobeným</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb8"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l8"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p217">všecky movité i nemovité předměty, jako stavení, tovární nářadí, nábytek, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb9"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p172">Skodám požárem způsobeným <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb8"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l8"/>všecky movité i nemovité předměty, jako stavení, tovární nářadí, nábytek, <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb9"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l9"/>zásoby zboží, movítosti, zásoby ze žní jak v stodolách a hospodářských staveních, tak i ve stozích na šírém poli; proti všem</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb10"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l10"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p218">Skodám živelním na zboží na cestě se nacházejícím i proti Skodám z kru<pc force="weak">-</pc>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p173">Skodám živelním na zboží na cestě se nacházejícím i proti Skodám z kru<pc force="weak">-</pc>
                <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb11"
                    break="no"
-                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l11"/>pobití pocházejícím na polních požitcích, na ovoci, na víně, chmeli a oknách</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb12"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l12"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p219">a za doby nejnovější vykonává též</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb13"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l13"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p220">pojištění na život, důchody a penze a výbytek a. t. d.</p>
-            <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb14"
-                facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l14"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p221">dle všech možných kombinací.</p>
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l11"/>pobití pocházejícím na polních požitcích, na ovoci, na víně, chmeli a oknách <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb12"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l12"/>a za doby nejnovější vykonává též <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb13"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l13"/>pojištění na život, důchody a penze a výbytek a. t. d. <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb14"
+                   facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l14"/>dle všech možných kombinací.</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb15"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l15"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p222">Přijímá pojištění na vybyté pro dětí pod tou výmínkou, že když dítě pojištěné rok k vyzdvížení peněz určený nedosáhne, prémie až <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb16"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p174">Přijímá pojištění na vybyté pro dětí pod tou výmínkou, že když dítě pojištěné rok k vyzdvížení peněz určený nedosáhne, prémie až <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb16"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l16"/>v tu dobu vyplacené bez nejmenší ztráty se navrátí. Dotčená společnost zařídila též spolky výbitku a vzájemné kassy pro dědictví pro <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb17"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l17"/>děti (i Tontiny čili vzájemné pojištění v pádu přežití:) Ke všem bližším zprávám, podaním a doručení potřebných formulářů, se vždy</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb18"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l18"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p223">10—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb19"
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p175">10—1 <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb19"
                    facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l19"/>s největší ochotností propůjčuje</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb20"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l20"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p224">Ústřední Jednatelstvo pro Čechy</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p176">Ústřední Jednatelstvo pro Čechy</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb21"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l21"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p225">Jindřich Fügner,</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p177">Jindřich Fügner,</p>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb5.lb22"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c5.l22"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p226">Ústřední Jednatel.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p178">Ústřední Jednatel.</p>
             <cb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb6"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c6"/>
             <lb xml:id="PressMint-CZ_1861-01-01-b8cf84b6.pb8.cb6.lb1"
                 facs="#PressMint-CZ_1861-01-01-b8cf84b6.f.pg4.a2.c6.l1"/>
-            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p227">Tiskem a nákladem Antonína Renna u „tři lip" v Praze.</p>
+            <p xml:id="PressMint-CZ_1861-01-01-b8cf84b6.p179">Tiskem a nákladem Antonína Renna u „tři lip" v Praze.</p>
          </div>
-      </body>
+      </back>
    </text>
 </TEI>

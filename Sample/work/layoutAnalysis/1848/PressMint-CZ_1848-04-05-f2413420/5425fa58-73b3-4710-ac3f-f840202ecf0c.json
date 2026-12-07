@@ -80,6 +80,8 @@
    ],
    "text_left": 25,
    "text_right": 1131,
+   "first_left": 25,
+   "last_right": 1131,
    "paragraphs": [
     {
      "id": "p2-b1-p1",
@@ -164,6 +166,8 @@
    ],
    "text_left": 1083,
    "text_right": 2186,
+   "first_left": 1083,
+   "last_right": 2186,
    "paragraphs": [
     {
      "id": "p2-b2-p1",
@@ -328,18 +332,20 @@
    ],
    "text_left": 51,
    "text_right": 1122,
+   "first_left": 96,
+   "last_right": 1078,
    "paragraphs": [
     {
      "id": "p2-b3-p1",
      "order": 3,
      "bbox": [
-      100,
+      96,
       240,
       1141,
-      294
+      500
      ],
      "runin_title": false,
-     "text": "duchowenstwo posud řídí a kteréžto jsauc nyní ústawau",
+     "text": "duchowenstwo posud řídí a kteréžto jsauc nyní ústawau zemskau uwolněno na oprawy potřebné jistě pomejšleti — alespoň k wětší činnosti odhodláno bude — což i w ten smysl projewil ku knězstwu swému nejdůstoj. arcipastýř arcidiöcese Pražské ode dne 22. Března 1848. —",
      "lines": [
       {
        "id": "r001-l004",
@@ -479,26 +485,7 @@
        ],
        "text": "duchowenstwo posud řídí a kteréžto jsauc nyní ústawau",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L17",
-      "prev": "p1-b17-p2",
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p2",
-     "order": 4,
-     "bbox": [
-      100,
-      292,
-      1137,
-      342
-     ],
-     "runin_title": false,
-     "text": "zemskau uwolněno na oprawy potřebné jistě pomejšleti —",
-     "lines": [
+      },
       {
        "id": "r001-l007",
        "bbox": [
@@ -637,26 +624,7 @@
        ],
        "text": "zemskau uwolněno na oprawy potřebné jistě pomejšleti —",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L18",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p3",
-     "order": 5,
-     "bbox": [
-      99,
-      345,
-      1134,
-      396
-     ],
-     "runin_title": false,
-     "text": "alespoň k wětší činnosti odhodláno bude — což i w ten",
-     "lines": [
+      },
       {
        "id": "r001-l010",
        "bbox": [
@@ -795,26 +763,7 @@
        ],
        "text": "alespoň k wětší činnosti odhodláno bude — což i w ten",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L19",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p4",
-     "order": 6,
-     "bbox": [
-      97,
-      397,
-      1131,
-      444
-     ],
-     "runin_title": false,
-     "text": "smysl projewil ku knězstwu swému nejdůstoj. arcipastýř",
-     "lines": [
+      },
       {
        "id": "r001-l013",
        "bbox": [
@@ -953,26 +902,7 @@
        ],
        "text": "smysl projewil ku knězstwu swému nejdůstoj. arcipastýř",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L20",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p5",
-     "order": 7,
-     "bbox": [
-      96,
-      451,
-      981,
-      500
-     ],
-     "runin_title": false,
-     "text": "arcidiöcese Pražské ode dne 22. Března 1848. —",
-     "lines": [
+      },
       {
        "id": "r001-l017",
        "bbox": [
@@ -1114,22 +1044,22 @@
       }
      ],
      "flow": {
-      "id": "L21",
-      "prev": null,
+      "id": "L17",
+      "prev": "p1-b17-p2",
       "next": null
      }
     },
     {
-     "id": "p2-b3-p6",
-     "order": 8,
+     "id": "p2-b3-p2",
+     "order": 4,
      "bbox": [
-      196,
+      92,
       499,
       1131,
-      552
+      811
      ],
      "runin_title": false,
-     "text": "Co se posud na lepší wzdělání mládeže wynaložilo,",
+     "text": "Co se posud na lepší wzdělání mládeže wynaložilo, stalo se pauze z lásky a z horliwosti jednotliwců*); ale wětšina škol našich sotwa že dle slowa zakonního opatřena býwá — což owšem wíce, ano nejwíce připočísti lze newolným okolnostem, obtížím w osadách aneb jiným zewnějším příčinám — a ne pauze duchowním.",
      "lines": [
       {
        "id": "r001-l019",
@@ -1273,26 +1203,7 @@
        ],
        "text": "Co se posud na lepší wzdělání mládeže wynaložilo,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L22",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p7",
-     "order": 9,
-     "bbox": [
-      94,
-      548,
-      1129,
-      652
-     ],
-     "runin_title": false,
-     "text": "stalo se pauze z lásky a z horliwosti jednotliwců*); ale wětšina škol našich sotwa že dle slowa zakonního opatřena",
-     "lines": [
+      },
       {
        "id": "r001-l021",
        "bbox": [
@@ -1578,26 +1489,7 @@
        ],
        "text": "šina škol našich sotwa že dle slowa zakonního opatřena",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L23",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p8",
-     "order": 10,
-     "bbox": [
-      92,
-      655,
-      1128,
-      811
-     ],
-     "runin_title": false,
-     "text": "býwá — což owšem wíce, ano nejwíce připočísti lze newolným okolnostem, obtížím w osadách aneb jiným zewnějším příčinám — a ne pauze duchowním.",
-     "lines": [
+      },
       {
        "id": "r001-l026",
        "bbox": [
@@ -2017,22 +1909,22 @@
       }
      ],
      "flow": {
-      "id": "L24",
+      "id": "L18",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b3-p9",
-     "order": 11,
+     "id": "p2-b3-p3",
+     "order": 5,
      "bbox": [
-      194,
+      76,
       811,
       1123,
-      861
+      1380
      ],
      "runin_title": false,
-     "text": "Wůbec powědomo jest co našim školám proti wůli",
+     "text": "Wůbec powědomo jest co našim školám proti wůli duchowních pastýřů až posud wadilo, t. nedosti zpusobilé k tomu učitelstwo; nedosti školám náchylné úřadnictwo; odpor samých rodičů; newolně rozdělené osady se školami pokautními; nerozumné methody w celém wyučowání — a abych co sprawedliwého jest nezamlčel, že obyčejně p. kaplanům školy (ať jich třeba 5 po osadě) odewzdány býwají, kterýmžto pak při ostatních obtížích osadních, jimiž stědře od swých p. principálů až k umdlení podařeni býwají — nelze zadost učiniti powinnosti nejdůležitější.",
      "lines": [
       {
        "id": "r001-l035",
@@ -2172,26 +2064,7 @@
        ],
        "text": "Wůbec powědomo jest co našim školám proti wůli",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L25",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p10",
-     "order": 12,
-     "bbox": [
-      86,
-      865,
-      1122,
-      914
-     ],
-     "runin_title": false,
-     "text": "duchowních pastýřů až posud wadilo, t. nedosti zpusobilé",
-     "lines": [
+      },
       {
        "id": "r001-l038",
        "bbox": [
@@ -2334,26 +2207,7 @@
        ],
        "text": "duchowních pastýřů až posud wadilo, t. nedosti zpusobilé",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L26",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p11",
-     "order": 13,
-     "bbox": [
-      83,
-      913,
-      1122,
-      966
-     ],
-     "runin_title": false,
-     "text": "k tomu učitelstwo; nedosti školám náchylné úřadnictwo;",
-     "lines": [
+      },
       {
        "id": "r001-l042",
        "bbox": [
@@ -2492,26 +2346,7 @@
        ],
        "text": "k tomu učitelstwo; nedosti školám náchylné úřadnictwo;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L27",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b3-p12",
-     "order": 14,
-     "bbox": [
-      76,
-      965,
-      1121,
-      1380
-     ],
-     "runin_title": false,
-     "text": "odpor samých rodičů; newolně rozdělené osady se školami pokautními; nerozumné methody w celém wyučowání — a abych co sprawedliwého jest nezamlčel, že obyčejně p. kaplanům školy (ať jich třeba 5 po osadě) odewzdány býwají, kterýmžto pak při ostatních obtížích osadních, jimiž stědře od swých p. principálů až k umdlení podařeni býwají — nelze zadost učiniti powinnosti nejdůležitější.",
-     "lines": [
+      },
       {
        "id": "r001-l045",
        "bbox": [
@@ -3586,14 +3421,14 @@
       }
      ],
      "flow": {
-      "id": "L28",
+      "id": "L19",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b3-p13",
-     "order": 15,
+     "id": "p2-b3-p4",
+     "order": 6,
      "bbox": [
       48,
       1377,
@@ -7406,14 +7241,14 @@
       }
      ],
      "flow": {
-      "id": "L29",
+      "id": "L20",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b3-p14",
-     "order": 16,
+     "id": "p2-b3-p5",
+     "order": 7,
      "bbox": [
       41,
       2776,
@@ -8970,7 +8805,7 @@
       }
      ],
      "flow": {
-      "id": "L30",
+      "id": "L21",
       "prev": null,
       "next": null
      }
@@ -8996,10 +8831,12 @@
    ],
    "text_left": 43,
    "text_right": 1075,
+   "first_left": 43,
+   "last_right": 1075,
    "paragraphs": [
     {
      "id": "p2-b4-p1",
-     "order": 17,
+     "order": 8,
      "bbox": [
       43,
       3399,
@@ -9281,22 +9118,22 @@
       }
      ],
      "flow": {
-      "id": "L31",
+      "id": "L22",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p2-b4-p2",
-     "order": 18,
+     "order": 9,
      "bbox": [
-      760,
+      625,
       3488,
-      892,
-      3536
+      1037,
+      3576
      ],
      "runin_title": false,
-     "text": "J. P.,",
+     "text": "J. P., mladší kněz z Kauřímska.",
      "lines": [
       {
        "id": "r002-l189",
@@ -9364,26 +9201,7 @@
        ],
        "text": "J. P.,",
        "conf": 0.999
-      }
-     ],
-     "flow": {
-      "id": "L32",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b4-p3",
-     "order": 19,
-     "bbox": [
-      625,
-      3535,
-      1037,
-      3576
-     ],
-     "runin_title": false,
-     "text": "mladší kněz z Kauřímska.",
-     "lines": [
+      },
       {
        "id": "r002-l192",
        "bbox": [
@@ -9525,7 +9343,7 @@
       }
      ],
      "flow": {
-      "id": "L33",
+      "id": "L23",
       "prev": null,
       "next": null
      }
@@ -9551,10 +9369,12 @@
    ],
    "text_left": 25,
    "text_right": 1067,
+   "first_left": 32,
+   "last_right": 1056,
    "paragraphs": [
     {
      "id": "p2-b5-p1",
-     "order": 20,
+     "order": 10,
      "bbox": [
       24,
       3601,
@@ -12477,7 +12297,7 @@
       }
      ],
      "flow": {
-      "id": "L34",
+      "id": "L24",
       "prev": null,
       "next": "p2-b6-p1"
      }
@@ -12503,10 +12323,12 @@
    ],
    "text_left": 1154,
    "text_right": 2196,
+   "first_left": 1154,
+   "last_right": 2196,
    "paragraphs": [
     {
      "id": "p2-b6-p1",
-     "order": 21,
+     "order": 11,
      "bbox": [
       1153,
       238,
@@ -13173,14 +12995,14 @@
       }
      ],
      "flow": {
-      "id": "L34",
+      "id": "L24",
       "prev": "p2-b5-p1",
       "next": null
      }
     },
     {
      "id": "p2-b6-p2",
-     "order": 22,
+     "order": 12,
      "bbox": [
       2029,
       449,
@@ -13247,7 +13069,7 @@
       }
      ],
      "flow": {
-      "id": "L35",
+      "id": "L25",
       "prev": null,
       "next": null
      }
@@ -13273,10 +13095,12 @@
    ],
    "text_left": 1083,
    "text_right": 2186,
+   "first_left": 1083,
+   "last_right": 2186,
    "paragraphs": [
     {
      "id": "p2-b7-p1",
-     "order": 23,
+     "order": 13,
      "bbox": [
       1330,
       594,
@@ -13415,7 +13239,7 @@
       }
      ],
      "flow": {
-      "id": "L36",
+      "id": "L26",
       "prev": null,
       "next": null
      }
@@ -13441,10 +13265,12 @@
    ],
    "text_left": 1083,
    "text_right": 2186,
+   "first_left": 1083,
+   "last_right": 2186,
    "paragraphs": [
     {
      "id": "p2-b8-p1",
-     "order": 24,
+     "order": 14,
      "bbox": [
       1255,
       660,
@@ -13595,7 +13421,7 @@
       }
      ],
      "flow": {
-      "id": "L37",
+      "id": "L27",
       "prev": null,
       "next": "p2-b9-p1"
      }
@@ -13621,18 +13447,20 @@
    ],
    "text_left": 1096,
    "text_right": 2161,
+   "first_left": 1148,
+   "last_right": 2114,
    "paragraphs": [
     {
      "id": "p2-b9-p1",
-     "order": 25,
+     "order": 15,
      "bbox": [
       1148,
       711,
       2182,
-      764
+      1016
      ],
      "runin_title": false,
-     "text": "a k patentu dne 15. března 1848 stran zrušení censury a",
+     "text": "a k patentu dne 15. března 1848 stran zrušení censury a brzkého ohlášení zákonu proti zneužíwání tisku ráčil J. M. císařská k tomu konci nejwyšším rozhodnutím ode dne 29. t. m. zatím až do wydání určitých zákonů o tisku na konstituční cestě následující prozatimní předpis powoliti, který ode dne oznámení jeho platiti má.",
      "lines": [
       {
        "id": "r004-l029",
@@ -13772,26 +13600,7 @@
        ],
        "text": "a k patentu dne 15. března 1848 stran zrušení censury a",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L37",
-      "prev": "p2-b8-p1",
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p2",
-     "order": 26,
-     "bbox": [
-      1148,
-      765,
-      2177,
-      816
-     ],
-     "runin_title": false,
-     "text": "brzkého ohlášení zákonu proti zneužíwání tisku ráčil J. M.",
-     "lines": [
+      },
       {
        "id": "r004-l032",
        "bbox": [
@@ -13930,26 +13739,7 @@
        ],
        "text": "brzkého ohlášení zákonu proti zneužíwání tisku ráčil J. M.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L38",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p3",
-     "order": 27,
-     "bbox": [
-      1150,
-      816,
-      2177,
-      865
-     ],
-     "runin_title": false,
-     "text": "císařská k tomu konci nejwyšším rozhodnutím ode dne 29.",
-     "lines": [
+      },
       {
        "id": "r004-l036",
        "bbox": [
@@ -14088,26 +13878,7 @@
        ],
        "text": "císařská k tomu konci nejwyšším rozhodnutím ode dne 29.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L39",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p4",
-     "order": 28,
-     "bbox": [
-      1150,
-      866,
-      2177,
-      975
-     ],
-     "runin_title": false,
-     "text": "t. m. zatím až do wydání určitých zákonů o tisku na konstituční cestě následující prozatimní předpis powoliti, který",
-     "lines": [
+      },
       {
        "id": "r004-l039",
        "bbox": [
@@ -14389,26 +14160,7 @@
        ],
        "text": "tuční cestě následující prozatimní předpis powoliti, který",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L40",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p5",
-     "order": 29,
-     "bbox": [
-      1150,
-      967,
-      1721,
-      1016
-     ],
-     "runin_title": false,
-     "text": "ode dne oznámení jeho platiti má.",
-     "lines": [
+      },
       {
        "id": "r004-l044",
        "bbox": [
@@ -14550,14 +14302,14 @@
       }
      ],
      "flow": {
-      "id": "L41",
-      "prev": null,
+      "id": "L27",
+      "prev": "p2-b8-p1",
       "next": null
      }
     },
     {
-     "id": "p2-b9-p6",
-     "order": 30,
+     "id": "p2-b9-p2",
+     "order": 16,
      "bbox": [
       1172,
       1029,
@@ -14708,14 +14460,14 @@
       }
      ],
      "flow": {
-      "id": "L42",
+      "id": "L28",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p7",
-     "order": 31,
+     "id": "p2-b9-p3",
+     "order": 17,
      "bbox": [
       1146,
       1077,
@@ -15005,22 +14757,22 @@
       }
      ],
      "flow": {
-      "id": "L43",
+      "id": "L29",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p8",
-     "order": 32,
+     "id": "p2-b9-p4",
+     "order": 18,
      "bbox": [
-      1144,
+      1142,
       1181,
       2172,
-      1282
+      1384
      ],
      "runin_title": false,
-     "text": "§. 2. Wšecky tresty, které na někoho pro přestaupení posawádních censurních zákonů padly a ještě trwají,",
+     "text": "§. 2. Wšecky tresty, které na někoho pro přestaupení posawádních censurních zákonů padly a ještě trwají, tímto se odpauštějí; není tedy již třeba, stran toho při započítí; každá již započatá pře tím se zrušuje.",
      "lines": [
       {
        "id": "r004-l057",
@@ -15303,26 +15055,7 @@
        ],
        "text": "pení posawádních censurních zákonů padly a ještě trwají,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L44",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p9",
-     "order": 33,
-     "bbox": [
-      1142,
-      1284,
-      2171,
-      1384
-     ],
-     "runin_title": false,
-     "text": "tímto se odpauštějí; není tedy již třeba, stran toho při započítí; každá již započatá pře tím se zrušuje.",
-     "lines": [
+      },
       {
        "id": "r004-l063",
        "bbox": [
@@ -15603,14 +15336,14 @@
       }
      ],
      "flow": {
-      "id": "L45",
+      "id": "L30",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p10",
-     "order": 34,
+     "id": "p2-b9-p5",
+     "order": 19,
      "bbox": [
       1137,
       1386,
@@ -16182,22 +15915,22 @@
       }
      ],
      "flow": {
-      "id": "L46",
+      "id": "L31",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p11",
-     "order": 35,
+     "id": "p2-b9-p6",
+     "order": 20,
      "bbox": [
-      1228,
+      1134,
       1592,
       2169,
-      1643
+      1742
      ],
      "runin_title": false,
-     "text": "§. 4. Každý tištěný spis musí jménem tlačitele neb",
+     "text": "§. 4. Každý tištěný spis musí jménem tlačitele neb nakladatele, dále udáním místa a obyčejným oznámením času tisku opatřen býti.",
      "lines": [
       {
        "id": "r004-l081",
@@ -16341,26 +16074,7 @@
        ],
        "text": "§. 4. Každý tištěný spis musí jménem tlačitele neb",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L47",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p12",
-     "order": 36,
-     "bbox": [
-      1134,
-      1646,
-      2166,
-      1694
-     ],
-     "runin_title": false,
-     "text": "nakladatele, dále udáním místa a obyčejným oznámením",
-     "lines": [
+      },
       {
        "id": "r004-l084",
        "bbox": [
@@ -16503,26 +16217,7 @@
        ],
        "text": "nakladatele, dále udáním místa a obyčejným oznámením",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L48",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p13",
-     "order": 37,
-     "bbox": [
-      1134,
-      1696,
-      1544,
-      1742
-     ],
-     "runin_title": false,
-     "text": "času tisku opatřen býti.",
-     "lines": [
+      },
       {
        "id": "r004-l087",
        "bbox": [
@@ -16664,22 +16359,22 @@
       }
      ],
      "flow": {
-      "id": "L49",
+      "id": "L32",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p14",
-     "order": 38,
+     "id": "p2-b9-p7",
+     "order": 21,
      "bbox": [
-      1228,
+      1120,
       1748,
       2161,
-      1799
+      2261
      ],
      "runin_title": false,
-     "text": "§. 5. Pro každé w těchto státech wycházející nowiny",
+     "text": "§. 5. Pro každé w těchto státech wycházející nowiny neb periodický spis musí se auřadu odpowědný redaktor oznámiti, který rakauský občan, zde bytem a nejméně 24 let stár býti musí a před wydáním spisu, wychází-li tento jen třikrát týdně, za wýlohy, náhrady a pokuty kaucí 1000 zl., wychází-li ale wícekrát, 2000 zl. stř. položiti. Tato kauce složí se w provinciálních hlawních městách u nejwyššího auřadu, w městách krajských u auřadu krajského neb u delegace, u kterýchto auřadů také onen wýkaz stran redaktora státi se musí.",
      "lines": [
       {
        "id": "r004-l090",
@@ -16823,26 +16518,7 @@
        ],
        "text": "§. 5. Pro každé w těchto státech wycházející nowiny",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L50",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p15",
-     "order": 39,
-     "bbox": [
-      1131,
-      1799,
-      2159,
-      1850
-     ],
-     "runin_title": false,
-     "text": "neb periodický spis musí se auřadu odpowědný redaktor",
-     "lines": [
+      },
       {
        "id": "r004-l093",
        "bbox": [
@@ -16981,26 +16657,7 @@
        ],
        "text": "neb periodický spis musí se auřadu odpowědný redaktor",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L51",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p16",
-     "order": 40,
-     "bbox": [
-      1131,
-      1850,
-      2156,
-      1899
-     ],
-     "runin_title": false,
-     "text": "oznámiti, který rakauský občan, zde bytem a nejméně 24",
-     "lines": [
+      },
       {
        "id": "r004-l095",
        "bbox": [
@@ -17139,26 +16796,7 @@
        ],
        "text": "oznámiti, který rakauský občan, zde bytem a nejméně 24",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L52",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p17",
-     "order": 41,
-     "bbox": [
-      1129,
-      1904,
-      2155,
-      1950
-     ],
-     "runin_title": false,
-     "text": "let stár býti musí a před wydáním spisu, wychází-li tento",
-     "lines": [
+      },
       {
        "id": "r004-l099",
        "bbox": [
@@ -17301,26 +16939,7 @@
        ],
        "text": "let stár býti musí a před wydáním spisu, wychází-li tento",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L53",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p18",
-     "order": 42,
-     "bbox": [
-      1131,
-      1953,
-      2155,
-      2004
-     ],
-     "runin_title": false,
-     "text": "jen třikrát týdně, za wýlohy, náhrady a pokuty kaucí 1000 zl.,",
-     "lines": [
+      },
       {
        "id": "r004-l102",
        "bbox": [
@@ -17463,26 +17082,7 @@
        ],
        "text": "jen třikrát týdně, za wýlohy, náhrady a pokuty kaucí 1000 zl.,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L54",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p19",
-     "order": 43,
-     "bbox": [
-      1129,
-      2006,
-      2155,
-      2055
-     ],
-     "runin_title": false,
-     "text": "wychází-li ale wícekrát, 2000 zl. stř. položiti. Tato kauce",
-     "lines": [
+      },
       {
        "id": "r004-l105",
        "bbox": [
@@ -17625,26 +17225,7 @@
        ],
        "text": "wychází-li ale wícekrát, 2000 zl. stř. položiti. Tato kauce",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L55",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b9-p20",
-     "order": 44,
-     "bbox": [
-      1120,
-      2057,
-      2155,
-      2261
-     ],
-     "runin_title": false,
-     "text": "složí se w provinciálních hlawních městách u nejwyššího auřadu, w městách krajských u auřadu krajského neb u delegace, u kterýchto auřadů také onen wýkaz stran redaktora státi se musí.",
-     "lines": [
+      },
       {
        "id": "r004-l108",
        "bbox": [
@@ -18179,14 +17760,14 @@
       }
      ],
      "flow": {
-      "id": "L56",
+      "id": "L33",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p21",
-     "order": 45,
+     "id": "p2-b9-p8",
+     "order": 22,
      "bbox": [
       1115,
       2265,
@@ -18897,14 +18478,14 @@
       }
      ],
      "flow": {
-      "id": "L57",
+      "id": "L34",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p22",
-     "order": 46,
+     "id": "p2-b9-p9",
+     "order": 23,
      "bbox": [
       1109,
       2517,
@@ -19611,14 +19192,14 @@
       }
      ],
      "flow": {
-      "id": "L58",
+      "id": "L35",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p23",
-     "order": 47,
+     "id": "p2-b9-p10",
+     "order": 24,
      "bbox": [
       1109,
       2777,
@@ -20174,14 +19755,14 @@
       }
      ],
      "flow": {
-      "id": "L59",
+      "id": "L36",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p24",
-     "order": 48,
+     "id": "p2-b9-p11",
+     "order": 25,
      "bbox": [
       1099,
       2983,
@@ -21321,14 +20902,14 @@
       }
      ],
      "flow": {
-      "id": "L60",
+      "id": "L37",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p25",
-     "order": 49,
+     "id": "p2-b9-p12",
+     "order": 26,
      "bbox": [
       1094,
       3396,
@@ -22178,14 +21759,14 @@
       }
      ],
      "flow": {
-      "id": "L61",
+      "id": "L38",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p26",
-     "order": 50,
+     "id": "p2-b9-p13",
+     "order": 27,
      "bbox": [
       1088,
       3706,
@@ -22618,14 +22199,14 @@
       }
      ],
      "flow": {
-      "id": "L62",
+      "id": "L39",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p27",
-     "order": 51,
+     "id": "p2-b9-p14",
+     "order": 28,
      "bbox": [
       1083,
       3865,
@@ -23570,14 +23151,14 @@
       }
      ],
      "flow": {
-      "id": "L63",
+      "id": "L40",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b9-p28",
-     "order": 52,
+     "id": "p2-b9-p15",
+     "order": 29,
      "bbox": [
       1083,
       4227,
@@ -24149,7 +23730,7 @@
       }
      ],
      "flow": {
-      "id": "L64",
+      "id": "L41",
       "prev": null,
       "next": "p2-b10-p1"
      }
@@ -24175,10 +23756,12 @@
    ],
    "text_left": 1080,
    "text_right": 2111,
+   "first_left": 1080,
+   "last_right": 2111,
    "paragraphs": [
     {
      "id": "p2-b10-p1",
-     "order": 53,
+     "order": 30,
      "bbox": [
       1078,
       4433,
@@ -24829,8 +24412,8 @@
       }
      ],
      "flow": {
-      "id": "L64",
-      "prev": "p2-b9-p28",
+      "id": "L41",
+      "prev": "p2-b9-p15",
       "next": null
      }
     }
@@ -24855,10 +24438,12 @@
    ],
    "text_left": 2139,
    "text_right": 3236,
+   "first_left": 2139,
+   "last_right": 3236,
    "paragraphs": [
     {
      "id": "p2-b11-p1",
-     "order": 54,
+     "order": 31,
      "bbox": [
       2311,
       250,
@@ -25005,7 +24590,7 @@
       }
      ],
      "flow": {
-      "id": "L65",
+      "id": "L42",
       "prev": null,
       "next": "p2-b12-p1"
      }
@@ -25031,10 +24616,12 @@
    ],
    "text_left": 2166,
    "text_right": 3224,
+   "first_left": 2204,
+   "last_right": 3163,
    "paragraphs": [
     {
      "id": "p2-b12-p1",
-     "order": 55,
+     "order": 32,
      "bbox": [
       2214,
       301,
@@ -25185,22 +24772,22 @@
       }
      ],
      "flow": {
-      "id": "L65",
+      "id": "L42",
       "prev": "p2-b11-p1",
       "next": null
      }
     },
     {
      "id": "p2-b12-p2",
-     "order": 56,
+     "order": 33,
      "bbox": [
-      2314,
+      2203,
       366,
       3243,
-      419
+      774
      ],
      "runin_title": false,
-     "text": "§. 15. Nowiny a jiné w §. 9. uwedené a w §. 12.",
+     "text": "§. 15. Nowiny a jiné w §. 9. uwedené a w §. 12. newýslowně wyjmuté periodické spisy smí se dle prawidla jen w provinciálních hlawních městách aneba w takowých městách wydáwati, kde je krajský auřad neb delegace. O nowiny a periodické spisy, které se na jiných místech wydáwati mají, musí se napřed u presidia zemské zpráwy rozhodnutí auřadu wymoci, u kterého wydawatel w §. 9. daný předpis wyplniti má.",
      "lines": [
       {
        "id": "r010-l011",
@@ -25344,26 +24931,7 @@
        ],
        "text": "§. 15. Nowiny a jiné w §. 9. uwedené a w §. 12.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L66",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p3",
-     "order": 57,
-     "bbox": [
-      2206,
-      415,
-      3243,
-      471
-     ],
-     "runin_title": false,
-     "text": "newýslowně wyjmuté periodické spisy smí se dle prawidla",
-     "lines": [
+      },
       {
        "id": "r010-l014",
        "bbox": [
@@ -25506,26 +25074,7 @@
        ],
        "text": "newýslowně wyjmuté periodické spisy smí se dle prawidla",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L67",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p4",
-     "order": 58,
-     "bbox": [
-      2204,
-      469,
-      3241,
-      521
-     ],
-     "runin_title": false,
-     "text": "jen w provinciálních hlawních městách aneba w takowých",
-     "lines": [
+      },
       {
        "id": "r010-l018",
        "bbox": [
@@ -25668,26 +25217,7 @@
        ],
        "text": "jen w provinciálních hlawních městách aneba w takowých",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L68",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p5",
-     "order": 59,
-     "bbox": [
-      2206,
-      520,
-      3236,
-      573
-     ],
-     "runin_title": false,
-     "text": "městách wydáwati, kde je krajský auřad neb delegace. O",
-     "lines": [
+      },
       {
        "id": "r010-l020",
        "bbox": [
@@ -25826,26 +25356,7 @@
        ],
        "text": "městách wydáwati, kde je krajský auřad neb delegace. O",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L69",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p6",
-     "order": 60,
-     "bbox": [
-      2203,
-      569,
-      3236,
-      676
-     ],
-     "runin_title": false,
-     "text": "nowiny a periodické spisy, které se na jiných místech wydáwati mají, musí se napřed u presidia zemské zpráwy",
-     "lines": [
+      },
       {
        "id": "r010-l022",
        "bbox": [
@@ -26127,26 +25638,7 @@
        ],
        "text": "dáwati mají, musí se napřed u presidia zemské zpráwy",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L70",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p7",
-     "order": 61,
-     "bbox": [
-      2204,
-      676,
-      3236,
-      731
-     ],
-     "runin_title": false,
-     "text": "rozhodnutí auřadu wymoci, u kterého wydawatel w §. 9.",
-     "lines": [
+      },
       {
        "id": "r010-l028",
        "bbox": [
@@ -26285,26 +25777,7 @@
        ],
        "text": "rozhodnutí auřadu wymoci, u kterého wydawatel w §. 9.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L71",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p8",
-     "order": 62,
-     "bbox": [
-      2203,
-      724,
-      2664,
-      774
-     ],
-     "runin_title": false,
-     "text": "daný předpis wyplniti má.",
-     "lines": [
+      },
       {
        "id": "r010-l031",
        "bbox": [
@@ -26442,22 +25915,22 @@
       }
      ],
      "flow": {
-      "id": "L72",
+      "id": "L43",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p9",
-     "order": 63,
+     "id": "p2-b12-p3",
+     "order": 34,
      "bbox": [
-      2311,
+      2198,
       792,
       3231,
-      843
+      1146
      ],
      "runin_title": false,
-     "text": "§. 16. Kdo se obsahem aneb wylíčením tištěného",
+     "text": "§. 16. Kdo se obsahem aneb wylíčením tištěného spisu aneb obrazu tištěnému spisu rowného zločinu neb těžkého policejního přestupku neb jednoduchého přestupku dopustí, upadá wůbec w tresty, které zwlášt w zákonech proti tomu ustanoweny jsau, awšak zpáchání takowého zločinu tiskem má se při určení trestu dle prawidla co těžší prowinèní pozusowati.",
      "lines": [
       {
        "id": "r009-l034",
@@ -26577,26 +26050,7 @@
        ],
        "text": "§. 16. Kdo se obsahem aneb wylíčením tištěného",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L73",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p10",
-     "order": 64,
-     "bbox": [
-      2206,
-      843,
-      3228,
-      894
-     ],
-     "runin_title": false,
-     "text": "spisu aneb obrazu tištěnému spisu rowného zločinu neb",
-     "lines": [
+      },
       {
        "id": "r009-l037",
        "bbox": [
@@ -26735,26 +26189,7 @@
        ],
        "text": "spisu aneb obrazu tištěnému spisu rowného zločinu neb",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L74",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p11",
-     "order": 65,
-     "bbox": [
-      2206,
-      892,
-      3230,
-      948
-     ],
-     "runin_title": false,
-     "text": "těžkého policejního přestupku neb jednoduchého přestupku",
-     "lines": [
+      },
       {
        "id": "r009-l040",
        "bbox": [
@@ -26897,26 +26332,7 @@
        ],
        "text": "těžkého policejního přestupku neb jednoduchého přestupku",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L75",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p12",
-     "order": 66,
-     "bbox": [
-      2203,
-      943,
-      3230,
-      996
-     ],
-     "runin_title": false,
-     "text": "dopustí, upadá wůbec w tresty, které zwlášt w zákonech",
-     "lines": [
+      },
       {
        "id": "r009-l043",
        "bbox": [
@@ -27055,26 +26471,7 @@
        ],
        "text": "dopustí, upadá wůbec w tresty, které zwlášt w zákonech",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L76",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p13",
-     "order": 67,
-     "bbox": [
-      2204,
-      996,
-      3230,
-      1048
-     ],
-     "runin_title": false,
-     "text": "proti tomu ustanoweny jsau, awšak zpáchání takowého",
-     "lines": [
+      },
       {
        "id": "r009-l046",
        "bbox": [
@@ -27217,26 +26614,7 @@
        ],
        "text": "proti tomu ustanoweny jsau, awšak zpáchání takowého",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L77",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p14",
-     "order": 68,
-     "bbox": [
-      2201,
-      1048,
-      3230,
-      1101
-     ],
-     "runin_title": false,
-     "text": "zločinu tiskem má se při určení trestu dle prawidla co těžší",
-     "lines": [
+      },
       {
        "id": "r009-l049",
        "bbox": [
@@ -27379,26 +26757,7 @@
        ],
        "text": "zločinu tiskem má se při určení trestu dle prawidla co těžší",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L78",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p15",
-     "order": 69,
-     "bbox": [
-      2198,
-      1100,
-      2605,
-      1146
-     ],
-     "runin_title": false,
-     "text": "prowinèní pozusowati.",
-     "lines": [
+      },
       {
        "id": "r009-l052",
        "bbox": [
@@ -27532,22 +26891,22 @@
       }
      ],
      "flow": {
-      "id": "L79",
+      "id": "L44",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p16",
-     "order": 70,
+     "id": "p2-b12-p4",
+     "order": 35,
      "bbox": [
       2196,
       1166,
       3225,
-      1268
+      1365
      ],
      "runin_title": false,
-     "text": "§. 4. Zúmyslné uražení zeměpána rauháním, haněním neb potupným líčením w spisech tištěných i obrazích",
+     "text": "§. 4. Zúmyslné uražení zeměpána rauháním, haněním neb potupným líčením w spisech tištěných i obrazích spisům tištěným rowných co zločin má se těžkým wězením od 1— 5 roků trestati.",
      "lines": [
       {
        "id": "r008-l055",
@@ -27814,26 +27173,7 @@
        ],
        "text": "ním neb potupným líčením w spisech tištěných i obrazích",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L80",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p17",
-     "order": 71,
-     "bbox": [
-      2196,
-      1267,
-      3224,
-      1320
-     ],
-     "runin_title": false,
-     "text": "spisům tištěným rowných co zločin má se těžkým wězením",
-     "lines": [
+      },
       {
        "id": "r008-l061",
        "bbox": [
@@ -27976,26 +27316,7 @@
        ],
        "text": "spisům tištěným rowných co zločin má se těžkým wězením",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L81",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p18",
-     "order": 72,
-     "bbox": [
-      2197,
-      1315,
-      2594,
-      1365
-     ],
-     "runin_title": false,
-     "text": "od 1— 5 roků trestati.",
-     "lines": [
+      },
       {
        "id": "r008-l064",
        "bbox": [
@@ -28141,22 +27462,22 @@
       }
      ],
      "flow": {
-      "id": "L82",
+      "id": "L45",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p19",
-     "order": 73,
+     "id": "p2-b12-p5",
+     "order": 36,
      "bbox": [
-      2293,
+      2197,
       1370,
       3222,
-      1422
+      1517
      ],
      "runin_title": false,
-     "text": "§. 18. Čelí-li urážky uwedeného způsobu proti audu",
+     "text": "§. 18. Čelí-li urážky uwedeného způsobu proti audu rodině panowníka, nechť se těžkým wězením od 6 měsící až do 1 roka trestají.",
      "lines": [
       {
        "id": "r008-l067",
@@ -28296,26 +27617,7 @@
        ],
        "text": "§. 18. Čelí-li urážky uwedeného způsobu proti audu",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L83",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p20",
-     "order": 74,
-     "bbox": [
-      2197,
-      1420,
-      3222,
-      1472
-     ],
-     "runin_title": false,
-     "text": "rodině panowníka, nechť se těžkým wězením od 6 měsící",
-     "lines": [
+      },
       {
        "id": "r008-l070",
        "bbox": [
@@ -28454,26 +27756,7 @@
        ],
        "text": "rodině panowníka, nechť se těžkým wězením od 6 měsící",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L84",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p21",
-     "order": 75,
-     "bbox": [
-      2198,
-      1474,
-      2592,
-      1517
-     ],
-     "runin_title": false,
-     "text": "až do 1 roka trestají.",
-     "lines": [
+      },
       {
        "id": "r008-l073",
        "bbox": [
@@ -28615,22 +27898,22 @@
       }
      ],
      "flow": {
-      "id": "L85",
+      "id": "L46",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p22",
-     "order": 76,
+     "id": "p2-b12-p6",
+     "order": 37,
      "bbox": [
-      2297,
+      2192,
       1527,
-      3219,
-      1575
+      3222,
+      1731
      ],
      "runin_title": false,
-     "text": "§. 19. Kdo we spisu aneb w obraze spisu rowném",
+     "text": "§. 19. Kdo we spisu aneb w obraze spisu rowném proti konstitucí rakauského císařstwí hanliwě a rauhawě mluwí, budiž co winník těžkého policejního přestupku přísnau šatlawau na tři měsíce až na 1 rok trestán.",
      "lines": [
       {
        "id": "r008-l076",
@@ -28770,26 +28053,7 @@
        ],
        "text": "§. 19. Kdo we spisu aneb w obraze spisu rowném",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L86",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p23",
-     "order": 77,
-     "bbox": [
-      2192,
-      1576,
-      3222,
-      1731
-     ],
-     "runin_title": false,
-     "text": "proti konstitucí rakauského císařstwí hanliwě a rauhawě mluwí, budiž co winník těžkého policejního přestupku přísnau šatlawau na tři měsíce až na 1 rok trestán.",
-     "lines": [
+      },
       {
        "id": "r008-l079",
        "bbox": [
@@ -29213,14 +28477,14 @@
       }
      ],
      "flow": {
-      "id": "L87",
+      "id": "L47",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p24",
-     "order": 78,
+     "id": "p2-b12-p7",
+     "order": 38,
      "bbox": [
       2187,
       1732,
@@ -29939,14 +29203,14 @@
       }
      ],
      "flow": {
-      "id": "L88",
+      "id": "L48",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p25",
-     "order": 79,
+     "id": "p2-b12-p8",
+     "order": 39,
      "bbox": [
       2182,
       1988,
@@ -30379,14 +29643,14 @@
       }
      ],
      "flow": {
-      "id": "L89",
+      "id": "L49",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p26",
-     "order": 80,
+     "id": "p2-b12-p9",
+     "order": 40,
      "bbox": [
       2177,
       2143,
@@ -30962,14 +30226,14 @@
       }
      ],
      "flow": {
-      "id": "L90",
+      "id": "L50",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p27",
-     "order": 81,
+     "id": "p2-b12-p10",
+     "order": 41,
      "bbox": [
       2171,
       2351,
@@ -31823,14 +31087,14 @@
       }
      ],
      "flow": {
-      "id": "L91",
+      "id": "L51",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p28",
-     "order": 82,
+     "id": "p2-b12-p11",
+     "order": 42,
      "bbox": [
       2163,
       2659,
@@ -32680,14 +31944,14 @@
       }
      ],
      "flow": {
-      "id": "L92",
+      "id": "L52",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p29",
-     "order": 83,
+     "id": "p2-b12-p12",
+     "order": 43,
      "bbox": [
       2161,
       2967,
@@ -33120,14 +32384,14 @@
       }
      ],
      "flow": {
-      "id": "L93",
+      "id": "L53",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p30",
-     "order": 84,
+     "id": "p2-b12-p13",
+     "order": 44,
      "bbox": [
       2160,
       3122,
@@ -33417,14 +32681,14 @@
       }
      ],
      "flow": {
-      "id": "L94",
+      "id": "L54",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p31",
-     "order": 85,
+     "id": "p2-b12-p14",
+     "order": 45,
      "bbox": [
       2155,
       3224,
@@ -34099,22 +33363,22 @@
       }
      ],
      "flow": {
-      "id": "L95",
+      "id": "L55",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p32",
-     "order": 86,
+     "id": "p2-b12-p15",
+     "order": 46,
      "bbox": [
-      2150,
+      2146,
       3499,
       3173,
-      3593
+      3959
      ],
      "runin_title": false,
-     "text": "§. 28. Osoby, které k wydání trestuhodného spisu pomáhaly, jsau w tomto pořádku odpowědné:",
+     "text": "§. 28. Osoby, které k wydání trestuhodného spisu pomáhaly, jsau w tomto pořádku odpowědné: a. nejprw spisowatel, pokud tisk a wydání s jeho wědomím a wůlí se stalo, b. wydawatel, pokud spisowatele nepředstawí a nedokáže, že tento zodpowídání na sebe wzal, c. nakladatel, a pokud i tento znám není, d. tlačitel a posléze e. rozšiřowatel.",
      "lines": [
       {
        "id": "r007-l190",
@@ -34377,26 +33641,7 @@
        ],
        "text": "pomáhaly, jsau w tomto pořádku odpowědné:",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L96",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p33",
-     "order": 87,
-     "bbox": [
-      2149,
-      3602,
-      3168,
-      3695
-     ],
-     "runin_title": false,
-     "text": "a. nejprw spisowatel, pokud tisk a wydání s jeho wědomím a wůlí se stalo,",
-     "lines": [
+      },
       {
        "id": "r007-l195",
        "bbox": [
@@ -34674,26 +33919,7 @@
        ],
        "text": "wědomím a wůlí se stalo,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L97",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p34",
-     "order": 88,
-     "bbox": [
-      2146,
-      3702,
-      3166,
-      3803
-     ],
-     "runin_title": false,
-     "text": "b. wydawatel, pokud spisowatele nepředstawí a nedokáže, že tento zodpowídání na sebe wzal,",
-     "lines": [
+      },
       {
        "id": "r007-l201",
        "bbox": [
@@ -34975,26 +34201,7 @@
        ],
        "text": "dokáže, že tento zodpowídání na sebe wzal,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L98",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p35",
-     "order": 89,
-     "bbox": [
-      2247,
-      3808,
-      2977,
-      3854
-     ],
-     "runin_title": false,
-     "text": "c. nakladatel, a pokud i tento znám není,",
-     "lines": [
+      },
       {
        "id": "r007-l207",
        "bbox": [
@@ -35133,26 +34340,7 @@
        ],
        "text": "c. nakladatel, a pokud i tento znám není,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L99",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p36",
-     "order": 90,
-     "bbox": [
-      2247,
-      3857,
-      2608,
-      3905
-     ],
-     "runin_title": false,
-     "text": "d. tlačitel a posléze",
-     "lines": [
+      },
       {
        "id": "r007-l210",
        "bbox": [
@@ -35291,26 +34479,7 @@
        ],
        "text": "d. tlačitel a posléze",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L100",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p2-b12-p37",
-     "order": 91,
-     "bbox": [
-      2244,
-      3912,
-      2524,
-      3959
-     ],
-     "runin_title": false,
-     "text": "e. rozšiřowatel.",
-     "lines": [
+      },
       {
        "id": "r007-l213",
        "bbox": [
@@ -35452,14 +34621,14 @@
       }
      ],
      "flow": {
-      "id": "L101",
+      "id": "L56",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p2-b12-p38",
-     "order": 92,
+     "id": "p2-b12-p16",
+     "order": 47,
      "bbox": [
       2147,
       3963,
@@ -35749,7 +34918,7 @@
       }
      ],
      "flow": {
-      "id": "L102",
+      "id": "L57",
       "prev": null,
       "next": null
      }
@@ -35775,10 +34944,12 @@
    ],
    "text_left": 2136,
    "text_right": 3155,
+   "first_left": 2139,
+   "last_right": 3152,
    "paragraphs": [
     {
      "id": "p2-b13-p1",
-     "order": 93,
+     "order": 48,
      "bbox": [
       2139,
       4069,
@@ -36624,14 +35795,14 @@
       }
      ],
      "flow": {
-      "id": "L103",
+      "id": "L58",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p2-b13-p2",
-     "order": 94,
+     "order": 49,
      "bbox": [
       2136,
       4378,
@@ -36925,14 +36096,14 @@
       }
      ],
      "flow": {
-      "id": "L104",
+      "id": "L59",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p2-b13-p3",
-     "order": 95,
+     "order": 50,
      "bbox": [
       2134,
       4483,
@@ -37301,7 +36472,7 @@
       }
      ],
      "flow": {
-      "id": "L105",
+      "id": "L60",
       "prev": null,
       "next": null
      }
@@ -37327,10 +36498,12 @@
    ],
    "text_left": 2139,
    "text_right": 3236,
+   "first_left": 2139,
+   "last_right": 3236,
    "paragraphs": [
     {
      "id": "p2-b14-p1",
-     "order": 96,
+     "order": 51,
      "bbox": [
       2231,
       4642,
@@ -37481,7 +36654,7 @@
       }
      ],
      "flow": {
-      "id": "L106",
+      "id": "L61",
       "prev": null,
       "next": "p3-b3-p1"
      }
@@ -37493,7 +36666,7 @@
  "stats": {
   "columns": 3,
   "blocks": 14,
-  "paragraphs": 96,
+  "paragraphs": 51,
   "lines": 257,
   "chars": 12570,
   "noise_lines": 0,
@@ -37502,5 +36675,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 2,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:5425fa58-73b3-4710-ac3f-f840202ecf0c/full/max/0/default.jpg"
 }

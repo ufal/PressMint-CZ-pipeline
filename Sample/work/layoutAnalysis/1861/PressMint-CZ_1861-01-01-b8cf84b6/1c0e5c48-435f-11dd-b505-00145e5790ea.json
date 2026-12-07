@@ -82,6 +82,8 @@
    ],
    "text_left": 109,
    "text_right": 1033,
+   "first_left": 109,
+   "last_right": 1033,
    "paragraphs": [
     {
      "id": "p3-b1-p1",
@@ -383,7 +385,7 @@
       }
      ],
      "flow": {
-      "id": "L49",
+      "id": "L48",
       "prev": "p2-b9-p2",
       "next": "p3-b2-p1"
      }
@@ -409,6 +411,8 @@
    ],
    "text_left": 115,
    "text_right": 1032,
+   "first_left": 109,
+   "last_right": 1029,
    "paragraphs": [
     {
      "id": "p3-b2-p1",
@@ -1262,7 +1266,7 @@
       }
      ],
      "flow": {
-      "id": "L49",
+      "id": "L48",
       "prev": "p3-b1-p1",
       "next": null
      }
@@ -1837,7 +1841,7 @@
       }
      ],
      "flow": {
-      "id": "L52",
+      "id": "L51",
       "prev": null,
       "next": null
      }
@@ -2555,7 +2559,7 @@
       }
      ],
      "flow": {
-      "id": "L53",
+      "id": "L52",
       "prev": null,
       "next": null
      }
@@ -4111,7 +4115,7 @@
       }
      ],
      "flow": {
-      "id": "L54",
+      "id": "L53",
       "prev": null,
       "next": null
      }
@@ -4654,7 +4658,7 @@
       }
      ],
      "flow": {
-      "id": "L55",
+      "id": "L54",
       "prev": null,
       "next": null
      }
@@ -4663,13 +4667,13 @@
      "id": "p3-b2-p6",
      "order": 7,
      "bbox": [
-      120,
+      114,
       1982,
-      1032,
-      2092
+      1036,
+      2812
      ],
      "runin_title": false,
-     "text": "Za Vašeho úřadováni zaváděli se německé učitelé na hlavní školy české;",
+     "text": "Za Vašeho úřadováni zaváděli se německé učitelé na hlavní školy české; zaváděli se němečtí učitelé na reálky v městech českých a učitelé čeští strkáni do krajů německých; zavedeny německé školské sestry do Čech, které výhradně německy vyučují; reálky obsazeny nejvíce lidmi jazyka českého ani gramatikálně, ani orthograficky neznajícími, k snahám národním buď lhostejnými, buď nepřátelskými; obsazena místa direktorská kaplany, kteří realního vzdělání nemají, ba podřízení jim učitelé státní examen pro vyšši ústavy mající, ba i ředitelství vyšší reálky Kutnohorské svěřeno můži skoušenému pouze pro bývalé čtvrté třídy.",
      "lines": [
       {
        "id": "r000-l143",
@@ -4948,26 +4952,7 @@
        ],
        "text": "učitelé na hlavní školy české;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L56",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p7",
-     "order": 8,
-     "bbox": [
-      117,
-      2083,
-      1035,
-      2241
-     ],
-     "runin_title": false,
-     "text": "zaváděli se němečtí učitelé na reálky v městech českých a učitelé čeští strkáni do krajů německých;",
-     "lines": [
+      },
       {
        "id": "r000-l151",
        "bbox": [
@@ -5352,26 +5337,7 @@
        ],
        "text": "německých;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L57",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p8",
-     "order": 9,
-     "bbox": [
-      120,
-      2237,
-      1036,
-      2347
-     ],
-     "runin_title": false,
-     "text": "zavedeny německé školské sestry do Čech, které výhradně německy vyučují;",
-     "lines": [
+      },
       {
        "id": "r000-l165",
        "bbox": [
@@ -5649,26 +5615,7 @@
        ],
        "text": "které výhradně německy vyučují;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L58",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p9",
-     "order": 10,
-     "bbox": [
-      114,
-      2337,
-      1033,
-      2556
-     ],
-     "runin_title": false,
-     "text": "reálky obsazeny nejvíce lidmi jazyka českého ani gramatikálně, ani orthograficky neznajícími, k snahám národním buď lhostejnými, buď nepřátelskými;",
-     "lines": [
+      },
       {
        "id": "r000-l173",
        "bbox": [
@@ -6224,26 +6171,7 @@
        ],
        "text": "nepřátelskými;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L59",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p10",
-     "order": 11,
-     "bbox": [
-      116,
-      2554,
-      1033,
-      2812
-     ],
-     "runin_title": false,
-     "text": "obsazena místa direktorská kaplany, kteří realního vzdělání nemají, ba podřízení jim učitelé státní examen pro vyšši ústavy mající, ba i ředitelství vyšší reálky Kutnohorské svěřeno můži skoušenému pouze pro bývalé čtvrté třídy.",
-     "lines": [
+      },
       {
        "id": "r000-l192",
        "bbox": [
@@ -6949,22 +6877,22 @@
       }
      ],
      "flow": {
-      "id": "L60",
+      "id": "L55",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b2-p11",
-     "order": 12,
+     "id": "p3-b2-p7",
+     "order": 8,
      "bbox": [
-      124,
+      116,
       2808,
-      1032,
-      3023
+      1033,
+      4604
      ],
      "runin_title": false,
-     "text": "Za vašeho úřadování vyučováno až do roku 1859 skoro ve směsna reálkách německy, ba i přikázané české přednášky o náboženství zanedbávány;",
+     "text": "Za vašeho úřadování vyučováno až do roku 1859 skoro ve směsna reálkách německy, ba i přikázané české přednášky o náboženství zanedbávány; zaveden místo řádných českých skolních kněh německý surogát s českou terminologií; nenaučily se dítky ze čtvrté třidy vystupující češtině, což direktoři středních ústavů dosvědčiti mohou, ačkoli předce zákon o hlavních školách od r. 1855, češtině dosti nepříznivý, nařizuje, že nemá čeština němčinou nikdy újmy trpěti; byla němčina úřední řečí při úřadování školním, katalalogy, Stundeneintheilungy atd., všechno bylo německé; potlačeny jsou r. 1857 sbírky na české pedagogium Mladoboleslavské, ač jste Vy sám tehdá sbíral na pedagogium Pražské, Litoměřické a Budějovické, což se vůbec za zjevný útok na národnost českou považovalo, a posud považuje; nestala se řeč česká na německé reálce Pražské navzdor veliké většině žákův českých předmětem obligátním, taktéž ani na reálce Liberecké; zůstala malostranská Musterhauptschule cele německou, s německými učiteli, bez vyučování náboženství v řeči české, bez vyučováni českému jazyku, taktéž jest reálka Týnská zcelá německá, z větší části s německými učiteli; nežádala se a nežádá kvalifikace česká; dosazováni jsou na mnoze učitelé bez zákonitě předepsaného konkursu — pouze na jednoduché Vaše odporuční lístky a t. d. a t. d.",
      "lines": [
       {
        "id": "r000-l212",
@@ -7465,26 +7393,7 @@
        ],
        "text": "bávány;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L61",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p12",
-     "order": 13,
-     "bbox": [
-      123,
-      3020,
-      1029,
-      3126
-     ],
-     "runin_title": false,
-     "text": "zaveden místo řádných českých skolních kněh německý surogát s českou terminologií;",
-     "lines": [
+      },
       {
        "id": "r000-l229",
        "bbox": [
@@ -7762,26 +7671,7 @@
        ],
        "text": "německý surogát s českou terminologií;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L62",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p13",
-     "order": 14,
-     "bbox": [
-      119,
-      3122,
-      1030,
-      3444
-     ],
-     "runin_title": false,
-     "text": "nenaučily se dítky ze čtvrté třidy vystupující češtině, což direktoři středních ústavů dosvědčiti mohou, ačkoli předce zákon o hlavních školách od r. 1855, češtině dosti nepříznivý, nařizuje, že nemá čeština němčinou nikdy újmy trpěti;",
-     "lines": [
+      },
       {
        "id": "r000-l239",
        "bbox": [
@@ -8559,26 +8449,7 @@
        ],
        "text": "trpěti;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L63",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p14",
-     "order": 15,
-     "bbox": [
-      117,
-      3440,
-      1028,
-      3602
-     ],
-     "runin_title": false,
-     "text": "byla němčina úřední řečí při úřadování školním, katalalogy, Stundeneintheilungy atd., všechno bylo německé;",
-     "lines": [
+      },
       {
        "id": "r000-l264",
        "bbox": [
@@ -8995,26 +8866,7 @@
        ],
        "text": "bylo německé;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L64",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p15",
-     "order": 16,
-     "bbox": [
-      120,
-      3605,
-      1030,
-      3919
-     ],
-     "runin_title": false,
-     "text": "potlačeny jsou r. 1857 sbírky na české pedagogium Mladoboleslavské, ač jste Vy sám tehdá sbíral na pedagogium Pražské, Litoměřické a Budějovické, což se vůbec za zjevný útok na národnost českou považovalo, a posud považuje;",
-     "lines": [
+      },
       {
        "id": "r000-l277",
        "bbox": [
@@ -9804,26 +9656,7 @@
        ],
        "text": "važuje;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L65",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p16",
-     "order": 17,
-     "bbox": [
-      120,
-      3915,
-      1032,
-      4132
-     ],
-     "runin_title": false,
-     "text": "nestala se řeč česká na německé reálce Pražské navzdor veliké většině žákův českých předmětem obligátním, taktéž ani na reálce Liberecké;",
-     "lines": [
+      },
       {
        "id": "r000-l302",
        "bbox": [
@@ -10323,26 +10156,7 @@
        ],
        "text": "berecké;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L66",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p17",
-     "order": 18,
-     "bbox": [
-      121,
-      4130,
-      1033,
-      4392
-     ],
-     "runin_title": false,
-     "text": "zůstala malostranská Musterhauptschule cele německou, s německými učiteli, bez vyučování náboženství v řeči české, bez vyučováni českému jazyku, taktéž jest reálka Týnská zcelá německá, z větší části s německými učiteli;",
-     "lines": [
+      },
       {
        "id": "r000-l318",
        "bbox": [
@@ -11041,26 +10855,7 @@
        ],
        "text": "z větší části s německými učiteli;",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": "L67",
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p3-b2-p18",
-     "order": 19,
-     "bbox": [
-      116,
-      4391,
-      1032,
-      4604
-     ],
-     "runin_title": false,
-     "text": "nežádala se a nežádá kvalifikace česká; dosazováni jsou na mnoze učitelé bez zákonitě předepsaného konkursu — pouze na jednoduché Vaše odporuční lístky a t. d. a t. d.",
-     "lines": [
+      },
       {
        "id": "r000-l342",
        "bbox": [
@@ -11627,14 +11422,14 @@
       }
      ],
      "flow": {
-      "id": "L68",
+      "id": "L56",
       "prev": null,
       "next": null
      }
     },
     {
-     "id": "p3-b2-p19",
-     "order": 20,
+     "id": "p3-b2-p8",
+     "order": 9,
      "bbox": [
       117,
       4607,
@@ -12623,7 +12418,7 @@
       }
      ],
      "flow": {
-      "id": "L69",
+      "id": "L57",
       "prev": null,
       "next": "p3-b3-p1"
      }
@@ -12649,10 +12444,12 @@
    ],
    "text_left": 118,
    "text_right": 1027,
+   "first_left": 117,
+   "last_right": 1027,
    "paragraphs": [
     {
      "id": "p3-b3-p1",
-     "order": 21,
+     "order": 10,
      "bbox": [
       114,
       4977,
@@ -14173,8 +13970,8 @@
       }
      ],
      "flow": {
-      "id": "L69",
-      "prev": "p3-b2-p19",
+      "id": "L57",
+      "prev": "p3-b2-p8",
       "next": "p3-b4-p1"
      }
     }
@@ -14199,10 +13996,12 @@
    ],
    "text_left": 1046,
    "text_right": 1957,
+   "first_left": 1040,
+   "last_right": 1956,
    "paragraphs": [
     {
      "id": "p3-b4-p1",
-     "order": 22,
+     "order": 11,
      "bbox": [
       1039,
       271,
@@ -15596,14 +15395,14 @@
       }
      ],
      "flow": {
-      "id": "L69",
+      "id": "L57",
       "prev": "p3-b3-p1",
       "next": null
      }
     },
     {
      "id": "p3-b4-p2",
-     "order": 23,
+     "order": 12,
      "bbox": [
       1042,
       805,
@@ -16171,14 +15970,14 @@
       }
      ],
      "flow": {
-      "id": "L70",
+      "id": "L58",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p3",
-     "order": 24,
+     "order": 13,
      "bbox": [
       1048,
       1012,
@@ -16754,14 +16553,14 @@
       }
      ],
      "flow": {
-      "id": "L71",
+      "id": "L59",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p4",
-     "order": 25,
+     "order": 14,
      "bbox": [
       1051,
       1226,
@@ -17337,14 +17136,14 @@
       }
      ],
      "flow": {
-      "id": "L72",
+      "id": "L60",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p5",
-     "order": 26,
+     "order": 15,
      "bbox": [
       1051,
       1441,
@@ -18047,14 +17846,14 @@
       }
      ],
      "flow": {
-      "id": "L73",
+      "id": "L61",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p6",
-     "order": 27,
+     "order": 16,
      "bbox": [
       1051,
       1701,
@@ -19285,14 +19084,14 @@
       }
      ],
      "flow": {
-      "id": "L74",
+      "id": "L62",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p7",
-     "order": 28,
+     "order": 17,
      "bbox": [
       1051,
       2183,
@@ -19864,14 +19663,14 @@
       }
      ],
      "flow": {
-      "id": "L75",
+      "id": "L63",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p8",
-     "order": 29,
+     "order": 18,
      "bbox": [
       1051,
       2396,
@@ -20439,14 +20238,14 @@
       }
      ],
      "flow": {
-      "id": "L76",
+      "id": "L64",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p9",
-     "order": 30,
+     "order": 19,
      "bbox": [
       1051,
       2616,
@@ -21292,14 +21091,14 @@
       }
      ],
      "flow": {
-      "id": "L77",
+      "id": "L65",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p10",
-     "order": 31,
+     "order": 20,
      "bbox": [
       1051,
       2940,
@@ -22081,14 +21880,14 @@
       }
      ],
      "flow": {
-      "id": "L78",
+      "id": "L66",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p11",
-     "order": 32,
+     "order": 21,
      "bbox": [
       1140,
       3260,
@@ -22227,14 +22026,14 @@
       }
      ],
      "flow": {
-      "id": "L79",
+      "id": "L67",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b4-p12",
-     "order": 33,
+     "order": 22,
      "bbox": [
       1844,
       3265,
@@ -22289,7 +22088,7 @@
       }
      ],
      "flow": {
-      "id": "L80",
+      "id": "L68",
       "prev": null,
       "next": null
      }
@@ -22315,10 +22114,12 @@
    ],
    "text_left": 1041,
    "text_right": 1960,
+   "first_left": 1041,
+   "last_right": 1960,
    "paragraphs": [
     {
      "id": "p3-b5-p1",
-     "order": 34,
+     "order": 23,
      "bbox": [
       1290,
       3430,
@@ -22437,7 +22238,7 @@
       }
      ],
      "flow": {
-      "id": "L81",
+      "id": "L69",
       "prev": null,
       "next": null
      }
@@ -22463,10 +22264,12 @@
    ],
    "text_left": 1047,
    "text_right": 1959,
+   "first_left": 1051,
+   "last_right": 1956,
    "paragraphs": [
     {
      "id": "p3-b6-p1",
-     "order": 35,
+     "order": 24,
      "bbox": [
       1042,
       3513,
@@ -28828,7 +28631,7 @@
       }
      ],
      "flow": {
-      "id": "L82",
+      "id": "L70",
       "prev": null,
       "next": null
      }
@@ -28854,10 +28657,12 @@
    ],
    "text_left": 1968,
    "text_right": 2882,
+   "first_left": 1965,
+   "last_right": 2884,
    "paragraphs": [
     {
      "id": "p3-b7-p1",
-     "order": 36,
+     "order": 25,
      "bbox": [
       1964,
       267,
@@ -30660,14 +30465,14 @@
       }
      ],
      "flow": {
-      "id": "L83",
+      "id": "L71",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b7-p2",
-     "order": 37,
+     "order": 26,
      "bbox": [
       1975,
       844,
@@ -31942,14 +31747,14 @@
       }
      ],
      "flow": {
-      "id": "L84",
+      "id": "L72",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b7-p3",
-     "order": 38,
+     "order": 27,
      "bbox": [
       2067,
       1246,
@@ -32104,7 +31909,7 @@
       }
      ],
      "flow": {
-      "id": "L85",
+      "id": "L73",
       "prev": null,
       "next": "p3-b8-p1"
      }
@@ -32130,10 +31935,12 @@
    ],
    "text_left": 1980,
    "text_right": 2885,
+   "first_left": 1980,
+   "last_right": 2885,
    "paragraphs": [
     {
      "id": "p3-b8-p1",
-     "order": 39,
+     "order": 28,
      "bbox": [
       1980,
       1295,
@@ -32629,7 +32436,7 @@
       }
      ],
      "flow": {
-      "id": "L85",
+      "id": "L73",
       "prev": "p3-b7-p3",
       "next": null
      }
@@ -32655,10 +32462,12 @@
    ],
    "text_left": 1977,
    "text_right": 2892,
+   "first_left": 1977,
+   "last_right": 2880,
    "paragraphs": [
     {
      "id": "p3-b9-p1",
-     "order": 40,
+     "order": 29,
      "bbox": [
       1975,
       1471,
@@ -43544,7 +43353,7 @@
       }
      ],
      "flow": {
-      "id": "L86",
+      "id": "L74",
       "prev": null,
       "next": null
      }
@@ -43570,10 +43379,12 @@
    ],
    "text_left": 1968,
    "text_right": 2893,
+   "first_left": 1968,
+   "last_right": 2893,
    "paragraphs": [
     {
      "id": "p3-b10-p1",
-     "order": 41,
+     "order": 30,
      "bbox": [
       1979,
       4979,
@@ -43851,7 +43662,7 @@
       }
      ],
      "flow": {
-      "id": "L87",
+      "id": "L75",
       "prev": null,
       "next": null
      }
@@ -43877,10 +43688,12 @@
    ],
    "text_left": 1978,
    "text_right": 2882,
+   "first_left": 1978,
+   "last_right": 2882,
    "paragraphs": [
     {
      "id": "p3-b11-p1",
-     "order": 42,
+     "order": 31,
      "bbox": [
       1978,
       5065,
@@ -44746,7 +44559,7 @@
       }
      ],
      "flow": {
-      "id": "L88",
+      "id": "L76",
       "prev": null,
       "next": null
      }
@@ -44772,10 +44585,12 @@
    ],
    "text_left": 1977,
    "text_right": 2882,
+   "first_left": 1977,
+   "last_right": 2882,
    "paragraphs": [
     {
      "id": "p3-b12-p1",
-     "order": 43,
+     "order": 32,
      "bbox": [
       1977,
       5331,
@@ -45208,7 +45023,7 @@
       }
      ],
      "flow": {
-      "id": "L89",
+      "id": "L77",
       "prev": null,
       "next": null
      }
@@ -45234,10 +45049,12 @@
    ],
    "text_left": 1968,
    "text_right": 2893,
+   "first_left": 1968,
+   "last_right": 2893,
    "paragraphs": [
     {
      "id": "p3-b13-p1",
-     "order": 44,
+     "order": 33,
      "bbox": [
       1977,
       5464,
@@ -45511,7 +45328,7 @@
       }
      ],
      "flow": {
-      "id": "L90",
+      "id": "L78",
       "prev": null,
       "next": "p3-b14-p1"
      }
@@ -45537,10 +45354,12 @@
    ],
    "text_left": 2896,
    "text_right": 3795,
+   "first_left": 2896,
+   "last_right": 3795,
    "paragraphs": [
     {
      "id": "p3-b14-p1",
-     "order": 45,
+     "order": 34,
      "bbox": [
       2895,
       267,
@@ -46481,7 +46300,7 @@
       }
      ],
      "flow": {
-      "id": "L90",
+      "id": "L78",
       "prev": "p3-b13-p1",
       "next": null
      }
@@ -46507,10 +46326,12 @@
    ],
    "text_left": 2898,
    "text_right": 3822,
+   "first_left": 2898,
+   "last_right": 3822,
    "paragraphs": [
     {
      "id": "p3-b15-p1",
-     "order": 46,
+     "order": 35,
      "bbox": [
       3137,
       651,
@@ -46661,7 +46482,7 @@
       }
      ],
      "flow": {
-      "id": "L91",
+      "id": "L79",
       "prev": null,
       "next": null
      }
@@ -46687,10 +46508,12 @@
    ],
    "text_left": 2901,
    "text_right": 3805,
+   "first_left": 2901,
+   "last_right": 3805,
    "paragraphs": [
     {
      "id": "p3-b16-p1",
-     "order": 47,
+     "order": 36,
      "bbox": [
       2901,
       730,
@@ -47409,7 +47232,7 @@
       }
      ],
      "flow": {
-      "id": "L92",
+      "id": "L80",
       "prev": null,
       "next": "p3-b17-p1"
      }
@@ -47435,10 +47258,12 @@
    ],
    "text_left": 2906,
    "text_right": 3819,
+   "first_left": 2904,
+   "last_right": 3817,
    "paragraphs": [
     {
      "id": "p3-b17-p1",
-     "order": 48,
+     "order": 37,
      "bbox": [
       2906,
       954,
@@ -47541,14 +47366,14 @@
       }
      ],
      "flow": {
-      "id": "L92",
+      "id": "L80",
       "prev": "p3-b16-p1",
       "next": null
      }
     },
     {
      "id": "p3-b17-p2",
-     "order": 49,
+     "order": 38,
      "bbox": [
       2904,
       994,
@@ -48819,14 +48644,14 @@
       }
      ],
      "flow": {
-      "id": "L93",
+      "id": "L81",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b17-p3",
-     "order": 50,
+     "order": 39,
      "bbox": [
       2909,
       1397,
@@ -51908,14 +51733,14 @@
       }
      ],
      "flow": {
-      "id": "L94",
+      "id": "L82",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b17-p4",
-     "order": 51,
+     "order": 40,
      "bbox": [
       2912,
       2375,
@@ -52483,14 +52308,14 @@
       }
      ],
      "flow": {
-      "id": "L95",
+      "id": "L83",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b17-p5",
-     "order": 52,
+     "order": 41,
      "bbox": [
       2909,
       2551,
@@ -54885,14 +54710,14 @@
       }
      ],
      "flow": {
-      "id": "L96",
+      "id": "L84",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b17-p6",
-     "order": 53,
+     "order": 42,
      "bbox": [
       2904,
       3309,
@@ -55460,14 +55285,14 @@
       }
      ],
      "flow": {
-      "id": "L97",
+      "id": "L85",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b17-p7",
-     "order": 54,
+     "order": 43,
      "bbox": [
       2904,
       3495,
@@ -56583,7 +56408,7 @@
       }
      ],
      "flow": {
-      "id": "L98",
+      "id": "L86",
       "prev": null,
       "next": null
      }
@@ -56609,10 +56434,12 @@
    ],
    "text_left": 2902,
    "text_right": 3818,
+   "first_left": 2901,
+   "last_right": 3818,
    "paragraphs": [
     {
      "id": "p3-b18-p1",
-     "order": 55,
+     "order": 44,
      "bbox": [
       3072,
       3930,
@@ -56763,14 +56590,14 @@
       }
      ],
      "flow": {
-      "id": "L99",
+      "id": "L87",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b18-p2",
-     "order": 56,
+     "order": 45,
      "bbox": [
       2901,
       3979,
@@ -57060,14 +56887,14 @@
       }
      ],
      "flow": {
-      "id": "L100",
+      "id": "L88",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b18-p3",
-     "order": 57,
+     "order": 46,
      "bbox": [
       3200,
       4066,
@@ -57218,14 +57045,14 @@
       }
      ],
      "flow": {
-      "id": "L101",
+      "id": "L89",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b18-p4",
-     "order": 58,
+     "order": 47,
      "bbox": [
       2901,
       4134,
@@ -60871,14 +60698,14 @@
       }
      ],
      "flow": {
-      "id": "L102",
+      "id": "L90",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p3-b18-p5",
-     "order": 59,
+     "order": 48,
      "bbox": [
       3168,
       5109,
@@ -61029,7 +60856,7 @@
       }
      ],
      "flow": {
-      "id": "L103",
+      "id": "L91",
       "prev": null,
       "next": null
      }
@@ -61055,10 +60882,12 @@
    ],
    "text_left": 2900,
    "text_right": 3818,
+   "first_left": 2900,
+   "last_right": 3818,
    "paragraphs": [
     {
      "id": "p3-b19-p1",
-     "order": 60,
+     "order": 49,
      "bbox": [
       2900,
       5213,
@@ -61904,7 +61733,7 @@
       }
      ],
      "flow": {
-      "id": "L104",
+      "id": "L92",
       "prev": null,
       "next": null
      }
@@ -61930,10 +61759,12 @@
    ],
    "text_left": 2899,
    "text_right": 3812,
+   "first_left": 2899,
+   "last_right": 3812,
    "paragraphs": [
     {
      "id": "p3-b20-p1",
-     "order": 61,
+     "order": 50,
      "bbox": [
       2899,
       5442,
@@ -62326,7 +62157,7 @@
       }
      ],
      "flow": {
-      "id": "L105",
+      "id": "L93",
       "prev": null,
       "next": null
      }
@@ -62361,7 +62192,7 @@
  "stats": {
   "columns": 4,
   "blocks": 20,
-  "paragraphs": 61,
+  "paragraphs": 50,
   "lines": 441,
   "chars": 19238,
   "noise_lines": 2,
@@ -62370,5 +62201,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 3,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:1c0e5c48-435f-11dd-b505-00145e5790ea/full/max/0/default.jpg"
 }

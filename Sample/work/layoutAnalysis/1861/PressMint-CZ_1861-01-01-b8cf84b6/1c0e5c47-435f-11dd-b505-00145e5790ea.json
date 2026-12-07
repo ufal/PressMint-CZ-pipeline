@@ -92,6 +92,8 @@
    ],
    "text_left": 321,
    "text_right": 1255,
+   "first_left": 347,
+   "last_right": 1239,
    "paragraphs": [
     {
      "id": "p2-b1-p1",
@@ -1767,7 +1769,7 @@
       }
      ],
      "flow": {
-      "id": "L18",
+      "id": "L17",
       "prev": "p1-b15-p4",
       "next": null
      }
@@ -7819,7 +7821,7 @@
       }
      ],
      "flow": {
-      "id": "L34",
+      "id": "L33",
       "prev": null,
       "next": null
      }
@@ -8954,7 +8956,7 @@
       }
      ],
      "flow": {
-      "id": "L35",
+      "id": "L34",
       "prev": null,
       "next": "p2-b2-p1"
      }
@@ -8980,6 +8982,8 @@
    ],
    "text_left": 1263,
    "text_right": 2184,
+   "first_left": 1278,
+   "last_right": 2175,
    "paragraphs": [
     {
      "id": "p2-b2-p1",
@@ -11215,7 +11219,7 @@
       }
      ],
      "flow": {
-      "id": "L35",
+      "id": "L34",
       "prev": "p2-b1-p3",
       "next": null
      }
@@ -14717,7 +14721,7 @@
       }
      ],
      "flow": {
-      "id": "L36",
+      "id": "L35",
       "prev": null,
       "next": null
      }
@@ -17075,7 +17079,7 @@
       }
      ],
      "flow": {
-      "id": "L37",
+      "id": "L36",
       "prev": null,
       "next": null
      }
@@ -17654,7 +17658,7 @@
       }
      ],
      "flow": {
-      "id": "L38",
+      "id": "L37",
       "prev": null,
       "next": "p2-b3-p1"
      }
@@ -17680,6 +17684,8 @@
    ],
    "text_left": 1251,
    "text_right": 2185,
+   "first_left": 1251,
+   "last_right": 2185,
    "paragraphs": [
     {
      "id": "p2-b3-p1",
@@ -17826,7 +17832,7 @@
       }
      ],
      "flow": {
-      "id": "L38",
+      "id": "L37",
       "prev": "p2-b2-p4",
       "next": "p2-b4-p1"
      }
@@ -17852,6 +17858,8 @@
    ],
    "text_left": 2203,
    "text_right": 3116,
+   "first_left": 2209,
+   "last_right": 3108,
    "paragraphs": [
     {
      "id": "p2-b4-p1",
@@ -19380,7 +19388,7 @@
       }
      ],
      "flow": {
-      "id": "L38",
+      "id": "L37",
       "prev": "p2-b3-p1",
       "next": null
      }
@@ -20086,7 +20094,7 @@
       }
      ],
      "flow": {
-      "id": "L39",
+      "id": "L38",
       "prev": null,
       "next": null
      }
@@ -21634,7 +21642,7 @@
       }
      ],
      "flow": {
-      "id": "L40",
+      "id": "L39",
       "prev": null,
       "next": null
      }
@@ -21772,7 +21780,7 @@
       }
      ],
      "flow": {
-      "id": "L41",
+      "id": "L40",
       "prev": null,
       "next": null
      }
@@ -21894,7 +21902,7 @@
       }
      ],
      "flow": {
-      "id": "L42",
+      "id": "L41",
       "prev": null,
       "next": null
      }
@@ -21920,6 +21928,8 @@
    ],
    "text_left": 2184,
    "text_right": 3116,
+   "first_left": 2184,
+   "last_right": 3116,
    "paragraphs": [
     {
      "id": "p2-b5-p1",
@@ -22074,7 +22084,7 @@
       }
      ],
      "flow": {
-      "id": "L43",
+      "id": "L42",
       "prev": null,
       "next": null
      }
@@ -22100,6 +22110,8 @@
    ],
    "text_left": 2189,
    "text_right": 3100,
+   "first_left": 2195,
+   "last_right": 3088,
    "paragraphs": [
     {
      "id": "p2-b6-p1",
@@ -31464,7 +31476,7 @@
       }
      ],
      "flow": {
-      "id": "L44",
+      "id": "L43",
       "prev": null,
       "next": "p2-b7-p1"
      }
@@ -31490,6 +31502,8 @@
    ],
    "text_left": 3113,
    "text_right": 4047,
+   "first_left": 3113,
+   "last_right": 4047,
    "paragraphs": [
     {
      "id": "p2-b7-p1",
@@ -31755,7 +31769,7 @@
       }
      ],
      "flow": {
-      "id": "L44",
+      "id": "L43",
       "prev": "p2-b6-p1",
       "next": "p2-b8-p1"
      }
@@ -31781,6 +31795,8 @@
    ],
    "text_left": 3122,
    "text_right": 4042,
+   "first_left": 3138,
+   "last_right": 4025,
    "paragraphs": [
     {
      "id": "p2-b8-p1",
@@ -32912,7 +32928,7 @@
       }
      ],
      "flow": {
-      "id": "L44",
+      "id": "L43",
       "prev": "p2-b7-p1",
       "next": null
      }
@@ -36017,7 +36033,7 @@
       }
      ],
      "flow": {
-      "id": "L45",
+      "id": "L44",
       "prev": null,
       "next": null
      }
@@ -36584,7 +36600,7 @@
       }
      ],
      "flow": {
-      "id": "L46",
+      "id": "L45",
       "prev": null,
       "next": null
      }
@@ -39395,7 +39411,7 @@
       }
      ],
      "flow": {
-      "id": "L47",
+      "id": "L46",
       "prev": null,
       "next": null
      }
@@ -44029,7 +44045,7 @@
       }
      ],
      "flow": {
-      "id": "L48",
+      "id": "L47",
       "prev": null,
       "next": "p2-b9-p1"
      }
@@ -44055,6 +44071,8 @@
    ],
    "text_left": 3110,
    "text_right": 4024,
+   "first_left": 3112,
+   "last_right": 4024,
    "paragraphs": [
     {
      "id": "p2-b9-p1",
@@ -44209,7 +44227,7 @@
       }
      ],
      "flow": {
-      "id": "L48",
+      "id": "L47",
       "prev": "p2-b8-p5",
       "next": null
      }
@@ -45308,7 +45326,7 @@
       }
      ],
      "flow": {
-      "id": "L49",
+      "id": "L48",
       "prev": null,
       "next": "p3-b1-p1"
      }
@@ -45334,6 +45352,8 @@
    ],
    "text_left": 318,
    "text_right": 1238,
+   "first_left": 317,
+   "last_right": 1233,
    "paragraphs": [
     {
      "id": "p2-b10-p1",
@@ -48157,7 +48177,7 @@
       }
      ],
      "flow": {
-      "id": "L33",
+      "id": "L32",
       "prev": "p1-b22-p2",
       "next": null
      }
@@ -50960,7 +50980,7 @@
       }
      ],
      "flow": {
-      "id": "L50",
+      "id": "L49",
       "prev": null,
       "next": "p2-b11-p1"
      }
@@ -50986,6 +51006,8 @@
    ],
    "text_left": 1252,
    "text_right": 2167,
+   "first_left": 1256,
+   "last_right": 2162,
    "paragraphs": [
     {
      "id": "p2-b11-p1",
@@ -52669,7 +52691,7 @@
       }
      ],
      "flow": {
-      "id": "L50",
+      "id": "L49",
       "prev": "p2-b10-p2",
       "next": null
      }
@@ -56453,7 +56475,7 @@
       }
      ],
      "flow": {
-      "id": "L51",
+      "id": "L50",
       "prev": null,
       "next": null
      }
@@ -56486,5 +56508,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 0
  },
+ "page_n": 2,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:1c0e5c47-435f-11dd-b505-00145e5790ea/full/max/0/default.jpg"
 }

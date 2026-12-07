@@ -200,6 +200,8 @@
    ],
    "text_left": 162,
    "text_right": 2693,
+   "first_left": 162,
+   "last_right": 2693,
    "paragraphs": [
     {
      "id": "p4-b1-p1",
@@ -350,7 +352,7 @@
       }
      ],
      "flow": {
-      "id": "L273",
+      "id": "L270",
       "prev": null,
       "next": null
      }
@@ -376,6 +378,8 @@
    ],
    "text_left": 150,
    "text_right": 576,
+   "first_left": 150,
+   "last_right": 576,
    "paragraphs": [
     {
      "id": "p4-b2-p1",
@@ -1622,7 +1626,7 @@
       }
      ],
      "flow": {
-      "id": "L274",
+      "id": "L271",
       "prev": null,
       "next": null
      }
@@ -1696,7 +1700,7 @@
       }
      ],
      "flow": {
-      "id": "L275",
+      "id": "L272",
       "prev": null,
       "next": "p4-b3-p1"
      }
@@ -1722,6 +1726,8 @@
    ],
    "text_left": 584,
    "text_right": 1018,
+   "first_left": 586,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b3-p1",
@@ -3412,7 +3418,7 @@
       }
      ],
      "flow": {
-      "id": "L275",
+      "id": "L272",
       "prev": "p4-b2-p2",
       "next": null
      }
@@ -3486,7 +3492,7 @@
       }
      ],
      "flow": {
-      "id": "L276",
+      "id": "L273",
       "prev": null,
       "next": null
      }
@@ -3512,6 +3518,8 @@
    ],
    "text_left": 1902,
    "text_right": 2764,
+   "first_left": 1902,
+   "last_right": 2764,
    "paragraphs": [
     {
      "id": "p4-b4-p1",
@@ -4412,13 +4420,13 @@
      "id": "p4-b4-p3",
      "order": 8,
      "bbox": [
-      2635,
+      1900,
       716,
       2764,
-      764
+      951
      ],
      "runin_title": false,
-     "text": "10022",
+     "text": "10022 v Celetné ul. proti kavárně „u červeného orla“ celkem nebo po kusech za ceny značně snížené vyprodáno.",
      "lines": [
       {
        "id": "r073-l052",
@@ -4486,26 +4494,7 @@
        ],
        "text": "10022",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b4-p4",
-     "order": 9,
-     "bbox": [
-      1900,
-      769,
-      2761,
-      951
-     ],
-     "runin_title": false,
-     "text": "v Celetné ul. proti kavárně „u červeného orla“ celkem nebo po kusech za ceny značně snížené vyprodáno.",
-     "lines": [
+      },
       {
        "id": "r071-l064",
        "bbox": [
@@ -4944,10 +4933,12 @@
    ],
    "text_left": 2738,
    "text_right": 4507,
+   "first_left": 2738,
+   "last_right": 4507,
    "paragraphs": [
     {
      "id": "p4-b5-p1",
-     "order": 10,
+     "order": 9,
      "bbox": [
       2738,
       182,
@@ -5244,7 +5235,7 @@
     },
     {
      "id": "p4-b5-p2",
-     "order": 11,
+     "order": 10,
      "bbox": [
       3114,
       268,
@@ -5394,7 +5385,7 @@
     },
     {
      "id": "p4-b5-p3",
-     "order": 12,
+     "order": 11,
      "bbox": [
       4382,
       268,
@@ -5487,10 +5478,12 @@
    ],
    "text_left": 2811,
    "text_right": 3603,
+   "first_left": 2811,
+   "last_right": 3603,
    "paragraphs": [
     {
      "id": "p4-b6-p1",
-     "order": 13,
+     "order": 12,
      "bbox": [
       2811,
       335,
@@ -5865,18 +5858,20 @@
    ],
    "text_left": 174,
    "text_right": 556,
+   "first_left": 174,
+   "last_right": 556,
    "paragraphs": [
     {
      "id": "p4-b7-p1",
-     "order": 14,
+     "order": 13,
      "bbox": [
-      222,
+      172,
       754,
-      498,
-      831
+      563,
+      1014
      ],
      "runin_title": false,
-     "text": "Domácí plátno",
+     "text": "Domácí plátno 4 široké, výborné jakosti zasýlá na dobírku 1 kus (29 loket) za zl. 4.20. 9132 Emil Storch v Brně.",
      "lines": [
       {
        "id": "r022-l060",
@@ -5992,26 +5987,7 @@
        ],
        "text": "Domácí plátno",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b7-p2",
-     "order": 15,
-     "bbox": [
-      174,
-      827,
-      556,
-      937
-     ],
-     "runin_title": false,
-     "text": "4 široké, výborné jakosti zasýlá na dobírku 1 kus (29 loket) za",
-     "lines": [
+      },
       {
        "id": "r017-l067",
        "bbox": [
@@ -6428,26 +6404,7 @@
        ],
        "text": "1 kus (29 loket) za",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b7-p3",
-     "order": 16,
-     "bbox": [
-      172,
-      929,
-      563,
-      1014
-     ],
-     "runin_title": false,
-     "text": "zl. 4.20. 9132 Emil Storch v Brně.",
-     "lines": [
+      },
       {
        "id": "r017-l076",
        "bbox": [
@@ -6754,18 +6711,20 @@
    ],
    "text_left": 146,
    "text_right": 573,
+   "first_left": 146,
+   "last_right": 573,
    "paragraphs": [
     {
      "id": "p4-b8-p1",
-     "order": 17,
+     "order": 14,
      "bbox": [
-      179,
+      145,
       1057,
-      534,
-      1127
+      573,
+      1761
      ],
      "runin_title": false,
-     "text": "Technický",
+     "text": "Technický příručí 30 r. starý, se šestiletou praxí, posud ve službě, přeje sobě místo zaměniti n jiného cukrovaru. Nejlepší vysvědčení z českého ústavu technického jako i vřelá odporučení lze okamžitě zaslatí. Na ct. vyzvání může se osobně představiti. Čas nastoupení služby dle společné úmluvy Ct. nabídky pod „A. B. 10“ do adm. t. 1. 10016",
      "lines": [
       {
        "id": "r020-l091",
@@ -6905,26 +6864,7 @@
        ],
        "text": "Technický",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b8-p2",
-     "order": 18,
-     "bbox": [
-      225,
-      1144,
-      490,
-      1307
-     ],
-     "runin_title": false,
-     "text": "příručí",
-     "lines": [
+      },
       {
        "id": "r020-l107",
        "bbox": [
@@ -7059,26 +6999,7 @@
        ],
        "text": "příručí",
        "conf": 0.982
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b8-p3",
-     "order": 19,
-     "bbox": [
-      145,
-      1307,
-      573,
-      1761
-     ],
-     "runin_title": false,
-     "text": "30 r. starý, se šestiletou praxí, posud ve službě, přeje sobě místo zaměniti n jiného cukrovaru. Nejlepší vysvědčení z českého ústavu technického jako i vřelá odporučení lze okamžitě zaslatí. Na ct. vyzvání může se osobně představiti. Čas nastoupení služby dle společné úmluvy Ct. nabídky pod „A. B. 10“ do adm. t. 1. 10016",
-     "lines": [
+      },
       {
        "id": "r004-l111",
        "bbox": [
@@ -8906,10 +8827,12 @@
    ],
    "text_left": 139,
    "text_right": 567,
+   "first_left": 141,
+   "last_right": 564,
    "paragraphs": [
     {
      "id": "p4-b9-p1",
-     "order": 20,
+     "order": 15,
      "bbox": [
       144,
       1771,
@@ -9416,7 +9339,7 @@
     },
     {
      "id": "p4-b9-p2",
-     "order": 21,
+     "order": 16,
      "bbox": [
       141,
       1989,
@@ -9832,7 +9755,7 @@
     },
     {
      "id": "p4-b9-p3",
-     "order": 22,
+     "order": 17,
      "bbox": [
       139,
       2124,
@@ -10550,7 +10473,7 @@
     },
     {
      "id": "p4-b9-p4",
-     "order": 23,
+     "order": 18,
      "bbox": [
       139,
       2296,
@@ -10739,15 +10662,15 @@
     },
     {
      "id": "p4-b9-p5",
-     "order": 24,
+     "order": 19,
      "bbox": [
-      210,
+      139,
       2368,
-      498,
-      2515
+      563,
+      2658
      ],
      "runin_title": false,
-     "text": "Dámám",
+     "text": "Dámám poskytne jistou radu i pomoc, ku přání též celé zaopatření Barbora Čadilová v Praze, Platnéřská ul. 105.",
      "lines": [
       {
        "id": "r003-l247",
@@ -10867,26 +10790,7 @@
        ],
        "text": "Dámám",
        "conf": 0.997
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b9-p6",
-     "order": 25,
-     "bbox": [
-      139,
-      2515,
-      563,
-      2658
-     ],
-     "runin_title": false,
-     "text": "poskytne jistou radu i pomoc, ku přání též celé zaopatření Barbora Čadilová v Praze, Platnéřská ul. 105.",
-     "lines": [
+      },
       {
        "id": "r002-l254",
        "bbox": [
@@ -11451,8 +11355,8 @@
      }
     },
     {
-     "id": "p4-b9-p7",
-     "order": 26,
+     "id": "p4-b9-p6",
+     "order": 20,
      "bbox": [
       445,
       2652,
@@ -11525,8 +11429,8 @@
      }
     },
     {
-     "id": "p4-b9-p8",
-     "order": 27,
+     "id": "p4-b9-p7",
+     "order": 21,
      "bbox": [
       137,
       2702,
@@ -13756,8 +13660,8 @@
      }
     },
     {
-     "id": "p4-b9-p9",
-     "order": 28,
+     "id": "p4-b9-p8",
+     "order": 22,
      "bbox": [
       136,
       3345,
@@ -13941,18 +13845,20 @@
    ],
    "text_left": 167,
    "text_right": 536,
+   "first_left": 167,
+   "last_right": 536,
    "paragraphs": [
     {
      "id": "p4-b10-p1",
-     "order": 29,
+     "order": 23,
      "bbox": [
       167,
       3453,
-      533,
-      3501
+      537,
+      3661
      ],
      "runin_title": false,
-     "text": "Pomoc osvědčená pro",
+     "text": "Pomoc osvědčená pro ajné nemoci obého pohlaví a průtrže.",
      "lines": [
       {
        "id": "r014-l334",
@@ -14092,26 +13998,7 @@
        ],
        "text": "Pomoc osvědčená pro",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b10-p2",
-     "order": 30,
-     "bbox": [
-      250,
-      3501,
-      537,
-      3567
-     ],
-     "runin_title": false,
-     "text": "ajné",
-     "lines": [
+      },
       {
        "id": "r024-l338",
        "bbox": [
@@ -14194,26 +14081,7 @@
        ],
        "text": "ajné",
        "conf": 0.994
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b10-p3",
-     "order": 31,
-     "bbox": [
-      255,
-      3573,
-      536,
-      3661
-     ],
-     "runin_title": false,
-     "text": "nemoci obého pohlaví a průtrže.",
-     "lines": [
+      },
       {
        "id": "r025-l342",
        "bbox": [
@@ -14460,8 +14328,8 @@
      }
     },
     {
-     "id": "p4-b10-p4",
-     "order": 32,
+     "id": "p4-b10-p2",
+     "order": 24,
      "bbox": [
       226,
       3660,
@@ -14578,8 +14446,8 @@
      }
     },
     {
-     "id": "p4-b10-p5",
-     "order": 33,
+     "id": "p4-b10-p3",
+     "order": 25,
      "bbox": [
       167,
       3720,
@@ -15002,10 +14870,12 @@
    ],
    "text_left": 133,
    "text_right": 561,
+   "first_left": 133,
+   "last_right": 558,
    "paragraphs": [
     {
      "id": "p4-b11-p1",
-     "order": 34,
+     "order": 26,
      "bbox": [
       184,
       3886,
@@ -15159,7 +15029,7 @@
     },
     {
      "id": "p4-b11-p2",
-     "order": 35,
+     "order": 27,
      "bbox": [
       134,
       3947,
@@ -15575,7 +15445,7 @@
     },
     {
      "id": "p4-b11-p3",
-     "order": 36,
+     "order": 28,
      "bbox": [
       133,
       4131,
@@ -16162,7 +16032,7 @@
     },
     {
      "id": "p4-b11-p4",
-     "order": 37,
+     "order": 29,
      "bbox": [
       134,
       4267,
@@ -16435,7 +16305,7 @@
     },
     {
      "id": "p4-b11-p5",
-     "order": 38,
+     "order": 30,
      "bbox": [
       132,
       4334,
@@ -16684,7 +16554,7 @@
     },
     {
      "id": "p4-b11-p6",
-     "order": 39,
+     "order": 31,
      "bbox": [
       134,
       4402,
@@ -16933,7 +16803,7 @@
     },
     {
      "id": "p4-b11-p7",
-     "order": 40,
+     "order": 32,
      "bbox": [
       134,
       4471,
@@ -17508,7 +17378,7 @@
     },
     {
      "id": "p4-b11-p8",
-     "order": 41,
+     "order": 33,
      "bbox": [
       134,
       4605,
@@ -17793,7 +17663,7 @@
     },
     {
      "id": "p4-b11-p9",
-     "order": 42,
+     "order": 34,
      "bbox": [
       129,
       4674,
@@ -18793,7 +18663,7 @@
     },
     {
      "id": "p4-b11-p10",
-     "order": 43,
+     "order": 35,
      "bbox": [
       134,
       4917,
@@ -19225,7 +19095,7 @@
     },
     {
      "id": "p4-b11-p11",
-     "order": 44,
+     "order": 36,
      "bbox": [
       437,
       5051,
@@ -19318,10 +19188,12 @@
    ],
    "text_left": 133,
    "text_right": 573,
+   "first_left": 133,
+   "last_right": 573,
    "paragraphs": [
     {
      "id": "p4-b12-p1",
-     "order": 45,
+     "order": 37,
      "bbox": [
       207,
       5209,
@@ -19498,10 +19370,12 @@
    ],
    "text_left": 163,
    "text_right": 536,
+   "first_left": 164,
+   "last_right": 536,
    "paragraphs": [
     {
      "id": "p4-b13-p1",
-     "order": 46,
+     "order": 38,
      "bbox": [
       165,
       5413,
@@ -20151,7 +20025,7 @@
     },
     {
      "id": "p4-b13-p2",
-     "order": 47,
+     "order": 39,
      "bbox": [
       160,
       5649,
@@ -22537,7 +22411,7 @@
     },
     {
      "id": "p4-b13-p3",
-     "order": 48,
+     "order": 40,
      "bbox": [
       442,
       6259,
@@ -22630,10 +22504,12 @@
    ],
    "text_left": 581,
    "text_right": 1018,
+   "first_left": 581,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b14-p1",
-     "order": 49,
+     "order": 41,
      "bbox": [
       705,
       866,
@@ -22762,10 +22638,12 @@
    ],
    "text_left": 584,
    "text_right": 1016,
+   "first_left": 584,
+   "last_right": 1014,
    "paragraphs": [
     {
      "id": "p4-b15-p1",
-     "order": 50,
+     "order": 42,
      "bbox": [
       584,
       930,
@@ -24031,7 +23909,7 @@
     },
     {
      "id": "p4-b15-p2",
-     "order": 51,
+     "order": 43,
      "bbox": [
       584,
       1241,
@@ -24227,10 +24105,12 @@
    ],
    "text_left": 581,
    "text_right": 1018,
+   "first_left": 581,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b16-p1",
-     "order": 52,
+     "order": 44,
      "bbox": [
       710,
       1324,
@@ -24359,10 +24239,12 @@
    ],
    "text_left": 582,
    "text_right": 1013,
+   "first_left": 582,
+   "last_right": 1013,
    "paragraphs": [
     {
      "id": "p4-b17-p1",
-     "order": 53,
+     "order": 45,
      "bbox": [
       581,
       1383,
@@ -24992,7 +24874,7 @@
     },
     {
      "id": "p4-b17-p2",
-     "order": 54,
+     "order": 46,
      "bbox": [
       918,
       1519,
@@ -25085,18 +24967,20 @@
    ],
    "text_left": 1030,
    "text_right": 1890,
+   "first_left": 1031,
+   "last_right": 1890,
    "paragraphs": [
     {
      "id": "p4-b18-p1",
-     "order": 55,
+     "order": 47,
      "bbox": [
-      1150,
+      1026,
       376,
-      1850,
-      564
+      1892,
+      826
      ],
      "runin_title": false,
-     "text": "LACHTY",
+     "text": "LACHTY ku sklizení řepky a obilí, ☞ 1 kus za zl. 4.50, jež se již po 20 roků v rozličné jakosti vyrábějí, má na skladě a doporučuje",
      "lines": [
       {
        "id": "r060-l023",
@@ -25212,26 +25096,7 @@
        ],
        "text": "LACHTY",
        "conf": 0.786
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b18-p2",
-     "order": 56,
-     "bbox": [
-      1238,
-      571,
-      1842,
-      672
-     ],
-     "runin_title": false,
-     "text": "ku sklizení řepky a obilí,",
-     "lines": [
+      },
       {
        "id": "r063-l038",
        "bbox": [
@@ -25338,26 +25203,7 @@
        ],
        "text": "ku sklizení řepky a obilí,",
        "conf": 0.999
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b18-p3",
-     "order": 57,
-     "bbox": [
-      1026,
-      679,
-      1892,
-      826
-     ],
-     "runin_title": false,
-     "text": "☞ 1 kus za zl. 4.50, jež se již po 20 roků v rozličné jakosti vyrábějí, má na skladě a doporučuje",
-     "lines": [
+      },
       {
        "id": "r061-l048",
        "bbox": [
@@ -25771,8 +25617,8 @@
      }
     },
     {
-     "id": "p4-b18-p4",
-     "order": 58,
+     "id": "p4-b18-p2",
+     "order": 48,
      "bbox": [
       1769,
       786,
@@ -25849,16 +25695,16 @@
      }
     },
     {
-     "id": "p4-b18-p5",
-     "order": 59,
+     "id": "p4-b18-p3",
+     "order": 49,
      "bbox": [
-      1172,
+      1030,
       820,
-      1736,
-      932
+      1890,
+      982
      ],
      "runin_title": false,
-     "text": "HURYCH a SPOL.",
+     "text": "HURYCH a SPOL. v Praze, Senovážné náměstí.",
      "lines": [
       {
        "id": "r051-l072",
@@ -25978,26 +25824,7 @@
        ],
        "text": "HURYCH a SPOL.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b18-p6",
-     "order": 60,
-     "bbox": [
-      1030,
-      931,
-      1890,
-      982
-     ],
-     "runin_title": false,
-     "text": "v Praze, Senovážné náměstí.",
-     "lines": [
+      },
       {
        "id": "r052-l078",
        "bbox": [
@@ -26113,18 +25940,20 @@
    ],
    "text_left": 1046,
    "text_right": 1883,
+   "first_left": 1022,
+   "last_right": 1884,
    "paragraphs": [
     {
      "id": "p4-b19-p1",
-     "order": 61,
+     "order": 50,
      "bbox": [
-      1091,
+      1021,
       1103,
-      1814,
-      1268
+      1885,
+      1413
      ],
      "runin_title": false,
-     "text": "Hypotekární půjčky",
+     "text": "Hypotekární půjčky libovolné částky jsou na statky, usedlosti a domy s 5—51/2% súrokováním a splácením ve lhůtách k zadání. Bližší v advokátní kanceláři",
      "lines": [
       {
        "id": "r057-l101",
@@ -26232,26 +26061,7 @@
        ],
        "text": "Hypotekární půjčky",
        "conf": 0.998
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b19-p2",
-     "order": 62,
-     "bbox": [
-      1021,
-      1282,
-      1885,
-      1413
-     ],
-     "runin_title": false,
-     "text": "libovolné částky jsou na statky, usedlosti a domy s 5—51/2% súrokováním a splácením ve lhůtách k zadání. Bližší v advokátní kanceláři",
-     "lines": [
+      },
       {
        "id": "r050-l109",
        "bbox": [
@@ -26677,8 +26487,8 @@
      }
     },
     {
-     "id": "p4-b19-p3",
-     "order": 63,
+     "id": "p4-b19-p2",
+     "order": 51,
      "bbox": [
       1786,
       1405,
@@ -26751,8 +26561,8 @@
      }
     },
     {
-     "id": "p4-b19-p4",
-     "order": 64,
+     "id": "p4-b19-p3",
+     "order": 52,
      "bbox": [
       1076,
       1440,
@@ -26909,8 +26719,8 @@
      }
     },
     {
-     "id": "p4-b19-p5",
-     "order": 65,
+     "id": "p4-b19-p4",
+     "order": 53,
      "bbox": [
       1139,
       1506,
@@ -27067,8 +26877,8 @@
      }
     },
     {
-     "id": "p4-b19-p6",
-     "order": 66,
+     "id": "p4-b19-p5",
+     "order": 54,
      "bbox": [
       1051,
       1581,
@@ -27201,8 +27011,8 @@
      }
     },
     {
-     "id": "p4-b19-p7",
-     "order": 67,
+     "id": "p4-b19-p6",
+     "order": 55,
      "bbox": [
       1372,
       1573,
@@ -27339,8 +27149,8 @@
      }
     },
     {
-     "id": "p4-b19-p8",
-     "order": 68,
+     "id": "p4-b19-p7",
+     "order": 56,
      "bbox": [
       1127,
       1654,
@@ -27449,8 +27259,8 @@
      }
     },
     {
-     "id": "p4-b19-p9",
-     "order": 69,
+     "id": "p4-b19-p8",
+     "order": 57,
      "bbox": [
       1046,
       1691,
@@ -28568,10 +28378,12 @@
    ],
    "text_left": 1968,
    "text_right": 2757,
+   "first_left": 1968,
+   "last_right": 2755,
    "paragraphs": [
     {
      "id": "p4-b20-p1",
-     "order": 70,
+     "order": 58,
      "bbox": [
       2117,
       962,
@@ -28697,7 +28509,7 @@
     },
     {
      "id": "p4-b20-p2",
-     "order": 71,
+     "order": 59,
      "bbox": [
       2013,
       1028,
@@ -28835,15 +28647,15 @@
     },
     {
      "id": "p4-b20-p3",
-     "order": 72,
+     "order": 60,
      "bbox": [
-      2155,
+      1968,
       1123,
-      2504,
-      1184
+      2762,
+      1260
      ],
      "runin_title": false,
-     "text": "HROMOSVODY",
+     "text": "HROMOSVODY všelikých soustav, na domy, tovární komíny, hospodářská stavení, na kostely, věže a j.",
      "lines": [
       {
        "id": "r076-l096",
@@ -28983,26 +28795,7 @@
        ],
        "text": "HROMOSVODY",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p4",
-     "order": 73,
-     "bbox": [
-      1968,
-      1183,
-      2699,
-      1228
-     ],
-     "runin_title": false,
-     "text": "všelikých soustav, na domy, tovární komíny,",
-     "lines": [
+      },
       {
        "id": "r076-l098",
        "bbox": [
@@ -29141,26 +28934,7 @@
        ],
        "text": "všelikých soustav, na domy, tovární komíny,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p5",
-     "order": 74,
-     "bbox": [
-      1968,
-      1211,
-      2762,
-      1260
-     ],
-     "runin_title": false,
-     "text": "hospodářská stavení, na kostely, věže a j.",
-     "lines": [
+      },
       {
        "id": "r076-l102",
        "bbox": [
@@ -29300,16 +29074,16 @@
      }
     },
     {
-     "id": "p4-b20-p6",
-     "order": 75,
+     "id": "p4-b20-p4",
+     "order": 61,
      "bbox": [
-      2026,
+      1968,
       1276,
-      2685,
-      1338
+      2696,
+      1409
      ],
      "runin_title": false,
-     "text": "TELEGRAFY a TELEFONY",
+     "text": "TELEGRAFY a TELEFONY do bytů, továren, na statky, do skladišť, krámů atd.",
      "lines": [
       {
        "id": "r077-l110",
@@ -29449,26 +29223,7 @@
        ],
        "text": "TELEGRAFY a TELEFONY",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p7",
-     "order": 76,
-     "bbox": [
-      1968,
-      1332,
-      2696,
-      1377
-     ],
-     "runin_title": false,
-     "text": "do bytů, továren, na statky, do skladišť,",
-     "lines": [
+      },
       {
        "id": "r077-l115",
        "bbox": [
@@ -29603,26 +29358,7 @@
        ],
        "text": "do bytů, továren, na statky, do skladišť,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p8",
-     "order": 77,
-     "bbox": [
-      2238,
-      1373,
-      2423,
-      1409
-     ],
-     "runin_title": false,
-     "text": "krámů atd.",
-     "lines": [
+      },
       {
        "id": "r077-l120",
        "bbox": [
@@ -29734,16 +29470,16 @@
      }
     },
     {
-     "id": "p4-b20-p9",
-     "order": 78,
+     "id": "p4-b20-p5",
+     "order": 62,
      "bbox": [
-      2008,
+      1968,
       1425,
-      2661,
-      1492
+      2691,
+      1566
      ],
      "runin_title": false,
-     "text": "BEZPEČNOSTNÍ TELEGRAF",
+     "text": "BEZPEČNOSTNÍ TELEGRAF proti vloudění se zlodějů a co ochrana majetku a života",
      "lines": [
       {
        "id": "r075-l131",
@@ -29887,26 +29623,7 @@
        ],
        "text": "BEZPEČNOSTNÍ TELEGRAF",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p10",
-     "order": 79,
-     "bbox": [
-      1968,
-      1486,
-      2691,
-      1566
-     ],
-     "runin_title": false,
-     "text": "proti vloudění se zlodějů a co ochrana majetku a života",
-     "lines": [
+      },
       {
        "id": "r075-l139",
        "bbox": [
@@ -30177,16 +29894,16 @@
      }
     },
     {
-     "id": "p4-b20-p11",
-     "order": 80,
+     "id": "p4-b20-p6",
+     "order": 63,
      "bbox": [
-      1990,
+      1965,
       1573,
-      2670,
-      1638
+      2755,
+      1731
      ],
      "runin_title": false,
-     "text": "VĚŽOVÉ a NADVORNÍ HODINY",
+     "text": "VĚŽOVÉ a NADVORNÍ HODINY pro hotely, radnice, továrny atd. vyrábí spolehlivě a levně",
      "lines": [
       {
        "id": "r079-l153",
@@ -30326,26 +30043,7 @@
        ],
        "text": "VĚŽOVÉ a NADVORNÍ HODINY",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p12",
-     "order": 81,
-     "bbox": [
-      2064,
-      1632,
-      2589,
-      1675
-     ],
-     "runin_title": false,
-     "text": "pro hotely, radnice, továrny atd.",
-     "lines": [
+      },
       {
        "id": "r079-l158",
        "bbox": [
@@ -30484,26 +30182,7 @@
        ],
        "text": "pro hotely, radnice, továrny atd.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b20-p13",
-     "order": 82,
-     "bbox": [
-      1965,
-      1683,
-      2755,
-      1731
-     ],
-     "runin_title": false,
-     "text": "vyrábí spolehlivě a levně",
-     "lines": [
+      },
       {
        "id": "r072-l165",
        "bbox": [
@@ -30651,8 +30330,8 @@
      }
     },
     {
-     "id": "p4-b20-p14",
-     "order": 83,
+     "id": "p4-b20-p7",
+     "order": 64,
      "bbox": [
       2024,
       1753,
@@ -30809,8 +30488,8 @@
      }
     },
     {
-     "id": "p4-b20-p15",
-     "order": 84,
+     "id": "p4-b20-p8",
+     "order": 65,
      "bbox": [
       1975,
       1810,
@@ -31106,8 +30785,8 @@
      }
     },
     {
-     "id": "p4-b20-p16",
-     "order": 85,
+     "id": "p4-b20-p9",
+     "order": 66,
      "bbox": [
       1900,
       1915,
@@ -31264,18 +30943,20 @@
    ],
    "text_left": 1930,
    "text_right": 2711,
+   "first_left": 2175,
+   "last_right": 2711,
    "paragraphs": [
     {
      "id": "p4-b21-p1",
-     "order": 86,
+     "order": 67,
      "bbox": [
-      2175,
+      1927,
       2072,
-      2468,
-      2161
+      2714,
+      2973
      ],
      "runin_title": false,
-     "text": "Lengiela",
+     "text": "Lengiela břízový balsam jesti bez odporu nejlepším četnými autoritami j. j. pf. Pyefluch v Londýně, pf. Raspi, dr. Jünger, dr. Raudnitz, odporučený a po 14 roků u sta osob co nejskvěleji se osvědčující prostředek ku zachování svěžesti pleti do stáří nejpokročilejšího. Toto vzácné kosmetikum osvěžuje plet pokaženou líčidlem, porušenou vášnivostmi nebo z jiných příčin ano i neneštovicemi znešvařenou, kůží zúplna vyhladí a dodá jí mladistvé barvitosti, což hlavně starší dámy a páni měli by uvážiti. Že vedle dr. Lengielova břízového balsamu nestává lepšího a spolehlivějšího prostředku k osvěžení a zachování pletě dosvědčují všichni, kdož jej byli použili.",
      "lines": [
       {
        "id": "r078-l211",
@@ -31403,26 +31084,7 @@
        ],
        "text": "Lengiela",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p2",
-     "order": 87,
-     "bbox": [
-      1988,
-      2179,
-      2655,
-      2282
-     ],
-     "runin_title": false,
-     "text": "břízový balsam",
-     "lines": [
+      },
       {
        "id": "r078-l221",
        "bbox": [
@@ -31561,26 +31223,7 @@
        ],
        "text": "břízový balsam",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p3",
-     "order": 88,
-     "bbox": [
-      2231,
-      2311,
-      2714,
-      2352
-     ],
-     "runin_title": false,
-     "text": "jesti bez odporu nejlepším",
-     "lines": [
+      },
       {
        "id": "r074-l231",
        "bbox": [
@@ -31687,26 +31330,7 @@
        ],
        "text": "jesti bez odporu nejlepším",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p4",
-     "order": 89,
-     "bbox": [
-      2231,
-      2345,
-      2711,
-      2384
-     ],
-     "runin_title": false,
-     "text": "četnými autoritami j. j. pf.",
-     "lines": [
+      },
       {
        "id": "r074-l235",
        "bbox": [
@@ -31845,26 +31469,7 @@
        ],
        "text": "četnými autoritami j. j. pf.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p5",
-     "order": 90,
-     "bbox": [
-      2231,
-      2379,
-      2711,
-      2417
-     ],
-     "runin_title": false,
-     "text": "Pyefluch v Londýně, pf. Raspi,",
-     "lines": [
+      },
       {
        "id": "r074-l239",
        "bbox": [
@@ -32003,26 +31608,7 @@
        ],
        "text": "Pyefluch v Londýně, pf. Raspi,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p6",
-     "order": 91,
-     "bbox": [
-      2231,
-      2412,
-      2712,
-      2488
-     ],
-     "runin_title": false,
-     "text": "dr. Jünger, dr. Raudnitz, odporučený a po 14 roků u",
-     "lines": [
+      },
       {
        "id": "r074-l241",
        "bbox": [
@@ -32300,26 +31886,7 @@
        ],
        "text": "poručený a po 14 roků u",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p7",
-     "order": 92,
-     "bbox": [
-      2228,
-      2480,
-      2712,
-      2557
-     ],
-     "runin_title": false,
-     "text": "sta osob co nejskvěleji se osvědčující prostředek ku zachování",
-     "lines": [
+      },
       {
        "id": "r074-l248",
        "bbox": [
@@ -32597,26 +32164,7 @@
        ],
        "text": "čující prostředek ku zachování",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b21-p8",
-     "order": 93,
-     "bbox": [
-      1927,
-      2548,
-      2711,
-      2973
-     ],
-     "runin_title": false,
-     "text": "svěžesti pleti do stáří nejpokročilejšího. Toto vzácné kosmetikum osvěžuje plet pokaženou líčidlem, porušenou vášnivostmi nebo z jiných příčin ano i neneštovicemi znešvařenou, kůží zúplna vyhladí a dodá jí mladistvé barvitosti, což hlavně starší dámy a páni měli by uvážiti. Že vedle dr. Lengielova břízového balsamu nestává lepšího a spolehlivějšího prostředku k osvěžení a zachování pletě dosvědčují všichni, kdož jej byli použili.",
-     "lines": [
+      },
       {
        "id": "r074-l256",
        "bbox": [
@@ -34305,8 +33853,8 @@
      }
     },
     {
-     "id": "p4-b21-p9",
-     "order": 94,
+     "id": "p4-b21-p2",
+     "order": 68,
      "bbox": [
       1927,
       2963,
@@ -34931,8 +34479,8 @@
      }
     },
     {
-     "id": "p4-b21-p10",
-     "order": 95,
+     "id": "p4-b21-p3",
+     "order": 69,
      "bbox": [
       2620,
       3133,
@@ -35025,10 +34573,12 @@
    ],
    "text_left": 2761,
    "text_right": 3628,
+   "first_left": 2761,
+   "last_right": 3628,
    "paragraphs": [
     {
      "id": "p4-b22-p1",
-     "order": 96,
+     "order": 70,
      "bbox": [
       2779,
       584,
@@ -35197,10 +34747,12 @@
    ],
    "text_left": 2774,
    "text_right": 3634,
+   "first_left": 2774,
+   "last_right": 3633,
    "paragraphs": [
     {
      "id": "p4-b23-p1",
-     "order": 97,
+     "order": 71,
      "bbox": [
       2776,
       766,
@@ -35552,7 +35104,7 @@
     },
     {
      "id": "p4-b23-p2",
-     "order": 98,
+     "order": 72,
      "bbox": [
       2774,
       911,
@@ -35996,7 +35548,7 @@
     },
     {
      "id": "p4-b23-p3",
-     "order": 99,
+     "order": 73,
      "bbox": [
       3506,
       1000,
@@ -36082,7 +35634,7 @@
     },
     {
      "id": "p4-b23-p4",
-     "order": 100,
+     "order": 74,
      "bbox": [
       2859,
       1049,
@@ -36208,7 +35760,7 @@
     },
     {
      "id": "p4-b23-p5",
-     "order": 101,
+     "order": 75,
      "bbox": [
       3153,
       1124,
@@ -36345,10 +35897,12 @@
    ],
    "text_left": 2771,
    "text_right": 3626,
+   "first_left": 2773,
+   "last_right": 3547,
    "paragraphs": [
     {
      "id": "p4-b24-p1",
-     "order": 102,
+     "order": 76,
      "bbox": [
       2817,
       1214,
@@ -36498,7 +36052,7 @@
     },
     {
      "id": "p4-b24-p2",
-     "order": 103,
+     "order": 77,
      "bbox": [
       2872,
       1295,
@@ -36652,7 +36206,7 @@
     },
     {
      "id": "p4-b24-p3",
-     "order": 104,
+     "order": 78,
      "bbox": [
       2772,
       1395,
@@ -37370,7 +36924,7 @@
     },
     {
      "id": "p4-b24-p4",
-     "order": 105,
+     "order": 79,
      "bbox": [
       2769,
       1567,
@@ -38231,7 +37785,7 @@
     },
     {
      "id": "p4-b24-p5",
-     "order": 106,
+     "order": 80,
      "bbox": [
       2766,
       1772,
@@ -38806,7 +38360,7 @@
     },
     {
      "id": "p4-b24-p6",
-     "order": 107,
+     "order": 81,
      "bbox": [
       2819,
       1911,
@@ -38960,15 +38514,15 @@
     },
     {
      "id": "p4-b24-p7",
-     "order": 108,
+     "order": 82,
      "bbox": [
       2769,
       1958,
       3623,
-      2098
+      2100
      ],
      "runin_title": false,
-     "text": "Továrna na lučebn. výrobky v Trmici 4939",
+     "text": "Továrna na lučebn. výrobky v Trmici 4939 na ústecko-teplické dráze.",
      "lines": [
       {
        "id": "r095-l203",
@@ -39163,26 +38717,7 @@
        ],
        "text": "4939",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p8",
-     "order": 109,
-     "bbox": [
-      2982,
-      2054,
-      3407,
-      2100
-     ],
-     "runin_title": false,
-     "text": "na ústecko-teplické dráze.",
-     "lines": [
+      },
       {
        "id": "r095-l207",
        "bbox": [
@@ -39330,8 +38865,8 @@
      }
     },
     {
-     "id": "p4-b24-p9",
-     "order": 110,
+     "id": "p4-b24-p8",
+     "order": 83,
      "bbox": [
       2771,
       2086,
@@ -39488,16 +39023,16 @@
      }
     },
     {
-     "id": "p4-b24-p10",
-     "order": 111,
+     "id": "p4-b24-p9",
+     "order": 84,
      "bbox": [
-      2978,
+      2845,
       2179,
-      3421,
-      2266
+      3547,
+      2461
      ],
      "runin_title": false,
-     "text": "O Americe,",
+     "text": "O Americe, též o Australii a Africe obdrží každý bezplatně zprávu ústně nebe písemně u známé firmy: Theodor Reiner v Hamburku. Užitečná kniha příručni: „Anglicky bez učitele“, popisy a mapy zašlou se na požádání za náhradu 50 trojn. — 30 kr. v listovních známkách. — Jednatelé pro přijímání pasažerů přijmou se za pevný plat nebo na provisi.",
      "lines": [
       {
        "id": "r095-l220",
@@ -39605,26 +39140,7 @@
        ],
        "text": "O Americe,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p11",
-     "order": 112,
-     "bbox": [
-      2845,
-      2272,
-      3545,
-      2308
-     ],
-     "runin_title": false,
-     "text": "též o Australii a Africe obdrží každý bezplatně zprávu",
-     "lines": [
+      },
       {
        "id": "r102-l226",
        "bbox": [
@@ -39743,26 +39259,7 @@
        ],
        "text": "též o Australii a Africe obdrží každý bezplatně zprávu",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p12",
-     "order": 113,
-     "bbox": [
-      2845,
-      2300,
-      3544,
-      2333
-     ],
-     "runin_title": false,
-     "text": "ústně nebe písemně u známé firmy: Theodor Reiner v",
-     "lines": [
+      },
       {
        "id": "r102-l228",
        "bbox": [
@@ -39901,26 +39398,7 @@
        ],
        "text": "ústně nebe písemně u známé firmy: Theodor Reiner v",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p13",
-     "order": 114,
-     "bbox": [
-      2845,
-      2325,
-      3544,
-      2360
-     ],
-     "runin_title": false,
-     "text": "Hamburku. Užitečná kniha příručni: „Anglicky bez",
-     "lines": [
+      },
       {
        "id": "r102-l232",
        "bbox": [
@@ -40063,26 +39541,7 @@
        ],
        "text": "Hamburku. Užitečná kniha příručni: „Anglicky bez",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p14",
-     "order": 115,
-     "bbox": [
-      2845,
-      2350,
-      3546,
-      2383
-     ],
-     "runin_title": false,
-     "text": "učitele“, popisy a mapy zašlou se na požádání za náhradu",
-     "lines": [
+      },
       {
        "id": "r102-l234",
        "bbox": [
@@ -40221,26 +39680,7 @@
        ],
        "text": "učitele“, popisy a mapy zašlou se na požádání za náhradu",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p15",
-     "order": 116,
-     "bbox": [
-      2846,
-      2375,
-      3544,
-      2411
-     ],
-     "runin_title": false,
-     "text": "50 trojn. — 30 kr. v listovních známkách. — Jednatelé",
-     "lines": [
+      },
       {
        "id": "r102-l237",
        "bbox": [
@@ -40379,26 +39819,7 @@
        ],
        "text": "50 trojn. — 30 kr. v listovních známkách. — Jednatelé",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p16",
-     "order": 117,
-     "bbox": [
-      2846,
-      2404,
-      3547,
-      2436
-     ],
-     "runin_title": false,
-     "text": "pro přijímání pasažerů přijmou se za pevný plat nebo na",
-     "lines": [
+      },
       {
        "id": "r102-l240",
        "bbox": [
@@ -40537,26 +39958,7 @@
        ],
        "text": "pro přijímání pasažerů přijmou se za pevný plat nebo na",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b24-p17",
-     "order": 118,
-     "bbox": [
-      2846,
-      2430,
-      2951,
-      2461
-     ],
-     "runin_title": false,
-     "text": "provisi.",
-     "lines": [
+      },
       {
        "id": "r102-l242",
        "bbox": [
@@ -40632,8 +40034,8 @@
      }
     },
     {
-     "id": "p4-b24-p18",
-     "order": 119,
+     "id": "p4-b24-p10",
+     "order": 85,
      "bbox": [
       3478,
       2430,
@@ -40694,8 +40096,8 @@
      }
     },
     {
-     "id": "p4-b24-p19",
-     "order": 120,
+     "id": "p4-b24-p11",
+     "order": 86,
      "bbox": [
       2847,
       2463,
@@ -40852,10 +40254,12 @@
    ],
    "text_left": 2761,
    "text_right": 3628,
+   "first_left": 2761,
+   "last_right": 3628,
    "paragraphs": [
     {
      "id": "p4-b25-p1",
-     "order": 121,
+     "order": 87,
      "bbox": [
       2777,
       2736,
@@ -40980,10 +40384,12 @@
    ],
    "text_left": 2761,
    "text_right": 3628,
+   "first_left": 2761,
+   "last_right": 3628,
    "paragraphs": [
     {
      "id": "p4-b26-p1",
-     "order": 122,
+     "order": 88,
      "bbox": [
       3019,
       2840,
@@ -41160,18 +40566,20 @@
    ],
    "text_left": 2761,
    "text_right": 3625,
+   "first_left": 2761,
+   "last_right": 3621,
    "paragraphs": [
     {
      "id": "p4-b27-p1",
-     "order": 123,
+     "order": 89,
      "bbox": [
       2761,
       2985,
-      3625,
-      3119
+      3627,
+      3622
      ],
      "runin_title": false,
-     "text": "kteréž dle posledního prozkoumání c. k. říšského ústavu geologického při 7304 kaloriích",
+     "text": "kteréž dle posledního prozkoumání c. k. říšského ústavu geologického při 7304 kaloriích nejvýhřevnějším tuzemským černým uhlím jest a co do výhřevnosti skorem dvojnásobnému množství uhlí hnědého se vyrovná, prodává se v našich režijních skladech a sice: v pražském státním nádraží a pak v nádražích buštěhradské dráhy v Brusce, Bubnech i na Smíchově za nejlevnější ceny režijní.",
      "lines": [
       {
        "id": "r090-l293",
@@ -41521,26 +40929,7 @@
        ],
        "text": "kaloriích",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b27-p2",
-     "order": 124,
-     "bbox": [
-      2761,
-      3146,
-      3627,
-      3213
-     ],
-     "runin_title": false,
-     "text": "nejvýhřevnějším tuzemským černým",
-     "lines": [
+      },
       {
        "id": "r089-l313",
        "bbox": [
@@ -41679,26 +41068,7 @@
        ],
        "text": "nejvýhřevnějším tuzemským černým",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b27-p3",
-     "order": 125,
-     "bbox": [
-      3074,
-      3231,
-      3332,
-      3288
-     ],
-     "runin_title": false,
-     "text": "uhlím jest",
-     "lines": [
+      },
       {
        "id": "r089-l318",
        "bbox": [
@@ -41825,26 +41195,7 @@
        ],
        "text": "uhlím jest",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b27-p4",
-     "order": 126,
-     "bbox": [
-      2761,
-      3311,
-      3626,
-      3442
-     ],
-     "runin_title": false,
-     "text": "a co do výhřevnosti skorem dvojnásobnému množství uhlí hnědého se vyrovná, prodává se v našich režijních skladech a sice:",
-     "lines": [
+      },
       {
        "id": "r089-l323",
        "bbox": [
@@ -42261,26 +41612,7 @@
        ],
        "text": "se v našich režijních skladech a sice:",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b27-p5",
-     "order": 127,
-     "bbox": [
-      2761,
-      3443,
-      3626,
-      3622
-     ],
-     "runin_title": false,
-     "text": "v pražském státním nádraží a pak v nádražích buštěhradské dráhy v Brusce, Bubnech i na Smíchově za nejlevnější ceny režijní.",
-     "lines": [
+      },
       {
        "id": "r089-l333",
        "bbox": [
@@ -42833,8 +42165,8 @@
      }
     },
     {
-     "id": "p4-b27-p6",
-     "order": 128,
+     "id": "p4-b27-p2",
+     "order": 90,
      "bbox": [
       2761,
       3623,
@@ -43412,8 +42744,8 @@
      }
     },
     {
-     "id": "p4-b27-p7",
-     "order": 129,
+     "id": "p4-b27-p3",
+     "order": 91,
      "bbox": [
       2761,
       3795,
@@ -43637,8 +42969,8 @@
      }
     },
     {
-     "id": "p4-b27-p8",
-     "order": 130,
+     "id": "p4-b27-p4",
+     "order": 92,
      "bbox": [
       2761,
       3838,
@@ -43926,16 +43258,16 @@
      }
     },
     {
-     "id": "p4-b27-p9",
-     "order": 131,
+     "id": "p4-b27-p5",
+     "order": 93,
      "bbox": [
-      2918,
+      2761,
       3958,
-      3471,
-      4012
+      3621,
+      4099
      ],
      "runin_title": false,
-     "text": "Ústřední kancelář",
+     "text": "Ústřední kancelář spolku prodávacího uhlí z buštěhradskokladenských dolů, Praha, Florenc číslo 15.",
      "lines": [
       {
        "id": "r091-l369",
@@ -44071,26 +43403,7 @@
        ],
        "text": "Ústřední kancelář",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b27-p10",
-     "order": 132,
-     "bbox": [
-      2761,
-      4005,
-      3621,
-      4099
-     ],
-     "runin_title": false,
-     "text": "spolku prodávacího uhlí z buštěhradskokladenských dolů, Praha, Florenc číslo 15.",
-     "lines": [
+      },
       {
        "id": "r091-l372",
        "bbox": [
@@ -44381,18 +43694,20 @@
    ],
    "text_left": 1900,
    "text_right": 2764,
+   "first_left": 1900,
+   "last_right": 2764,
    "paragraphs": [
     {
      "id": "p4-b28-p1",
-     "order": 133,
+     "order": 94,
      "bbox": [
       1768,
       4281,
       2494,
-      4331
+      4371
      ],
      "runin_title": false,
-     "text": "Josef Mejsnar,",
+     "text": "Josef Mejsnar, kaplan.",
      "lines": [
       {
        "id": "r069-l392",
@@ -44500,26 +43815,7 @@
        ],
        "text": "Josef Mejsnar,",
        "conf": 0.986
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b28-p2",
-     "order": 134,
-     "bbox": [
-      2049,
-      4329,
-      2198,
-      4371
-     ],
-     "runin_title": false,
-     "text": "kaplan.",
-     "lines": [
+      },
       {
        "id": "r069-l396",
        "bbox": [
@@ -44627,10 +43923,12 @@
    ],
    "text_left": 1900,
    "text_right": 2764,
+   "first_left": 1900,
+   "last_right": 2764,
    "paragraphs": [
     {
      "id": "p4-b29-p1",
-     "order": 135,
+     "order": 95,
      "bbox": [
       2489,
       4464,
@@ -44727,18 +44025,20 @@
    ],
    "text_left": 2821,
    "text_right": 3574,
+   "first_left": 3345,
+   "last_right": 3572,
    "paragraphs": [
     {
      "id": "p4-b30-p1",
-     "order": 136,
+     "order": 96,
      "bbox": [
-      3379,
+      3335,
       4163,
-      3524,
-      4210
+      3573,
+      4488
      ],
      "runin_title": false,
-     "text": "Železný",
+     "text": "Železný zahradní nábytek. Stany zahradní, čtyr, šestia osmihranné od zl. 20 do zl. 120.",
      "lines": [
       {
        "id": "r100-l382",
@@ -44818,26 +44118,7 @@
        ],
        "text": "Železný",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p2",
-     "order": 137,
-     "bbox": [
-      3357,
-      4204,
-      3549,
-      4259
-     ],
-     "runin_title": false,
-     "text": "zahradní",
-     "lines": [
+      },
       {
        "id": "r100-l386",
        "bbox": [
@@ -44940,26 +44221,7 @@
        ],
        "text": "zahradní",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p3",
-     "order": 138,
-     "bbox": [
-      3383,
-      4260,
-      3530,
-      4314
-     ],
-     "runin_title": false,
-     "text": "nábytek.",
-     "lines": [
+      },
       {
        "id": "r100-l391",
        "bbox": [
@@ -45038,26 +44300,7 @@
        ],
        "text": "nábytek.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p4",
-     "order": 139,
-     "bbox": [
-      3335,
-      4314,
-      3573,
-      4420
-     ],
-     "runin_title": false,
-     "text": "Stany zahradní, čtyr, šestia osmihranné",
-     "lines": [
+      },
       {
        "id": "r100-l395",
        "bbox": [
@@ -45418,26 +44661,7 @@
        ],
        "text": "a osmihranné",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p5",
-     "order": 140,
-     "bbox": [
-      3345,
-      4417,
-      3573,
-      4456
-     ],
-     "runin_title": false,
-     "text": "od zl. 20 do zl.",
-     "lines": [
+      },
       {
        "id": "r100-l405",
        "bbox": [
@@ -45552,26 +44776,7 @@
        ],
        "text": "od zl. 20 do zl.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p6",
-     "order": 141,
-     "bbox": [
-      3347,
-      4451,
-      3426,
-      4488
-     ],
-     "runin_title": false,
-     "text": "120.",
-     "lines": [
+      },
       {
        "id": "r100-l408",
        "bbox": [
@@ -45623,16 +44828,16 @@
      }
     },
     {
-     "id": "p4-b30-p7",
-     "order": 142,
+     "id": "p4-b30-p2",
+     "order": 97,
      "bbox": [
       3335,
       4485,
-      3574,
-      4524
+      3575,
+      4693
      ],
      "runin_title": false,
-     "text": "Tytéž s cvilink.",
+     "text": "Tytéž s cvilink. střechou a s oponami červeně lemovanými od 50 do 150 zl.",
      "lines": [
       {
        "id": "r100-l412",
@@ -45760,26 +44965,7 @@
        ],
        "text": "Tytéž s cvilink.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p8",
-     "order": 143,
-     "bbox": [
-      3345,
-      4518,
-      3574,
-      4556
-     ],
-     "runin_title": false,
-     "text": "střechou a s",
-     "lines": [
+      },
       {
        "id": "r100-l414",
        "bbox": [
@@ -45894,26 +45080,7 @@
        ],
        "text": "střechou a s",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p9",
-     "order": 144,
-     "bbox": [
-      3350,
-      4551,
-      3575,
-      4661
-     ],
-     "runin_title": false,
-     "text": "oponami červeně lemovanými od 50 do",
-     "lines": [
+      },
       {
        "id": "r100-l416",
        "bbox": [
@@ -46266,26 +45433,7 @@
        ],
        "text": "nými od 50 do",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p10",
-     "order": 145,
-     "bbox": [
-      3352,
-      4657,
-      3474,
-      4693
-     ],
-     "runin_title": false,
-     "text": "150 zl.",
-     "lines": [
+      },
       {
        "id": "r100-l424",
        "bbox": [
@@ -46361,8 +45509,8 @@
      }
     },
     {
-     "id": "p4-b30-p11",
-     "order": 146,
+     "id": "p4-b30-p3",
+     "order": 98,
      "bbox": [
       2822,
       4699,
@@ -46523,8 +45671,8 @@
      }
     },
     {
-     "id": "p4-b30-p12",
-     "order": 147,
+     "id": "p4-b30-p4",
+     "order": 99,
      "bbox": [
       2821,
       4734,
@@ -46911,8 +46059,8 @@
      }
     },
     {
-     "id": "p4-b30-p13",
-     "order": 148,
+     "id": "p4-b30-p5",
+     "order": 100,
      "bbox": [
       2819,
       4838,
@@ -47069,8 +46217,8 @@
      }
     },
     {
-     "id": "p4-b30-p14",
-     "order": 149,
+     "id": "p4-b30-p6",
+     "order": 101,
      "bbox": [
       2819,
       4871,
@@ -47227,8 +46375,8 @@
      }
     },
     {
-     "id": "p4-b30-p15",
-     "order": 150,
+     "id": "p4-b30-p7",
+     "order": 102,
      "bbox": [
       2822,
       4904,
@@ -47385,8 +46533,8 @@
      }
     },
     {
-     "id": "p4-b30-p16",
-     "order": 151,
+     "id": "p4-b30-p8",
+     "order": 103,
      "bbox": [
       2819,
       4939,
@@ -47543,16 +46691,16 @@
      }
     },
     {
-     "id": "p4-b30-p17",
-     "order": 152,
+     "id": "p4-b30-p9",
+     "order": 104,
      "bbox": [
       2814,
       4973,
       3577,
-      5049
+      5121
      ],
      "runin_title": false,
-     "text": "Stoly restaurační s deskami mramorovými, železnými nebo dřevěnými od 7 do 26 zl.",
+     "text": "Stoly restaurační s deskami mramorovými, železnými nebo dřevěnými od 7 do 26 zl. odporučuje u výběru největším tov. na železný nábytek",
      "lines": [
       {
        "id": "r100-l448",
@@ -47831,26 +46979,7 @@
        ],
        "text": "železnými nebo dřevěnými od 7 do 26 zl.",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p18",
-     "order": 153,
-     "bbox": [
-      2817,
-      5039,
-      3572,
-      5085
-     ],
-     "runin_title": false,
-     "text": "odporučuje u výběru největším tov. na železný",
-     "lines": [
+      },
       {
        "id": "r100-l455",
        "bbox": [
@@ -47993,26 +47122,7 @@
        ],
        "text": "odporučuje u výběru největším tov. na železný",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p19",
-     "order": 154,
-     "bbox": [
-      3127,
-      5079,
-      3269,
-      5121
-     ],
-     "runin_title": false,
-     "text": "nábytek",
-     "lines": [
+      },
       {
        "id": "r100-l458",
        "bbox": [
@@ -48100,16 +47210,16 @@
      }
     },
     {
-     "id": "p4-b30-p20",
-     "order": 155,
+     "id": "p4-b30-p10",
+     "order": 105,
      "bbox": [
       2822,
       5113,
       3572,
-      5177
+      5211
      ],
      "runin_title": false,
-     "text": "HYNKA GOTTWALDA,",
+     "text": "HYNKA GOTTWALDA, „u Špinků“.",
      "lines": [
       {
        "id": "r100-l462",
@@ -48249,26 +47359,7 @@
        ],
        "text": "HYNKA GOTTWALDA,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b30-p21",
-     "order": 156,
-     "bbox": [
-      3337,
-      5170,
-      3542,
-      5211
-     ],
-     "runin_title": false,
-     "text": "„u Špinků“.",
-     "lines": [
+      },
       {
        "id": "r100-l465",
        "bbox": [
@@ -48380,8 +47471,8 @@
      }
     },
     {
-     "id": "p4-b30-p22",
-     "order": 157,
+     "id": "p4-b30-p11",
+     "order": 106,
      "bbox": [
       3138,
       5172,
@@ -48466,8 +47557,8 @@
      }
     },
     {
-     "id": "p4-b30-p23",
-     "order": 158,
+     "id": "p4-b30-p12",
+     "order": 107,
      "bbox": [
       2851,
       5171,
@@ -48564,8 +47655,8 @@
      }
     },
     {
-     "id": "p4-b30-p24",
-     "order": 159,
+     "id": "p4-b30-p13",
+     "order": 108,
      "bbox": [
       3489,
       5217,
@@ -48638,8 +47729,8 @@
      }
     },
     {
-     "id": "p4-b30-p25",
-     "order": 160,
+     "id": "p4-b30-p14",
+     "order": 109,
      "bbox": [
       2968,
       5222,
@@ -48800,10 +47891,12 @@
    ],
    "text_left": 2761,
    "text_right": 3628,
+   "first_left": 2761,
+   "last_right": 3628,
    "paragraphs": [
     {
      "id": "p4-b31-p1",
-     "order": 161,
+     "order": 110,
      "bbox": [
       2845,
       5329,
@@ -48948,10 +48041,12 @@
    ],
    "text_left": 2764,
    "text_right": 3623,
+   "first_left": 2765,
+   "last_right": 3623,
    "paragraphs": [
     {
      "id": "p4-b32-p1",
-     "order": 162,
+     "order": 111,
      "bbox": [
       2764,
       5578,
@@ -50626,7 +49721,7 @@
     },
     {
      "id": "p4-b32-p2",
-     "order": 163,
+     "order": 112,
      "bbox": [
       2764,
       6088,
@@ -51058,7 +50153,7 @@
     },
     {
      "id": "p4-b32-p3",
-     "order": 164,
+     "order": 113,
      "bbox": [
       2768,
       6242,
@@ -51204,15 +50299,15 @@
     },
     {
      "id": "p4-b32-p4",
-     "order": 165,
+     "order": 114,
      "bbox": [
-      3522,
+      2847,
       6300,
       3625,
-      6350
+      6353
      ],
      "runin_title": false,
-     "text": "9508",
+     "text": "9508 v Praze, dne 4. července 1886.",
      "lines": [
       {
        "id": "r094-l544",
@@ -51268,26 +50363,7 @@
        ],
        "text": "9508",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b32-p5",
-     "order": 166,
-     "bbox": [
-      2847,
-      6300,
-      3426,
-      6353
-     ],
-     "runin_title": false,
-     "text": "v Praze, dne 4. července 1886.",
-     "lines": [
+      },
       {
        "id": "r094-l546",
        "bbox": [
@@ -51453,10 +50529,12 @@
    ],
    "text_left": 998,
    "text_right": 3628,
+   "first_left": 998,
+   "last_right": 3628,
    "paragraphs": [
     {
      "id": "p4-b33-p1",
-     "order": 167,
+     "order": 115,
      "bbox": [
       998,
       6375,
@@ -51633,18 +50711,20 @@
    ],
    "text_left": 3670,
    "text_right": 4486,
+   "first_left": 3726,
+   "last_right": 4484,
    "paragraphs": [
     {
      "id": "p4-b34-p1",
-     "order": 168,
+     "order": 116,
      "bbox": [
-      3739,
+      3668,
       361,
-      4004,
-      408
+      4490,
+      693
      ],
      "runin_title": false,
-     "text": "V řadě tažené",
+     "text": "V řadě tažené na které při tahu dne 1. srpna t. r. sasko-meiningenské bez výminky výhra přilos padnouti musí, hlavní výhra 13700 mark ve zlatě nabízí kus, pokud malá zásoba stačí, po 38 zl.",
      "lines": [
       {
        "id": "r126-l007",
@@ -51760,26 +50840,7 @@
        ],
        "text": "V řadě tažené",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p2",
-     "order": 169,
-     "bbox": [
-      4118,
-      367,
-      4446,
-      413
-     ],
-     "runin_title": false,
-     "text": "na které při tahu",
-     "lines": [
+      },
       {
        "id": "r135-l008",
        "bbox": [
@@ -51918,26 +50979,7 @@
        ],
        "text": "na které při tahu",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p3",
-     "order": 170,
-     "bbox": [
-      3668,
-      417,
-      4486,
-      517
-     ],
-     "runin_title": false,
-     "text": "dne 1. srpna t. r. sasko-meiningenské",
-     "lines": [
+      },
       {
        "id": "r135-l015",
        "bbox": [
@@ -52211,26 +51253,7 @@
        ],
        "text": "sasko-meiningenské",
        "conf": 0.994
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p4",
-     "order": 171,
-     "bbox": [
-      3726,
-      488,
-      4490,
-      578
-     ],
-     "runin_title": false,
-     "text": "bez výminky výhra přilos",
-     "lines": [
+      },
       {
        "id": "r135-l020",
        "bbox": [
@@ -52452,26 +51475,7 @@
        ],
        "text": "los",
        "conf": 0.67
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p5",
-     "order": 172,
-     "bbox": [
-      4143,
-      533,
-      4418,
-      579
-     ],
-     "runin_title": false,
-     "text": "padnouti musí,",
-     "lines": [
+      },
       {
        "id": "r135-l029",
        "bbox": [
@@ -52610,26 +51614,7 @@
        ],
        "text": "padnouti musí,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p6",
-     "order": 173,
-     "bbox": [
-      3670,
-      579,
-      4484,
-      654
-     ],
-     "runin_title": false,
-     "text": "hlavní výhra 13700 mark ve zlatě",
-     "lines": [
+      },
       {
        "id": "r116-l037",
        "bbox": [
@@ -52768,26 +51753,7 @@
        ],
        "text": "hlavní výhra 13700 mark ve zlatě",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p7",
-     "order": 174,
-     "bbox": [
-      3724,
-      647,
-      4426,
-      693
-     ],
-     "runin_title": false,
-     "text": "nabízí kus, pokud malá zásoba stačí, po 38 zl.",
-     "lines": [
+      },
       {
        "id": "r116-l042",
        "bbox": [
@@ -52935,16 +51901,16 @@
      }
     },
     {
-     "id": "p4-b34-p8",
-     "order": 175,
+     "id": "p4-b34-p2",
+     "order": 117,
      "bbox": [
       3661,
       698,
       4479,
-      743
+      784
      ],
      "runin_title": false,
-     "text": "Příkopy Bankovní",
+     "text": "Příkopy Bankovní závod J. G. Selig, Praha, č. 1. n.",
      "lines": [
       {
        "id": "r116-l047",
@@ -53139,26 +52105,7 @@
        ],
        "text": "Bankovní",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p9",
-     "order": 176,
-     "bbox": [
-      3687,
-      704,
-      4468,
-      784
-     ],
-     "runin_title": false,
-     "text": "závod J. G. Selig, Praha, č. 1. n.",
-     "lines": [
+      },
       {
        "id": "r116-l054",
        "bbox": [
@@ -53306,16 +52253,16 @@
      }
     },
     {
-     "id": "p4-b34-p10",
-     "order": 177,
+     "id": "p4-b34-p3",
+     "order": 118,
      "bbox": [
-      4383,
+      3954,
       778,
       4492,
-      822
+      825
      ],
      "runin_title": false,
-     "text": "10081",
+     "text": "10081 blíž Můstku.",
      "lines": [
       {
        "id": "r116-l058",
@@ -53383,26 +52330,7 @@
        ],
        "text": "10081",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b34-p11",
-     "order": 178,
-     "bbox": [
-      3954,
-      778,
-      4204,
-      825
-     ],
-     "runin_title": false,
-     "text": "blíž Můstku.",
-     "lines": [
+      },
       {
        "id": "r116-l059",
        "bbox": [
@@ -53558,10 +52486,12 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b35-p1",
-     "order": 179,
+     "order": 119,
      "bbox": [
       3724,
       879,
@@ -53738,10 +52668,12 @@
    ],
    "text_left": 3640,
    "text_right": 4504,
+   "first_left": 3640,
+   "last_right": 4504,
    "paragraphs": [
     {
      "id": "p4-b36-p1",
-     "order": 180,
+     "order": 120,
      "bbox": [
       3640,
       1134,
@@ -54459,7 +53391,7 @@
     },
     {
      "id": "p4-b36-p2",
-     "order": 181,
+     "order": 121,
      "bbox": [
       3721,
       1365,
@@ -54585,7 +53517,7 @@
     },
     {
      "id": "p4-b36-p3",
-     "order": 182,
+     "order": 122,
      "bbox": [
       3997,
       1440,
@@ -54719,15 +53651,15 @@
     },
     {
      "id": "p4-b36-p4",
-     "order": 183,
+     "order": 123,
      "bbox": [
       3643,
       1479,
-      3772,
-      1534
+      4317,
+      1536
      ],
      "runin_title": false,
-     "text": "10135",
+     "text": "10135 starosta.",
      "lines": [
       {
        "id": "r113-l140",
@@ -54795,26 +53727,7 @@
        ],
        "text": "10135",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b36-p5",
-     "order": 184,
-     "bbox": [
-      4146,
-      1492,
-      4317,
-      1536
-     ],
-     "runin_title": false,
-     "text": "starosta.",
-     "lines": [
+      },
       {
        "id": "r132-l141",
        "bbox": [
@@ -54934,10 +53847,12 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b37-p1",
-     "order": 185,
+     "order": 124,
      "bbox": [
       3827,
       1681,
@@ -55114,10 +54029,12 @@
    ],
    "text_left": 3709,
    "text_right": 4428,
+   "first_left": 3709,
+   "last_right": 4428,
    "paragraphs": [
     {
      "id": "p4-b38-p1",
-     "order": 186,
+     "order": 125,
      "bbox": [
       3709,
       1890,
@@ -55951,14 +54868,14 @@
       }
      ],
      "flow": {
-      "id": "L277",
+      "id": "L274",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p4-b38-p2",
-     "order": 187,
+     "order": 126,
      "bbox": [
       3709,
       2145,
@@ -56665,14 +55582,14 @@
       }
      ],
      "flow": {
-      "id": "L278",
+      "id": "L275",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p4-b38-p3",
-     "order": 188,
+     "order": 127,
      "bbox": [
       3791,
       2366,
@@ -56823,14 +55740,14 @@
       }
      ],
      "flow": {
-      "id": "L279",
+      "id": "L276",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p4-b38-p4",
-     "order": 189,
+     "order": 128,
      "bbox": [
       3709,
       2436,
@@ -57406,14 +56323,14 @@
       }
      ],
      "flow": {
-      "id": "L280",
+      "id": "L277",
       "prev": null,
       "next": null
      }
     },
     {
      "id": "p4-b38-p5",
-     "order": 190,
+     "order": 129,
      "bbox": [
       4262,
       2607,
@@ -57492,7 +56409,7 @@
       }
      ],
      "flow": {
-      "id": "L281",
+      "id": "L278",
       "prev": null,
       "next": null
      }
@@ -57518,10 +56435,12 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b39-p1",
-     "order": 191,
+     "order": 130,
      "bbox": [
       3735,
       2727,
@@ -57686,10 +56605,12 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b40-p1",
-     "order": 192,
+     "order": 131,
      "bbox": [
       3635,
       2975,
@@ -57933,18 +56854,20 @@
    ],
    "text_left": 3633,
    "text_right": 4497,
+   "first_left": 3634,
+   "last_right": 4493,
    "paragraphs": [
     {
      "id": "p4-b41-p1",
-     "order": 193,
+     "order": 132,
      "bbox": [
-      3817,
+      3634,
       3071,
-      4335,
-      3172
+      4499,
+      3278
      ],
      "runin_title": false,
-     "text": "okr. tajemníka",
+     "text": "okr. tajemníka s ročním služným 900 zl. r. č. a povinností složiti kauci rovnou ročnímu služnému.",
      "lines": [
       {
        "id": "r128-l309",
@@ -58084,26 +57007,7 @@
        ],
        "text": "okr. tajemníka",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b41-p2",
-     "order": 194,
-     "bbox": [
-      3634,
-      3191,
-      4499,
-      3278
-     ],
-     "runin_title": false,
-     "text": "s ročním služným 900 zl. r. č. a povinností složiti kauci rovnou ročnímu služnému.",
-     "lines": [
+      },
       {
        "id": "r109-l315",
        "bbox": [
@@ -58366,8 +57270,8 @@
      }
     },
     {
-     "id": "p4-b41-p3",
-     "order": 195,
+     "id": "p4-b41-p2",
+     "order": 133,
      "bbox": [
       3633,
       3274,
@@ -59366,8 +58270,8 @@
      }
     },
     {
-     "id": "p4-b41-p4",
-     "order": 196,
+     "id": "p4-b41-p3",
+     "order": 134,
      "bbox": [
       3633,
       3573,
@@ -59655,8 +58559,8 @@
      }
     },
     {
-     "id": "p4-b41-p5",
-     "order": 197,
+     "id": "p4-b41-p4",
+     "order": 135,
      "bbox": [
       3633,
       3656,
@@ -59844,16 +58748,16 @@
      }
     },
     {
-     "id": "p4-b41-p6",
-     "order": 198,
+     "id": "p4-b41-p5",
+     "order": 136,
      "bbox": [
       3666,
       3733,
       4464,
-      3829
+      3877
      ],
      "runin_title": false,
-     "text": "Z okresního výboru ve Zbraslavi,",
+     "text": "Z okresního výboru ve Zbraslavi, 17. července 1886.",
      "lines": [
       {
        "id": "r118-l356",
@@ -59985,26 +58889,7 @@
        ],
        "text": "Z okresního výboru ve Zbraslavi,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b41-p7",
-     "order": 199,
-     "bbox": [
-      3714,
-      3826,
-      4080,
-      3877
-     ],
-     "runin_title": false,
-     "text": "17. července 1886.",
-     "lines": [
+      },
       {
        "id": "r123-l361",
        "bbox": [
@@ -60148,18 +59033,20 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b42-p1",
-     "order": 200,
+     "order": 137,
      "bbox": [
       4007,
       3888,
       4441,
-      3943
+      3989
      ],
      "runin_title": false,
-     "text": "MUDr. Waltr,",
+     "text": "MUDr. Waltr, okr. starosta.",
      "lines": [
       {
        "id": "r133-l366",
@@ -60299,26 +59186,7 @@
        ],
        "text": "MUDr. Waltr,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b42-p2",
-     "order": 201,
-     "bbox": [
-      4082,
-      3945,
-      4350,
-      3989
-     ],
-     "runin_title": false,
-     "text": "okr. starosta.",
-     "lines": [
+      },
       {
        "id": "r133-l368",
        "bbox": [
@@ -60482,10 +59350,12 @@
    ],
    "text_left": 3661,
    "text_right": 4464,
+   "first_left": 3661,
+   "last_right": 4464,
    "paragraphs": [
     {
      "id": "p4-b43-p1",
-     "order": 202,
+     "order": 138,
      "bbox": [
       3668,
       4068,
@@ -60619,7 +59489,7 @@
     },
     {
      "id": "p4-b43-p2",
-     "order": 203,
+     "order": 139,
      "bbox": [
       3660,
       4201,
@@ -61325,7 +60195,7 @@
     },
     {
      "id": "p4-b43-p3",
-     "order": 204,
+     "order": 140,
      "bbox": [
       3661,
       4373,
@@ -61622,7 +60492,7 @@
     },
     {
      "id": "p4-b43-p4",
-     "order": 205,
+     "order": 141,
      "bbox": [
       4359,
       4437,
@@ -61715,10 +60585,12 @@
    ],
    "text_left": 3633,
    "text_right": 4499,
+   "first_left": 3633,
+   "last_right": 4499,
    "paragraphs": [
     {
      "id": "p4-b44-p1",
-     "order": 206,
+     "order": 142,
      "bbox": [
       3683,
       4517,
@@ -61879,18 +60751,20 @@
    ],
    "text_left": 3661,
    "text_right": 4471,
+   "first_left": 3634,
+   "last_right": 4454,
    "paragraphs": [
     {
      "id": "p4-b45-p1",
-     "order": 207,
+     "order": 143,
      "bbox": [
       3633,
       4738,
       4494,
-      4917
+      5170
      ],
      "runin_title": false,
-     "text": "Na kníž. panstvích Zbraslavi a Hluboši prodá se letošním rokem odstřelená zvěř podáním ofert do konce července u nížepsaného lesního úřadu a sice:",
+     "text": "Na kníž. panstvích Zbraslavi a Hluboši prodá se letošním rokem odstřelená zvěř podáním ofert do konce července u nížepsaného lesního úřadu a sice: 7 kusů silných černé zvěře 2 kusy prostřední asi 44 kusů selat, „ 1000 kusů zajíců, „ 600 „ koroptví a 250 „ bažantů.",
      "lines": [
       {
        "id": "r108-l430",
@@ -62443,26 +61317,7 @@
        ],
        "text": "lesního úřadu a sice:",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p2",
-     "order": 208,
-     "bbox": [
-      3714,
-      4909,
-      4019,
-      4958
-     ],
-     "runin_title": false,
-     "text": "7 kusů silných",
-     "lines": [
+      },
       {
        "id": "r108-l443",
        "bbox": [
@@ -62601,26 +61456,7 @@
        ],
        "text": "7 kusů silných",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p3",
-     "order": 209,
-     "bbox": [
-      4090,
-      4929,
-      4320,
-      4976
-     ],
-     "runin_title": false,
-     "text": "černé zvěře",
-     "lines": [
+      },
       {
        "id": "r108-l444",
        "bbox": [
@@ -62735,26 +61571,7 @@
        ],
        "text": "černé zvěře",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p4",
-     "order": 210,
-     "bbox": [
-      3712,
-      4952,
-      4082,
-      5001
-     ],
-     "runin_title": false,
-     "text": "2 kusy prostřední",
-     "lines": [
+      },
       {
        "id": "r108-l447",
        "bbox": [
@@ -62893,26 +61710,7 @@
        ],
        "text": "2 kusy prostřední",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p5",
-     "order": 211,
-     "bbox": [
-      3712,
-      4998,
-      4070,
-      5044
-     ],
-     "runin_title": false,
-     "text": "asi 44 kusů selat,",
-     "lines": [
+      },
       {
        "id": "r108-l451",
        "bbox": [
@@ -63051,26 +61849,7 @@
        ],
        "text": "asi 44 kusů selat,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p6",
-     "order": 212,
-     "bbox": [
-      3720,
-      5038,
-      4135,
-      5092
-     ],
-     "runin_title": false,
-     "text": "„ 1000 kusů zajíců,",
-     "lines": [
+      },
       {
        "id": "r108-l457",
        "bbox": [
@@ -63209,26 +61988,7 @@
        ],
        "text": "„ 1000 kusů zajíců,",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p7",
-     "order": 213,
-     "bbox": [
-      3722,
-      5081,
-      4191,
-      5135
-     ],
-     "runin_title": false,
-     "text": "„ 600 „ koroptví a",
-     "lines": [
+      },
       {
        "id": "r108-l459",
        "bbox": [
@@ -63367,26 +62127,7 @@
        ],
        "text": "„ 600 „ koroptví a",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p8",
-     "order": 214,
-     "bbox": [
-      3803,
-      5124,
-      4146,
-      5170
-     ],
-     "runin_title": false,
-     "text": "250 „ bažantů.",
-     "lines": [
+      },
       {
        "id": "r108-l460",
        "bbox": [
@@ -63534,8 +62275,8 @@
      }
     },
     {
-     "id": "p4-b45-p9",
-     "order": 215,
+     "id": "p4-b45-p2",
+     "order": 144,
      "bbox": [
       3714,
       5165,
@@ -63692,8 +62433,8 @@
      }
     },
     {
-     "id": "p4-b45-p10",
-     "order": 216,
+     "id": "p4-b45-p3",
+     "order": 145,
      "bbox": [
       3661,
       5230,
@@ -63826,16 +62567,16 @@
      }
     },
     {
-     "id": "p4-b45-p11",
-     "order": 217,
+     "id": "p4-b45-p4",
+     "order": 146,
      "bbox": [
-      4325,
+      3734,
       5310,
       4454,
-      5360
+      5364
      ],
      "runin_title": false,
-     "text": "10161",
+     "text": "10161 v červenci 1886.",
      "lines": [
       {
        "id": "r117-l472",
@@ -63903,26 +62644,7 @@
        ],
        "text": "10161",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b45-p12",
-     "order": 218,
-     "bbox": [
-      3734,
-      5311,
-      4062,
-      5364
-     ],
-     "runin_title": false,
-     "text": "v červenci 1886.",
-     "lines": [
+      },
       {
        "id": "r125-l473",
        "bbox": [
@@ -64046,8 +62768,8 @@
      }
     },
     {
-     "id": "p4-b45-p13",
-     "order": 219,
+     "id": "p4-b45-p5",
+     "order": 147,
      "bbox": [
       3764,
       5384,
@@ -64200,18 +62922,20 @@
    ],
    "text_left": 3662,
    "text_right": 4467,
+   "first_left": 3662,
+   "last_right": 4467,
    "paragraphs": [
     {
      "id": "p4-b46-p1",
-     "order": 220,
+     "order": 148,
      "bbox": [
-      3824,
+      3661,
       5534,
-      4320,
-      5699
+      4467,
+      5977
      ],
      "runin_title": false,
-     "text": "Vážného",
+     "text": "Vážného spolu co skladníka přijme od 1. září nedaleko Prahy ležící vrchnostenský cukrovar. Vyžaduje se znalost obou zemských jazyků a stav svobodný. Přednost dá se tomu, který již v tomto oboru v cukrovaru působil. Uchazeči o toto místo zašlete žádosti s opisy vysvědčení, které se nevrátí, pod známkou „A. B. 56“ do adm. čas. „Prager Zucker-",
      "lines": [
       {
        "id": "r130-l488",
@@ -64319,26 +63043,7 @@
        ],
        "text": "Vážného",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b46-p2",
-     "order": 221,
-     "bbox": [
-      3661,
-      5724,
-      4467,
-      5977
-     ],
-     "runin_title": false,
-     "text": "spolu co skladníka přijme od 1. září nedaleko Prahy ležící vrchnostenský cukrovar. Vyžaduje se znalost obou zemských jazyků a stav svobodný. Přednost dá se tomu, který již v tomto oboru v cukrovaru působil. Uchazeči o toto místo zašlete žádosti s opisy vysvědčení, které se nevrátí, pod známkou „A. B. 56“ do adm. čas. „Prager Zucker-",
-     "lines": [
+      },
       {
        "id": "r115-l495",
        "bbox": [
@@ -65304,8 +64009,8 @@
      }
     },
     {
-     "id": "p4-b46-p3",
-     "order": 222,
+     "id": "p4-b46-p2",
+     "order": 149,
      "bbox": [
       3661,
       5961,
@@ -65549,18 +64254,20 @@
    ],
    "text_left": 3636,
    "text_right": 4494,
+   "first_left": 3640,
+   "last_right": 4494,
    "paragraphs": [
     {
      "id": "p4-b47-p1",
-     "order": 223,
+     "order": 150,
      "bbox": [
-      4128,
+      4125,
       6090,
       4492,
-      6136
+      6169
      ],
      "runin_title": false,
-     "text": "Neomylný prostředek",
+     "text": "Neomylný prostředek od dra. Killische z",
      "lines": [
       {
        "id": "r110-l528",
@@ -65668,26 +64375,7 @@
        ],
        "text": "Neomylný prostředek",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b47-p2",
-     "order": 224,
-     "bbox": [
-      4125,
-      6126,
-      4492,
-      6169
-     ],
-     "runin_title": false,
-     "text": "od dra. Killische z",
-     "lines": [
+      },
       {
        "id": "r110-l530",
        "bbox": [
@@ -65835,8 +64523,8 @@
      }
     },
     {
-     "id": "p4-b47-p3",
-     "order": 225,
+     "id": "p4-b47-p2",
+     "order": 151,
      "bbox": [
       3671,
       6104,
@@ -65985,8 +64673,8 @@
      }
     },
     {
-     "id": "p4-b47-p4",
-     "order": 226,
+     "id": "p4-b47-p3",
+     "order": 152,
      "bbox": [
       3635,
       6159,
@@ -66703,10 +65391,12 @@
    ],
    "text_left": 581,
    "text_right": 1018,
+   "first_left": 581,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b48-p1",
-     "order": 227,
+     "order": 153,
      "bbox": [
       606,
       1906,
@@ -66788,18 +65478,20 @@
    ],
    "text_left": 735,
    "text_right": 1782,
+   "first_left": 735,
+   "last_right": 1782,
    "paragraphs": [
     {
      "id": "p4-b49-p1",
-     "order": 228,
+     "order": 154,
      "bbox": [
-      931,
+      672,
       2075,
-      1523,
-      2185
+      1786,
+      2405
      ],
      "runin_title": false,
-     "text": "Nárysy (plány)",
+     "text": "Nárysy (plány) staveb všeho spůsobu (domů, továren atd.), též kopie nárysů (map katastrálních, stavebních plánů) zhotoví levně a bez vady technická kancelář v Praze,",
      "lines": [
       {
        "id": "r045-l214",
@@ -66907,26 +65599,7 @@
        ],
        "text": "Nárysy (plány)",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b49-p2",
-     "order": 229,
-     "bbox": [
-      672,
-      2209,
-      1786,
-      2251
-     ],
-     "runin_title": false,
-     "text": "staveb všeho spůsobu (domů, továren atd.), též kopie nárysů (map",
-     "lines": [
+      },
       {
        "id": "r033-l219",
        "bbox": [
@@ -67041,26 +65714,7 @@
        ],
        "text": "staveb všeho spůsobu (domů, továren atd.), též kopie nárysů (map",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b49-p3",
-     "order": 230,
-     "bbox": [
-      785,
-      2254,
-      1665,
-      2299
-     ],
-     "runin_title": false,
-     "text": "katastrálních, stavebních plánů) zhotoví levně a bez vady",
-     "lines": [
+      },
       {
        "id": "r033-l224",
        "bbox": [
@@ -67199,26 +65853,7 @@
        ],
        "text": "katastrálních, stavebních plánů) zhotoví levně a bez vady",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b49-p4",
-     "order": 231,
-     "bbox": [
-      738,
-      2318,
-      1722,
-      2405
-     ],
-     "runin_title": false,
-     "text": "technická kancelář v Praze,",
-     "lines": [
+      },
       {
        "id": "r038-l236",
        "bbox": [
@@ -67362,16 +65997,16 @@
      }
     },
     {
-     "id": "p4-b49-p5",
-     "order": 232,
+     "id": "p4-b49-p2",
+     "order": 155,
      "bbox": [
-      1048,
+      735,
       2410,
-      1418,
-      2472
+      1782,
+      2532
      ],
      "runin_title": false,
-     "text": "Příkopy č. 3",
+     "text": "Příkopy č. 3 2. patře, ve dvoře, naproti „Spinkům“.",
      "lines": [
       {
        "id": "r038-l244",
@@ -67479,26 +66114,7 @@
        ],
        "text": "Příkopy č. 3",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b49-p6",
-     "order": 233,
-     "bbox": [
-      735,
-      2489,
-      1782,
-      2532
-     ],
-     "runin_title": false,
-     "text": "2. patře, ve dvoře, naproti „Spinkům“.",
-     "lines": [
+      },
       {
        "id": "r037-l251",
        "bbox": [
@@ -67650,10 +66266,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b50-p1",
-     "order": 234,
+     "order": 156,
      "bbox": [
       1655,
       2565,
@@ -67747,10 +66365,12 @@
    ],
    "text_left": 575,
    "text_right": 1880,
+   "first_left": 575,
+   "last_right": 1880,
    "paragraphs": [
     {
      "id": "p4-b51-p1",
-     "order": 235,
+     "order": 157,
      "bbox": [
       753,
       2664,
@@ -67900,15 +66520,15 @@
     },
     {
      "id": "p4-b51-p2",
-     "order": 236,
+     "order": 158,
      "bbox": [
-      677,
+      574,
       2771,
       1880,
-      2827
+      2992
      ],
      "runin_title": false,
-     "text": "Dovoluji si tímto upozorniti, že můj optický a mechanický",
+     "text": "Dovoluji si tímto upozorniti, že můj optický a mechanický závod ku zřizování hromosvodů, telegrafů a telefonů, který jsem po jedenáct roků ve Velké Karlově ulici č. 24 vedl, se nyní nalezá na",
      "lines": [
       {
        "id": "r026-l275",
@@ -68016,26 +66636,7 @@
        ],
        "text": "Dovoluji si tímto upozorniti, že můj optický a mechanický",
        "conf": 1.0
-      }
-     ],
-     "flow": {
-      "id": null,
-      "prev": null,
-      "next": null
-     }
-    },
-    {
-     "id": "p4-b51-p3",
-     "order": 237,
-     "bbox": [
-      574,
-      2831,
-      1880,
-      2992
-     ],
-     "runin_title": false,
-     "text": "závod ku zřizování hromosvodů, telegrafů a telefonů, který jsem po jedenáct roků ve Velké Karlově ulici č. 24 vedl, se nyní nalezá na",
-     "lines": [
+      },
       {
        "id": "r026-l279",
        "bbox": [
@@ -68461,8 +67062,8 @@
      }
     },
     {
-     "id": "p4-b51-p4",
-     "order": 238,
+     "id": "p4-b51-p3",
+     "order": 159,
      "bbox": [
       722,
       3005,
@@ -68619,8 +67220,8 @@
      }
     },
     {
-     "id": "p4-b51-p5",
-     "order": 239,
+     "id": "p4-b51-p4",
+     "order": 160,
      "bbox": [
       986,
       3063,
@@ -68797,10 +67398,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b52-p1",
-     "order": 240,
+     "order": 161,
      "bbox": [
       1144,
       3096,
@@ -69020,10 +67623,12 @@
    ],
    "text_left": 581,
    "text_right": 1018,
+   "first_left": 581,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b53-p1",
-     "order": 241,
+     "order": 162,
      "bbox": [
       776,
       3097,
@@ -69136,10 +67741,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b54-p1",
-     "order": 242,
+     "order": 163,
      "bbox": [
       934,
       3382,
@@ -69316,10 +67923,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b55-p1",
-     "order": 243,
+     "order": 164,
      "bbox": [
       1348,
       3482,
@@ -69465,10 +68074,12 @@
    ],
    "text_left": 879,
    "text_right": 2485,
+   "first_left": 879,
+   "last_right": 2485,
    "paragraphs": [
     {
      "id": "p4-b56-p1",
-     "order": 244,
+     "order": 165,
      "bbox": [
       879,
       3591,
@@ -69754,10 +68365,12 @@
    ],
    "text_left": 726,
    "text_right": 2600,
+   "first_left": 726,
+   "last_right": 2600,
    "paragraphs": [
     {
      "id": "p4-b57-p1",
-     "order": 245,
+     "order": 166,
      "bbox": [
       728,
       3880,
@@ -70193,7 +68806,7 @@
     },
     {
      "id": "p4-b57-p2",
-     "order": 246,
+     "order": 167,
      "bbox": [
       725,
       4025,
@@ -70632,10 +69245,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b58-p1",
-     "order": 247,
+     "order": 168,
      "bbox": [
       937,
       4200,
@@ -70780,10 +69395,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b59-p1",
-     "order": 248,
+     "order": 169,
      "bbox": [
       1516,
       4463,
@@ -70938,10 +69555,12 @@
    ],
    "text_left": 831,
    "text_right": 2498,
+   "first_left": 831,
+   "last_right": 2498,
    "paragraphs": [
     {
      "id": "p4-b60-p1",
-     "order": 249,
+     "order": 170,
      "bbox": [
       831,
       4975,
@@ -71249,10 +69868,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b61-p1",
-     "order": 250,
+     "order": 171,
      "bbox": [
       1199,
       5147,
@@ -71429,10 +70050,12 @@
    ],
    "text_left": 925.34,
    "text_right": 1968,
+   "first_left": 925.34,
+   "last_right": 1968,
    "paragraphs": [
     {
      "id": "p4-b62-p1",
-     "order": 251,
+     "order": 172,
      "bbox": [
       1365,
       5331,
@@ -71587,10 +70210,12 @@
    ],
    "text_left": 826,
    "text_right": 2496,
+   "first_left": 826,
+   "last_right": 2496,
    "paragraphs": [
     {
      "id": "p4-b63-p1",
-     "order": 252,
+     "order": 173,
      "bbox": [
       824,
       5427,
@@ -71887,7 +70512,7 @@
     },
     {
      "id": "p4-b63-p2",
-     "order": 253,
+     "order": 174,
      "bbox": [
       826,
       5540,
@@ -72414,7 +71039,7 @@
     },
     {
      "id": "p4-b63-p3",
-     "order": 254,
+     "order": 175,
      "bbox": [
       826,
       5751,
@@ -72699,7 +71324,7 @@
     },
     {
      "id": "p4-b63-p4",
-     "order": 255,
+     "order": 176,
      "bbox": [
       988,
       5907,
@@ -72825,7 +71450,7 @@
     },
     {
      "id": "p4-b63-p5",
-     "order": 256,
+     "order": 177,
      "bbox": [
       1887,
       6000,
@@ -72994,10 +71619,12 @@
    ],
    "text_left": 581,
    "text_right": 1018,
+   "first_left": 581,
+   "last_right": 1018,
    "paragraphs": [
     {
      "id": "p4-b64-p1",
-     "order": 257,
+     "order": 178,
      "bbox": [
       844,
       6180,
@@ -73298,7 +71925,7 @@
  "stats": {
   "columns": 6,
   "blocks": 64,
-  "paragraphs": 257,
+  "paragraphs": 178,
   "lines": 529,
   "chars": 14482,
   "noise_lines": 19,
@@ -73307,5 +71934,6 @@
   "hyphen_broken": 0,
   "advertisement_blocks": 60
  },
+ "page_n": 4,
  "url": "https://api.kramerius.mzk.cz/search/iiif/uuid:99907c9a-435f-11dd-b505-00145e5790ea/full/max/0/default.jpg"
 }
