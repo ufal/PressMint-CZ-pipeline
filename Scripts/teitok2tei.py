@@ -362,8 +362,10 @@ def transform_text(tree):
         target = elem[0]
         parent = target.getparent()
         print(f"  [PATCH] Moving tei:element() {target.get(f'{{{XML_NS}}}id')} to the left of its parent token", flush=True)
-        # If target has a tail, it belongs to the token text remaining inside
-        if target.tail:
+        # If target has a tail, it belongs to the token text remaining inside;
+        # whitespace-only tail (input indentation, e.g. <pc force="weak">=</pc>\n  <lb break="no"/>)
+        # goes out with the element, otherwise it would block moving out the following lb
+        if target.tail and target.tail.strip():
             parent.text = (parent.text or "") + target.tail
             target.tail = None
         parent.addprevious(target)
@@ -523,11 +525,20 @@ def patch_header(tree):
     return tree
 
 
+def move_first_child_out(el):
+  """move first child (without preceding text) in front of its parent, its tail (token text) stays inside"""
+  parent = el.getparent()
+  if el.tail:
+    parent.text = el.tail + (parent.text or "")
+    el.tail = None
+  parent.addprevious(el)
+
+
 def patch_text(tree):
   root = tree.getroot()
   # move child pc outside token if it is at the first position
-  for pc in root.xpath("//*[local-name()='pc']/*[1][local-name()='pc']"):
-    pc.getparent().addprevious(pc)
+  for pc in root.xpath("//*[local-name()='pc']/*[1][local-name()='pc'][not(preceding-sibling::node())]"):
+    move_first_child_out(pc)
   # remove whitespace-only text inside token (indentation of input, e.g. <pc force="weak">-</pc>\n  <lb break="no"/>)
   for tok in root.xpath("//*[local-name()='w' or local-name()='pc'][*]"):
     if tok.text is not None and not tok.text.strip():
@@ -541,8 +552,8 @@ def patch_text(tree):
   while(changed):
     changed = 0
     for xb in ('pb', 'cb', 'lb'):
-      for el in root.xpath(f"//*[local-name()='pc']/*[1][local-name()='{xb}']"):
-        el.getparent().addprevious(el)
+      for el in root.xpath(f"//*[local-name()='pc']/*[1][local-name()='{xb}'][not(preceding-sibling::node())]"):
+        move_first_child_out(el)
         changed = 1
   # name without any word (e.g. only punctuation) is not a named entity - keep its content only
   # only names inside sentences (named entities), not e.g. <name> in teiHeader
